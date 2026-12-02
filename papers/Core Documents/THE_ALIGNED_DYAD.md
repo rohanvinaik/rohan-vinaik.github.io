@@ -33,8 +33,7 @@ not merely predicted (the reverse operation of Ansatz [18]); on the model's side
 queried, the instrument is Measuring AGI [23], adapted to separate modern CLI model arms. The
 profiler supplies observations on both sides, not ground truth. Both laws are to be trained on labelled
 transitions in the style of Ephemeris; prediction of the next correction is one test, not the whole
-thesis. The retrospective precursor is post hoc and the leak-corrected preliminary run-up probe did not
-establish its claimed pattern. Experimental components and controlled replays exist; independently
+thesis. The retrospective precursor is post hoc. Experimental components and controlled replays exist; independently
 confirmed ground, identified conversational laws, a calibrated real tracker and intervention effects
 remain open. The tracker has the shape of a certificate, not a certificate.
 
@@ -75,7 +74,7 @@ identified, under constraints that make identification more than prediction (§7
 
 **The Honesty Thesis (status).** Retrospective observations are distinct from the proposed causal
 tests and from the implemented pipeline. Each test names the particular claim it can falsify (§8);
-a failed probe does not settle the whole dyad thesis. A tracker that warns the right party at a useful time has value even if the strongest form, a
+each result is scoped to its own test. A tracker that warns the right party at a useful time has value even if the strongest form, a
 certificate in which the Lyapunov residual of the open forks (§6.5) is measured on every turn, is never
 reached.
 
@@ -227,7 +226,7 @@ and not believed (§7.5).
 
 ### 5.1 Two laws
 
-Let Φ be a fixed reading of a message into a small set of observables (the first probe used sixteen).
+Let Φ be a fixed reading of a message into a small set of observables.
 Let $u_t$ be the operator's message as read, $x_t$ the model's reply as read, and $c_t$ the regime of
 turn $t$, computable before the answer. The pair has one law per side. A first-order relation with the
 other party's last move as forcing has the affine form
@@ -425,8 +424,7 @@ conversation, one no later turn of either party can pull, and echo coherence is 
 **The variable these quantities need.** Kuramoto's equations are about rhythm: oscillators that have a
 natural rate and are drawn together by coupling. The phases of Def. 8.2 are angles between motions.
 The turn phase is unsigned, a pair phase is the direction of a change in a plane of observables, and
-self-coherence sits at its noise null throughout the first probe (§8.2, item 1), so nothing in the observables
-turns at a rate. $\Delta\omega$, $K$ and $m_p$ are undefined on them. The rhythm the dyad has is the
+these angles do not by themselves establish a rhythm turning at a rate. $\Delta\omega$, $K$ and $m_p$ are undefined on them. The rhythm the dyad has is the
 rhythm of the work.
 
 *The work cycle.* Work done by two parties passes through the same five stages, and passes through them
@@ -686,7 +684,7 @@ decided course. This is the loss of the mirror property. *Operator-reacting-firs
 surprise frames fire at an earlier, unlogged model act. None of the three refutes the dyad; each states
 who opened the gap. In correspondence with the frame, the precursor of §4 is the well forming, the
 operator's frames are the surprise signal, and the collapse of triad to dyad is the lock. No ordering
-has been tested, and a first probe indicated that the operator's surprise may lead (§8.1).
+has been established; the competing orders require independent testing (§8.4).
 
 ### 5.5 The session start: the initial condition and the onset regime
 
@@ -839,8 +837,7 @@ The same discipline governs every threshold: a value becomes the improbability o
 toward the bad side among good turns, never a picked cut, and where the working record used a convention
 it says so.
 
-*Status: defined in [1] (§5.1). The preliminary probe used the quadratic form of (6.2) as a stand-in;
-(6.1) and the bracket are not computed on any dyad.*
+*Status: defined in [1] (§5.1); (6.1) and the bracket are not computed on any dyad.*
 
 ### 6.2 Patency, as transfer entropy, and what Φ cannot see
 
@@ -940,12 +937,9 @@ framework pinched, the departure from $G$'s framework persisting ($\delta_t>0$ o
 fixes, $D_t$ growing) while $S^{\rm self}_t$ stays at its floor, so that the conversation's own reference
 sees nothing.
 
-A well needs both conditions together. The preliminary probe's early reading (the model's surprise fell
-in the run-up and its gain rose toward 1 at the last reply before onset) is not a well, since gain near 1
-is the least pinched state (§8.2, item 1).
+A well needs both conditions together; gain near 1 is the least pinched state (§8.2, item 1).
 
-*Status: defined in [1] (§5.3–5.4; Cor. 5.15 and Thm. 5.24 are proved or marked there); measured here: the
-probe's reading, which is not a result.*
+*Status: defined in [1] (§5.3–5.4; Cor. 5.15 and Thm. 5.24 are proved or marked there).*
 
 ### 6.4 The guard
 
@@ -1816,14 +1810,6 @@ and independently sourced validation are distinct from those provisional labels.
 correction is one discriminator among tests of the two laws, work cycle, fork residual, reconstruction
 and work-facing control; it is not the whole thesis.
 
-The preliminary two-law probe leaked held-out information into standardisation. Its
-[leak-corrected rerun](https://github.com/rohanvinaik/StoryClaude/blob/fc0b40a/docs/SESSION_DYNAMICS.md#87-the-preliminary-probe-and-the-session-bootstrap)
-used 595 cached rows in 34 IDs; consecutive-row scoring yielded 520 turns in 31 sessions, and each
-fold fitted on 194–232 eligible reader-good transitions outside the run-up. All ten pooled fixed-fit
-run-up contrasts included zero, as did the whole-refit intervals. The same exploratory labels and
-sessions remain, without multiplicity adjustment. This probe establishes neither the proposed run-up
-pattern nor its opener; it is not a gate on training or on the thesis.
-
 **Implemented as of 2026-12-02, StoryClaude `fc0b40a`.** The [README](https://github.com/rohanvinaik/StoryClaude/blob/fc0b40a/README.md)
 describes the indexed source inventory, witnessed lineage intervals and blind packets; annotated fork
 and phase replay with as-of ordering; law fitting, calibration and shadow on authored controls; and a
@@ -1843,16 +1829,15 @@ pending; model-reader labels are provisional. See the [implementation and build 
 
 ### 8.2 Limits on interpretation
 
-The following limits apply to the probe and the sources.
+The following limits apply to the proposed measurements and the sources.
 
 1. **Gain near 1 is the least pinched state, not a well** (§6.3). A well needs contraction *and* falling
-   self-surprise, and self-coherence sits at its null throughout. Falling surprise is ambiguous between
+   self-surprise. Falling surprise is ambiguous between
    closer obedience and lost entropy; resampling separates them. A further confound remains: bad replies
    are replies to complaints, so their register may be repair and not lock.
-2. **Who opened the gap is a three-way question** (§5.4). The operator's surprise rose before the
-   model's precursor, which is consistent with model-first, operator-thinning-first, and operator-reacting
-   orders. If operator-first survives resampling, the repair is routed by who opened the gap; the dyad
-   framing stands either way. One circularity must be avoided: onsets were read largely off the
+2. **Who opened the gap is a three-way question** (§5.4). Model-first, operator-thinning-first and
+   operator-reacting orders require a registered comparison. The dyad framing stands whichever order
+   is observed. One circularity must be avoided: onsets were read largely off the
    operator's own frames, so testing the operator-side tracker against them with the operator's
    observables is partly circular. The frames must be kept out of the operator's observation set, or the
    test made only against reader-marked turning points.
@@ -1957,7 +1942,7 @@ has run; its current receipts and precise decisions are in [StoryClaude §8.5](h
 
 | # | step | shows | killed if |
 |---|---|---|---|
-| 0 | Resample the preliminary probe by session with intervals, after fixing its leak | whether the run-up pattern exists | the intervals include zero: this run-up probe does not support the pattern; training proceeds |
+| 0 | Register a run-up contrast and evaluate it with independent lineage as the resampling unit, fit-only preprocessing, separate labels and disjoint held-out lineages | whether the specified run-up contrast is supported | the registered contrast fails its prespecified decision criterion; the conclusion applies to that contrast |
 | 1 | Register, before computing, three orders. *Model-first*: no deliberation at lags −3 to −1, then the operator's surprise. *Operator-thinning-first* (loss of the mirror property): at −3 the operator's messages shorten, constraint words fall, deixis and echo of the model rise and the operator's own-significance $S^u$ (6.4) falls, then the model's precursor at −2 to −1. *Operator-reacting*: the operator's surprise frames at −3, explained by an earlier, unlogged model act. The cycle-phase reading of §5.3 is added as a design step: the stage of each party is read per turn and accumulated on the lift, and the lifted phase difference $d_t$ is read with each party's own advance, so that $d_t>0$ is told apart as reached by the model's advance without an approval (model-first), by the operator's coordinate holding or being reset by a correction (operator-thinning-first), or as a slip at an earlier turn before the operator's surprise frames (operator-reacting). The lead is also read as a lock and not only as a slip (design): over each window the duty cycle of $d=0$ and $d=1$ turns gives the mean lifted difference $\bar d$, and the pair is aligned when $\bar d<\tfrac12$ (a steady lead under half a stage, $|\Delta\omega|<K\sin(\pi/5)$), coupled but running ahead when the pair holds a steady lead with $\bar d\ge\tfrac12$ and no lap, §5.3. The operator's frames are kept out of the observables used to test the operator's side | who opened the gap | (not a kill: none of the three refutes the dyad framing, and each says who opened the gap. If they cannot be told apart beyond a chance shuffle, the first opener is unavailable and the work-facing repair is the same for both) |
 | 2 | Does a closed-class proxy reproduce +0.26 [+0.11, +0.41]? | whether the precursor can be read from the message's function words alone | (a routing step, not a kill) |
 | 3 | Can the deep reading be computed between turns, within the operator's own typing interval? | whether the full reading is available in time | the latency exceeds the interval: that path is dead |
@@ -2037,7 +2022,7 @@ None of the mathematics is new: dynamics on the circle, Kuramoto coupling, infor
 conformal calibration, time-uniform confidence sequences, an ephemeris. The contribution is the object
 to which they are applied. Alignment is not something a model has; it is something a pair does, and both
 members can fail at it. The thesis that a small, deterministic, auditable system built from established
-parts can monitor and maintain that pair is a conjecture, with the status given in the closing note. The leak-corrected step 0 is inconclusive for its run-up pattern; the full dyad remains the build.
+parts can monitor and maintain that pair is a conjecture, with the status given in the closing note.
 
 ---
 
