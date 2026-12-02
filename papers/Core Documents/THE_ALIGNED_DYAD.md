@@ -427,7 +427,7 @@ on a fork. On a fork $f$ (§6.5) let $K^{\rm out}_{f,t}\in\mathbb Z$ be the mode
 the operator's count of the stages each has reached on $f$, so that $k\equiv K\pmod 5$ and the unwrapped
 phase is $\tilde\theta=2\pi K/5\in\mathbb R$. Every advance adds one to $K$, the advance from confirm to the
 next deliberate included: the count does not return to 0 at the seam. Each fork carries a pass counter
-$p_f\ge0$, the number of confirmed closures of a pass on $f$, so that the current pass of $f$ begins at
+$p_f\ge0$, defined as the number of confirmed closures of a pass on $f$, so that the current pass of $f$ begins at
 stage 0, at $K=5p_f$. A **correction** on $f$ resets both parties' coordinates on $f$ to $5p_f$: both
 return to the fork's current pass at stage 0. The reset is an event of the work and not a motion of
 either party, and it is left out of the advances from which the rates below are estimated. The phase of
@@ -570,6 +570,20 @@ misaligned. The order parameter and the mean phase are therefore read with the l
 them, and never alone. (viii) The sign of $d_s$ is meaningful on the lift, so the direction of an offset
 (model ahead, operator ahead) is read from it, and the offset of a spurious lock is a lifted $d^*\ne0$.
 *Status: the chance levels are computed here from the definitions; no sequence of stages has been read.*
+
+*Several forks at one turn.* The phase, the lifted difference and the window statistics are defined per
+fork. For a fork $f$ open in a window $W_t$, the order parameter $r_{f,t}$, the mean phase $\Psi_{f,t}$,
+the alignment fraction $a_{f,t}$ and, where it is read, the product $\gamma_{f,t}$ are those of the
+preceding paragraphs, computed on the turns of $W_t$ at which $f$ is worked. A turn may work several
+forks, and a window may hold several open at once. The dyad-level reading over them is the per-fork
+statistics pooled over the forks open in the window, each weighted by its share of the turn's material
+commitments: with $n_{f,s}$ the number of material commitments (§6.5) that the acts of turn $s$ make on
+$f$, the weight of $f$ at $s$ is $n_{f,s}/\sum_{f'}n_{f',s}$, and the pooled statistic is the weighted
+mean of the per-fork values over $W_t$. A turn that makes no material commitment carries no weight.
+*Status: the pooling and its weights are design.* The pooled reading does not replace the per-fork one. A
+lock on one fork with a slip on another is read per fork, the pooled value being an average over the
+two, and the attribution of §7.2 (item 3) names the fork: a violation is recorded with the fork on which
+it occurred, beside the side and the coordinate.
 
 *One picture for the precursor, the guard and the onset.* The precursor of §4, the guard of §6.4 and the
 onset regime of §5.5 are three views of the cycle. The precursor is the model's phase leading the
@@ -991,7 +1005,7 @@ loop of §7.7 is this function running: a question at an open fork resolves surv
 operator's answer is the evidence that lowers it.
 
 **The residual.** The per-turn reading is the change net of the operator's openings,
-$r_t=\Delta\mathcal V_t-o^h_t=o^m_t-\Delta^{\rm res}_t$: negative when the exchange resolved forks. The part of it the
+$\nu_t=\Delta\mathcal V_t-o^h_t=o^m_t-\Delta^{\rm res}_t$: negative when the exchange resolved forks. (The symbol is $\nu$ because $r_t$ names the order parameter of §5.3 and the first component of the regime of §5.1.) The part of it the
 operator did not license is the drift residual
 $$\eta^{\rm fork}_t=o^m_t+u_t\ \ge0,\qquad u_t=(\Delta^{\rm com}_t-\Delta^{\rm res}_t)^+, \tag{6.15}$$
 the forks the model opened, and the bits it closed beyond what was resolved. $\eta^{\rm fork}_t=0$ if and only
@@ -1028,7 +1042,8 @@ the reconstruction of §7.5 run on its triggers for clause (b).
 survivor count is a theorem of the source for the law of a design [1, Thm. 4.14]; its use on the readings
 of a work is an argument from the definition. The material-fork criterion is a definition, designed here;
 the claim that it excludes the immaterial and admits the silent assumption is argued from the definition,
-and how well its cut matches the operator's own judgement of which commitments mattered is untested.
+and how well its cut matches the operator's own judgement of which commitments mattered is untested, and
+is tested at build step 4 (§8.4) against the operator's marks.
 Nothing has been measured; the fork inventory does not exist.
 What replaces the conserved quantity is therefore closed in kind and open in measurement. Without the
 inventory the tracker runs on the posture observables and a band, which is a tracker and not a
@@ -1111,6 +1126,8 @@ spent. The dyad takes six parts. The mathematics is [1] §6, under its numbers.
    declares a violation in any segment is at most $\alpha$, and the first coordinate to violate,
    $j^\star=\arg\min_j\tau^{(j)}$, is recorded with its turn (Cor. 6.17). Per side as well as per
    coordinate: that is the "why": *which side opened the gap*, and which coordinate the open fork lies on.
+   Where several forks are open at the turn, the window statistics are per fork (§5.3) and the attribution
+   names the fork on which the violation occurred.
 
 4. **Cadence and the onset band.** The ephemeris reads its certificate as an information gauge. The bound
    has *gauge form* in regime $c$ when $B(c,h)=\min\{L,\ b_c\,e^{\lambda_c h}\}$ with saturation scale
@@ -1773,7 +1790,7 @@ measurable. Five block the full certificate: an invariant and a truth-free resid
 quantity is answered by a Lyapunov function of the open forks, §6.5, designed; open is its measurement per
 turn, which needs the fork inventory, a spine ledger, the claims channel and the reconstruction's clause
 (b), refreshed at the triggers of §7.5; and whether the materiality criterion of §6.5 admits the forks
-the operator would count as material and excludes the rest, which is untested); the gauge, and
+the operator would count as material and excludes the rest, which is untested and is tested at build step 4, on the operator's marks, §8.4); the gauge, and
 the onset and asymptotic rates of a conversation (narrowed: the cadence needs the band to widen with the
 horizon and not a value of $\lambda$, §7.2); the operator's law without resampling, and its drift over
 months; a phase variable (defined, as the work cycle lifted to the integers, §5.3, designed; open is the reading
@@ -1801,7 +1818,7 @@ Each step records what it shows, and what would kill it.
 | 1 | Register, before computing, three orders. *Model-first*: no deliberation at lags −3 to −1, then the operator's surprise. *Operator-thinning-first* (loss of the mirror property): at −3 the operator's messages shorten, constraint words fall, deixis and echo of the model rise and the operator's own-significance $S^u$ (6.4) falls, then the model's precursor at −2 to −1. *Operator-reacting*: the operator's surprise frames at −3, explained by an earlier, unlogged model act. The cycle-phase reading of §5.3 is added as a design step: the stage of each party is read per turn and accumulated on the lift, and the lifted phase difference $d_t$ is read with each party's own advance, so that $d_t>0$ is told apart as reached by the model's advance without an approval (model-first), by the operator's coordinate holding or being reset by a correction (operator-thinning-first), or as a slip at an earlier turn before the operator's surprise frames (operator-reacting). The operator's frames are kept out of the observables used to test the operator's side | who opened the gap | (not a kill: none of the three refutes the dyad framing, and each says who opened the gap. If they cannot be told apart beyond a chance shuffle, the first opener is unavailable and the work-facing repair is the same for both) |
 | 2 | Does a closed-class proxy reproduce +0.26 [+0.11, +0.41]? | whether the precursor can be read from the message's function words alone | (a routing step, not a kill) |
 | 3 | Can the deep reading be computed between turns, within the operator's own typing interval? | whether the full reading is available in time | the latency exceeds the interval: that path is dead |
-| 4 | The operator reads about forty stratified past stretches cold and confirms or rejects each | whether the ground is the operator's | the operator rejects the ready-agreement stretches: the reader-labelled ground is dead |
+| 4 | The operator reads about forty stratified past stretches cold and confirms or rejects each. In the same reading he marks, on a sample of the commitments the model's acts made in those stretches, which he would count as material. The marks are made before he sees the cut of §6.5 and are compared with it when the reconstruction of §7.5 has been run on the stretches (step 9): the clause (a) and clause (b) cut is read against his marks, the disagreement reported by direction (a commitment he marks material that the cut excludes, and one the cut admits that he does not mark), against the chance level of a shuffle of his marks | whether the ground is the operator's; and whether the materiality criterion of §6.5 cuts where the operator would | the operator rejects the ready-agreement stretches: the reader-labelled ground is dead. Separately, the cut disagrees with his marks at more than a rate fixed and recorded before the marks are read, or agrees no better than the shuffle: the criterion is dead as a criterion, and not the Lyapunov function or the thesis, which then need another rule for the inventory |
 | 5 | Does the session start form a regime? Fit the law and the band on onset turns apart from steady turns, with the boundary of §5.5 (the first approval turn, or turn 1, as proxy), held out by session, against a pooled fit. The onset cell is pooled across types and carries the wider slack; any sub-cell below the minimum $n$ of (7.1) abstains | whether onset is its own regime, with its own band (7.1) | the pooled fit does as well: onset is not a regime, and the first-turn fact needs another reading |
 | 5a | Fingerprint the model by the de novo probes of [23] before any law is identified, and again on every model or version change; between changes, the sequential SAME/DIFFERENT test on pre-committed probes | the model's behavioral prior $f_0$ with no session, no reader and no operator, and its propensity to open or close forks without licence (§6.5), read from the calibration, knowledge-boundary, rule-out, coherence-gate and self-consistency probes; whether the model is the one the law was identified on | the fingerprint of the deployed model differs from the one the law was fitted on: the law and band are not carried over, and step 6 is rerun |
 | 6 | Identify the law on admissible ground, per regime and message type, held out by session, against the null, in the three conditions of §7.7 (prediction; prediction and certificate; both with the special cases of approval, correction and the session rules). A law is identified in a cell only if it beats the null and satisfies the cell's special cases | whether there is a law, and whether it is identified and not merely a recovered shape | no term beats the null: the band runs on raw observables, and it is a tracker and not a law. If the third condition does no better than the first two, the special cases are not load-bearing for the dyad |
