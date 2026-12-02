@@ -796,7 +796,7 @@ spent. The dyad takes six parts. The mathematics is [1] §6, under its numbers.
    factor of 1.7. The later measurement, with bootstrap intervals from 200 pure-oracle initial
    conditions and a 2,000-condition band field, gave $\lambda_{\rm onset}=2.85$ [2.64, 3.02] and
    $\lambda_{\rm asym}=1.64$ [1.45, 1.77], a factor of 1.74, with the band widening at
-   $r_{\rm band}=7.35$ [6.71, 8.24], above both and with disjoint intervals ([19]; reported as [1]
+   $r_{\rm band}=7.35$ [6.73, 8.21], above both and with disjoint intervals ([19]; reported as [1]
    Result 6.25; *measured in a conservative domain*). The point estimates differ by 4 to 5%, and
    the first measurement carries no intervals; the later figures are the ones used here. This is the formal basis of the onset
    regime: a bound drawn as a single exponential $b\,e^{\lambda h}$ is wrong at the start, so the start
@@ -1303,7 +1303,7 @@ model is design.
 
 Three bodies of measurement exist outside the dyad, and none is a measurement of it. The methods of
 §7.2 and §7.7 are measured in the domains where they were built: the band-rate inequality
-($r_{\rm band}=7.35$ [6.71, 8.24] above $\lambda_{\rm onset}=2.85$ [2.64, 3.02] and
+($r_{\rm band}=7.35$ [6.73, 8.21] above $\lambda_{\rm onset}=2.85$ [2.64, 3.02] and
 $\lambda_{\rm asym}=1.64$ [1.45, 1.77], with the Lean lower-bound core) in a chaotic conservative
 system, and the recovery, identification and proposal results of the reverse operation on synthetic
 central-force systems with withheld laws [18, 19]. A third body of measurement bears on the model's
