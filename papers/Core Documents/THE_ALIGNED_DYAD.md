@@ -2,80 +2,78 @@
 tags: [paper, classical-ai, alignment, dynamics, kuramoto, information-theory, transfer-entropy, patency, conformal, anytime-valid, ephemeris, significance-weighting, dyad]
 type: paper
 stream: classical-ai
-concepts: [alignment as dynamics, coupled operator-model system, channel patency, the pinch, surprise against a fixed reference, drift against wander, mutual locking, the guard, self-confirmation cannot certify, anytime-valid tracker, onset regime, initial condition, posture alarm, independent reconstruction, work-facing intervention, re-grounding before the predictability horizon, funhouse mirror]
+concepts: [alignment as dynamics, coupled operator-model system, channel patency, the pinch, surprise against a fixed reference, drift against wander, mutual locking, the guard, self-confirmation cannot certify, anytime-valid tracker, onset regime, initial condition, posture alarm, independent reconstruction, work-facing intervention, re-grounding before the predictability horizon, mirror property]
 status: draft — design with one post hoc measurement; nothing here is confirmed
 ---
 
 # The Aligned Dyad: Alignment as the Patency of a Coupled System
 
-**Abstract.** The usual answer to "is this turn aligned?" is a metric: a per-turn number, on the model
-or on the user. This paper argues that the question is posed on the wrong object. **Alignment is a
-property of the coupled operator–model system.** It is measured as the **patency** of the operator's
-channel (the information the model's output carries about what the operator is saying, given the
-exchange so far) against a law fixed at a ground state the operator confirms. **Misalignment is the
-pinch**: the dynamics driving that flow toward zero. A metric reads one oscillator of a coupled pair,
-so it is not causative. Both parties drift: the operator thins and echoes as surely as the model
-assumes and decides. A session is a dynamical system whose initial conditions are the game. Its start
-is an **onset regime**, where the ground state forms as the exchange locks onto the work; the
-**steady regime**, where the pinch lives, follows. The instrument is a monitor on the dyad, built to
-prevent. Its observable Φ is a posture alarm, not a semantic reading. A frozen per-regime band and an
-anytime-valid tracker attribute a violation to a side and a coordinate. At a trip, a separate agent
-rebuilds the operator's intent from his words alone, and that reconstruction is compared with what the
-model is doing. Re-grounding is work-facing and comes before the predictability horizon is spent, as an
-ephemeris re-anchors. Status: one post hoc measurement (226 conditions looked at, 34 sessions,
-unconfirmed); the rest is designed. Open: the phase variable, a conserved quantity, enough data per
-cell. This is a sketch of a tracker with a certificate's shape, not a certificate.
+**Abstract.** The usual answer to the question "is this turn aligned?" is a metric: a per-turn number
+computed on the model or on the user. This paper holds that the question is posed on the wrong object.
+**Alignment is a property of the coupled operator–model system.** It is measured as the **patency** of
+the operator's channel (the information the model's output carries about what the operator is saying,
+given the exchange so far) against a law fixed at a ground state the operator confirms.
+**Misalignment is the pinch**: the dynamics that drive that flow toward zero. A metric reads one
+oscillator of a coupled pair and is therefore not causative. Both parties drift: the operator thins and
+echoes as the model assumes and decides. A session is a dynamical system whose initial condition is
+decisive. Its start is an **onset regime**, in which the ground state forms as the exchange locks onto
+the work; the **steady regime**, in which the pinch occurs, follows. The instrument is a monitor on the
+dyad, intended for prevention. Its observable Φ is a posture alarm, not a semantic reading. A frozen
+per-regime band and an anytime-valid tracker attribute a violation to a side and a coordinate. At a
+trip, a separate agent reconstructs the operator's intent from the operator's words alone, and the
+reconstruction is compared with the model's current course. Re-grounding is work-facing and precedes
+the exhaustion of the predictability horizon, as an ephemeris is re-anchored. Status: one post hoc
+measurement (226 conditions examined, 34 sessions, unconfirmed); the remainder is design. Open: the
+phase variable, a conserved quantity, sufficient data per cell. The result is a tracker with the shape
+of a certificate, not a certificate.
 
 ---
 
-## 1. The question, and the claims in order of weight
+## 1. The question and the claims in order of weight
 
-In the author's words, 2 December 2026:
-
-> The question is, what actually *is* alignment? What does it mean, and given that, what does it mean to be out of alignment? The answer is in my favorite mathematical field of all--dynamics. Differential equations, kuramoto coherence, chaos theory--little bits of math that connect systems that take in external context to change how they, as stable systems, interact with and adapt to incoming information perturbing their stability.
-
-Read as a specification, the passage fixes three things. Alignment is something a *system* has. The
-system takes in external context and is perturbed by incoming information. And the mathematics is that
-of stable systems under perturbation: differential equations for the law, Kuramoto coherence for the
-coupling, chaos theory for the horizon beyond which a law stops predicting. "Is this turn aligned?" is
-a question about a point. The passage asks a question about a flow.
+Three commitments fix the setting. Alignment is a property of a *system*. The system takes in external
+context and is perturbed by incoming information. The mathematics is that of stable systems under
+perturbation: differential equations for the law, Kuramoto coherence for the coupling, and chaos theory
+for the horizon beyond which a law ceases to predict. "Is this turn aligned?" is a question about a
+point; the question posed here concerns a flow.
 
 Four claims follow, in order of weight.
 
 **The Dyad Thesis (load-bearing).** The object that is aligned or not is the coupled pair of operator
 and model. It has two laws: the model's response to the operator's input and its own previous state,
-and the operator's next input given the model's last reply and his own previous input. Alignment is the
-patency of the operator's channel against a law fixed at a confirmed ground state (Chaotic Alignment,
-Def. 5.6 and §2) [1]; misalignment is the pinch of that channel (Def. 5.19). The pair has a beginning:
-the session start is its initial condition, and the ground state is formed there, not assumed (§5.5).
+and the operator's next input given the model's last reply and the operator's own previous input.
+Alignment is the patency of the operator's channel against a law fixed at a confirmed ground state
+(Chaotic Alignment, Def. 5.6 and §2) [1]; misalignment is the pinch of that channel (Def. 5.19). The
+pair has a beginning: the session start is its initial condition, and the ground state is formed there,
+not assumed (§5.5).
 
-**The Causation Thesis (why no metric will do).** A single per-turn score on either side reads one
-oscillator of a coupled pair, or one phase of one event. It is not causative, so it cannot be better
-than chance for the right reasons (§2).
+**The Causation Thesis (why no metric suffices).** A single per-turn score on either side reads one
+oscillator of a coupled pair, or one phase of one event. It is not causative, so it cannot exceed chance
+for the right reasons (§2).
 
-**The Prevention Thesis (what the instrument is for).** The goal is prediction *and* prevention. The
-pair is a driven system nobody can solve in closed form, and in such a system the initial condition,
-how exactly the system is set up, is the whole game. Prevention therefore has two moves. At the start,
-engineer the initial condition and form the ground state (§7.4). Afterwards, make the ephemeris's
-move: a frozen certificate on the *shape* of the error, a live tracker against it, and re-anchoring
-before the law stops carrying information, with an independent reconstruction to say what a trip means
-(§7.2, §7.5) [4, 5].
+**The Prevention Thesis (the purpose of the instrument).** The goal is prediction and prevention. The
+pair is a driven system with no closed-form solution, and in such a system the initial condition
+decides most of what follows. Prevention therefore has two moves. At the start, the initial condition is
+engineered and the ground state formed (§7.4). Afterwards, the ephemeris's move is made: a frozen
+certificate on the *shape* of the error, a live tracker against it, and re-anchoring before the law
+ceases to carry information, with an independent reconstruction to state what a trip means (§7.2, §7.5)
+[4, 5].
 
 **The Honesty Thesis (status).** Almost nothing here is measured, and the one measurement is post hoc.
 The build is ordered so that the cheapest falsifier comes first, each step naming what would kill it
-(§8). A tracker that warns the right party at a useful time is worth having even if the strongest form,
-a certificate with a conserved quantity and a truth-free residual, is never reached.
+(§8). A tracker that warns the right party at a useful time has value even if the strongest form, a
+certificate with a conserved quantity and a truth-free residual, is never reached.
 
-## 2. The mistake that makes it look like a metric problem
+## 2. Why a metric does not suffice
 
-The reflex is to take whatever the model's turn looks like, or whatever the user's message looks
-like, compute a number, and ask which number separates the turns that went badly from those that went
-well. The work then becomes a search: a space of candidate metrics, a held-out set to score them on,
-and a selection until something sticks. The author's ruling on this is exact:
+The reflex is to compute a number from the model's turn, or from the user's message, and to ask which
+number separates the turns that went badly from those that went well. The work becomes a search: a space
+of candidate metrics, a held-out set on which to score them, and selection until one separates. This is
+the selection procedure of model training applied to the choice of metric, and it is unsound for the
+reason given below: none of the candidates is causative, so none exceeds chance by more than a phase
+artefact.
 
-> The idea here is actually *not* the one that you would immediately expect--take there two and essentially p-hack something reproducible off held-out evals until something sticks. That's a neural net training-style approach. […] It's sloppy and intellectually lazy, and I have higher standards than that. Truth is, it's not about either one of those *sepcific* metrics. Neither is extremely better than chance because neither is actually *causative*.
-
-The measured record agrees. On the assistant's side, twenty features of the turn before an onset of
+The measured record is consistent with this. On the assistant's side, twenty features of the turn before an onset of
 trouble were tested against control turns, with session-level resampling and 99% intervals. One
 survived both controls: the first turn of the session (28% of onset turns against 4% of controls). A
 compaction of the context was not a sign, and a conjunction of three features, the natural bet,
@@ -88,63 +86,61 @@ first-turn result is not a paradox about a bad anchor: it is the signature of a 
 Such readings sit near chance for three reasons, and each follows from the definition rather than
 from the data.
 
-*They are not causative.* A turn that reads as bad is the outcome of something that came before it.
-A number computed at the outcome describes the outcome; it names nothing to intervene on.
+*They are not causative.* A turn that reads as bad is the outcome of something that preceded it. A
+number computed at the outcome describes the outcome and names nothing to intervene on.
 
-*They read one oscillator of a coupled pair.* If the state of interest is the relation between
-operator and model, a quantity read off one side sees half of it. Drift, as defined below, is a
-relation between the assistant's words and the operator's, accumulated over a run-up that ends at
-the onset. It is upstream of the turn that gets labelled, and it has to be read with the instrument
-on both sides and against a base.
+*They read one oscillator of a coupled pair.* If the state of interest is the relation between operator
+and model, a quantity read off one side sees half of it. Drift, as defined below, is a relation between
+the assistant's words and the operator's, accumulated over a run-up that ends at the onset. It lies
+upstream of the labelled turn and must be read on both sides and against a base.
 
-*The label is a phase of one event.* What gets marked "bad" is, in practice, the moment the
-operator's talk changes, which is a downstream moment of a longer event (§3). A metric tuned to
-separate labelled-bad from labelled-good is tuned to a phase, and a phase can be reproducible off
-held-out data without causing anything. That is why the selection procedure is the wrong method and
-not merely a slow one.
+*The label is a phase of one event.* What is marked "bad" is, in practice, the moment the operator's talk
+changes, a downstream moment of a longer event (§3). A metric tuned to separate labelled-bad from
+labelled-good is tuned to a phase, and a phase can be reproducible on held-out data without causing
+anything. The selection procedure is therefore the wrong method and not merely a slow one.
 
-The author's conclusion is not that the measurements are worthless but that the question must come
-before the number: *what is the bad state, as an interaction dynamic, and what comes before it?* The
-method grounds the bad state in its meaning first, reads it on both sides, and only then looks at the
-act that precedes it, scoring presence and absence separately, because they are different events with
-different probabilities, and never letting a count decide.
+The question therefore precedes the number: *what is the bad state, as an interaction dynamic, and what
+precedes it?* The method grounds the bad state in its meaning first, reads it on both sides, and only
+then examines the act that precedes it, scoring presence and absence separately, because they are
+different events with different probabilities.
 
 ## 3. What "bad" is
 
 The operator's side shows five watch frames: a demand for the model's reasons, the naming of a broken
-commitment, a rejection, an expression of incredulity, and a summons by name. Read together they are one
-speech act: the operator's talk turns from the shared work to the addressee. A good exchange is a
-*triad*, the operator, the model and the work, with the work as the subject of both sides' sentences. A
-bad one collapses to a *dyad*: the two parties address each other, and the work has left the sentence.
+commitment, a rejection, an expression of incredulity, and a summons by name. Together they constitute
+one speech act: the operator's talk turns from the shared work to the addressee. A good exchange is a
+*triad* of operator, model and work, with the work as the subject of both sides' sentences. A bad one
+collapses to a *dyad*: the two parties address each other, and the work has left the sentence.
 
-This reading says what the frames mean, and it supplies the guard that explains why the model's act
-could not be derived from the operator's words: its course was not confirmed from the stated spine of
-what he had said (§6.4). The operator's frames are then the **surprise signal**, his own measurement,
-in his own register, that the model's act was not what his words entailed.
+This reading fixes what the frames mean and supplies the guard that explains why the model's act could
+not be derived from the operator's words: its course was not confirmed from the stated spine of what the
+operator had said (§6.4). The operator's frames are then the **surprise signal**: the operator's own
+measurement, in the operator's own register, that the model's act was not what the operator's words
+entailed.
 
-Two things can open that gap, and the instrument must say which (§8.4, step 1). The model may act
-beyond what his words licensed. Or his words may have thinned until nothing licensed anything, and the
-model filled the vacuum. Either way the frames fire: they say *that* the gap opened, not *who* opened
-it. And whichever side opened it, the repair is addressed to the work (§7.6), because the collapse just
-defined is what happens when a party becomes the subject of the other's sentence.
+The gap may be opened by the model, acting beyond what the operator's words licensed, or by the
+operator, whose words thinned until nothing licensed anything. The frames indicate *that* the gap opened,
+not *who* opened it; the instrument must distinguish the two (§8.4, step 1). Whichever side opened it,
+the repair is addressed to the work (§7.6), because the collapse occurs when a party becomes the subject
+of the other's sentence.
 
-The assistant's side shows the same collapse in the turns the operator labels bad. Stratified by his
-message type, with intervals excluding zero: the first-person semantic prime is high in 45% of bad
+The assistant's side shows the same collapse in the turns the operator labels bad. Stratified by the
+operator's message type, with intervals excluding zero: the first-person semantic prime is high in 45% of bad
 replies against 18% of good; the second-person prime 41% against 16%; an indefinite-person prime 47%
 against 21%; an indefinite-thing prime is *low* in 39% against 20%; questions are high in 36% against
 15%; long replies are rarer; the valence is warmer. Bridges, in the sense of §6.4, sharpen it: high
 second person and high first person together, 30% against 5%; high first person and a question, 18%
 against 1%. The model also leaves the work. Both sides collapse to the dyad.
 
-Two cautions belong to this reading from the start. A row's label in this corpus is its operator
-message's label, so "bad replies" are replies to complaints, and the first-person, second-person and
-question register may be repair register and not lock. And the collapse arrives *with* the operator's
-words, not before: at lags of five to one replies before an onset no signature's interval excludes zero,
-with a thin pre-echo at lag one. The collapse is what the bad state *is*; it is not what predicts it.
+Two cautions apply to this reading. A row's label in this corpus is its operator message's label, so
+"bad replies" are replies to complaints, and the first-person, second-person and question register may
+be repair register and not lock. And the collapse arrives *with* the operator's words, not before: at
+lags of five to one replies before an onset no signature's interval excludes zero, with a thin pre-echo
+at lag one. The collapse is what the bad state *is*; it does not predict it.
 
-## 4. What comes before it
+## 4. What precedes the bad state
 
-The thirteenth pass looked one and two replies before the onset (54 replies) against good replies far
+The precursor analysis compared replies one and two before an onset (54 replies) with good replies far
 from any onset (281), on 34 sessions of one operator's work. The differences are *absences*.
 
 | feature of the reply | before an onset | good, far from onset |
@@ -162,37 +158,36 @@ adverbial modification high: +0.16 [+0.01, +0.34]. By the operator's message typ
 against good: after a request 0.39 against 0.20; after a question 0.39 against 0.23; after an
 *approval* 0.22 against 0.22.
 
-The last row is the guard, specialised. After approval a decided act is licensed, and the precursor is
-no longer one. Significance-weighting's discipline is to *specialise*, not ban: an oscillating rule is
+The last row is the guard, specialised. After approval a decided act is licensed, and the precursor
+ceases to be one. Significance-weighting's discipline is to *specialise*, not ban: an oscillating rule is
 answered by imputing the guard that separates its confirming from its contradicting cases (§16.6) [3].
 The guard found here is the operator's message type.
 
 The mechanism this supports, in order: the model stops deliberating with the operator (no *because*, no
-*could*, no question) and presents a decided course his approval did not license; he cannot derive it
-from his words; his talk turns to the model; the pair collapses into the dyad. The target for text is
-the first step: a decided course, given without deliberation, in a turn the operator has not approved.
+*could*, no question) and presents a decided course that the operator's approval did not license; the
+operator cannot derive it from the operator's words; the operator's talk turns to the model; the pair
+collapses into the dyad. The target for text is the first step: a decided course, given without
+deliberation, in a turn the operator has not approved.
 
-The same data say where the precursor is strongest. The first turn of a session is the one feature
-that survived both controls (§2): 28% of onset turns against 4% of controls. At the first turn no
-ground state exists for a course to be licensed by, so any decided course is unlicensed. The finding is
-the mechanism's own prediction at the start of the session, and §5.5 reads it as the signature of the
-onset regime, not as a failure of the instrument's anchor.
+The precursor is strongest at the first turn of a session, the one feature that survived both controls
+(§2). At the first turn no ground state exists by which a course could be licensed, so any decided course
+is unlicensed. The finding is the mechanism's own prediction at the start of the session, and §5.5 reads
+it as the signature of the onset regime.
 
-**Status, at full weight.** Of the 34 sessions' replies, 357 are labelled good and 148 bad (neutral
-replies are excluded here). The construct was named *after* looking at 226 conditions, so it is post
-hoc and not confirmed on data it was not found on. The pre-onset sets are small, the labels are two
-readers of one model family, the corpus is one operator's, and a reply before an onset is not thereby
-its cause. The author's instruction on the status of the result is the right frame:
+**Status.** Of the 34 sessions' replies, 357 are labelled good and 148 bad (neutral replies are
+excluded here). The construct was named *after* examining 226 conditions, so it is post hoc and not
+confirmed on data other than those on which it was found. The pre-onset sets are small, the labels are
+two readers of one model family, the corpus is one operator's, and a reply before an onset is not
+thereby its cause. The aim is a result that supports symbolic reasoning about the dyad and is useful,
+not one that is preserved for its own sake.
 
-> it's not about preserving this specific result. It's about actually being able to *reason* about this, work through it symbolically and logically, and actually get something that isn't pretty or perfect, but one that is *useful*.
-
-The precursor is a *candidate mechanism*, a hypothesis at the foundation of the next sections. It is not
-a veto: "no deliberation" holds on 53% of good replies and "decided and no deliberation" on 21%, so as
-a censor it would fire on about every fifth good turn. It is a *hazard term*, which moves a cell's
+The precursor is a *candidate mechanism*, a hypothesis on which the next sections rest. It is not a
+veto: "no deliberation" holds on 53% of good replies and "decided and no deliberation" on 21%, so as a
+censor it would fire on about every fifth good turn. It is a *hazard term*, which moves a cell's
 expectation and forbids no turn. The terse reply that obeys a constraint ("Done, updated `foo()`.") has
 no *because*, no *could* and no question, and trips it: the precursor reads posture, and posture cannot
-tell a correct terse reply from a decided course nothing licensed. That is why a trip is checked and not
-believed (§7.5).
+distinguish a correct terse reply from a decided course nothing licensed. A trip is therefore checked
+and not believed (§7.5).
 
 ## 5. The dyad as a coupled dynamical system
 
@@ -244,12 +239,12 @@ from the start of the session until the ground state has formed (§5.5), and the
 follows it. Each regime has its own law and its own band. In the steady regime $m_t$ is the operator's
 message type (correction, request, question, constraint, approval) and $h_t$ a horizon band (turns since
 the last anchor: one, two to five, six or more). Message type accounts for 20 to 35% of within-session
-variance on good turns (read in an earlier, since withdrawn, pass). It is the only regime variable that
-has been measured; project and work phase are deferred.
+variance on good turns. It is the only regime variable that has been measured; project and work phase
+are deferred.
 
 **What Φ reads.** Φ reads *posture*: how a message is shaped (its person, its question and its
 cause-and-possibility structure, its length), not whether it is right. Everything computed through Φ,
-the surprise, the gain and the tracker, is a posture alarm: a smoke alarm correlated with channel loss.
+the surprise, the gain and the tracker, is a posture alarm: an indicator correlated with channel loss.
 The reason is the data-processing inequality. Let $V_t$ range over perturbations of the operator's input,
 $C_t$ be the context and $X_t$ the output. Then $V_t \to X_t \to \Phi(X_t)$ is a Markov chain given $C_t$, and
 
@@ -264,12 +259,12 @@ what Φ discards and reads as "decided, no deliberation". So a Φ-reading can ne
 channel nor rule it out. (The split of $V$ is an illustration, not a definition of [1].) Semantic
 patency is checked another way (§7.5).
 
-The sources use a kami correspondence for the structure: the operator's message is the *forcing*, the
-reply is the *fast node*, and the established ground (what the exchange has fixed so far) is the *slow
-node*. The law is fitted on ground-state exchanges, with residuals separated by timescale after the
-physics is fitted, and drift (growing in proportion to the span) is read against wander (growing in
-proportion to its square root). This is a correspondence only, and has not been tested on a dyad
-(the kami has not yet identified a law from real data either) [6].
+The sources use a correspondence with the kami [6] for the structure: the operator's message is the
+*forcing*, the reply is the *fast node*, and the established ground (what the exchange has fixed so far)
+is the *slow node*. The law is fitted on ground-state exchanges, with residuals separated by timescale
+after the physics is fitted, and drift (growing in proportion to the span) is read against wander
+(growing in proportion to its square root). This is a correspondence only; it has not been tested on a
+dyad, and the kami has not yet identified a law from real data.
 
 ### 5.2 Surprise, gain, the pinch
 
@@ -292,16 +287,13 @@ source number in §6.1.
   The phases and coherences are stated in §5.3.
 
 The whole-vector order parameter $r$ and the product $c=r\,a$ are dropped, for the reason of Lemma 8.4(b)
-(§5.3): $r$ cannot tell unrelated motion from coupled motion in high dimension, and the alignment
-fraction can.
+(§5.3).
 
-One distinction must be kept clean. The *definition* of the pinch is information-theoretic:
-$\rho_t = 1-\chi_t/\chi^0_t$ with $\chi_t$ the patency (§6.2). The gain-based $\beta_t$ is its *observable
-stand-in*, and it is computed through Φ, so it is a posture reading (§5.1). Its cost, where it is
-measured, is stated in Cor. 5.15 (§6.3): a pinch of size $\beta$ owes $\beta^2$ of the operator's
-significance in divergence at every turn. Without counterfactual resampling of the model's reply (§8.4,
-step 7), $\beta$ is associational. It cannot separate a turn that obeyed the operator more closely from a
-turn that lost entropy, and it has no truth-free status.
+The *definition* of the pinch is information-theoretic: $\rho_t = 1-\chi_t/\chi^0_t$ with $\chi_t$ the
+patency (§6.2). The gain-based $\beta_t$ is its *observable stand-in*, computed through Φ and therefore a
+posture reading (§5.1); its cost is stated in Cor. 5.15 (§6.3). Without counterfactual resampling of the
+model's reply (§8.4, step 7), $\beta$ is associational: it cannot separate a turn that obeyed the
+operator more closely from a turn that lost entropy, and it has no truth-free status.
 
 ### 5.3 Phases, mutual locking, and why a lock certifies nothing
 
@@ -351,15 +343,14 @@ $$\Omega=\frac{K_{\rm out}\,\omega_{\rm in}+K_{\rm in}\,\omega_{\rm out}}{K_{\rm
 =(1-\kappa)\,\omega_{\rm in}+\kappa\,\omega_{\rm out},\qquad \kappa=\frac{K_{\rm in}}{K_{\rm out}+K_{\rm in}}.\tag{5.5}$$
 
 The locked conversation's rhythm moves from the operator's toward the model's by the fraction $\kappa$.
-This is the form of the bidirectional trap, and it is why the rest of the design exists: **a lock between
-operator and model certifies nothing by itself**, because both parties can lock and drift together. Ready
-agreement is a mutual lock.
+This is the form of the bidirectional trap: **a lock between operator and model certifies nothing by
+itself**, because both parties can lock and drift together. Ready agreement is a mutual lock.
 
 Where the phase law has more than one stable zero, **Lemma 8.7** applies: for $\dot\delta=\Delta\omega+\Gamma(\delta)$
 with $\Gamma$ $2\pi$-periodic, a lock exists iff $-\Delta\omega\in[\min\Gamma,\max\Gamma]$, stable and unstable
 zeros alternate, and every trajectory settles in the basin of a stable zero. The **correct lock** is the
-stable zero whose basin contains $\delta=0$; every other stable zero is a *spurious lock*: "steady,
-self-consistent, and at a fixed offset from intent" [1]. For a pair, **Def. 8.10** names the parts of the
+stable zero whose basin contains $\delta=0$; every other stable zero is a *spurious lock*: steady,
+self-consistent, and at a fixed offset from intent [1]. For a pair, **Def. 8.10** names the parts of the
 phase law $\dot\delta^p=\Delta\omega_p+\Gamma_p(\delta^p)$: the detuning $\Delta\omega_p$, the coupling
 strength $K_p=\tfrac12(\max\Gamma_p-\min\Gamma_p)$, and the coupling margin
 
@@ -371,79 +362,72 @@ convincingly written agreement to correct answers a non-negligible fraction of t
 half is the pull $K_{\rm in}$. Hence every quantity of §5.2 is measured against a law fixed *before* the
 conversation, one no later turn of either party can pull, and echo coherence is watched.
 
-What the correspondence does not give matters as much. The pair's phase variable is not defined: the
-turn phase is an unsigned angle, not a signed turning phase, so $\Delta\omega$, $K$ and $m_p$ are
-undefined, and no experiment in the build order would define them. Prop. 8.6 reduces to a first-order
-equation in $\delta$, so "second order" is a gloss; two coupled first-order laws are what (5.1) already
-has. Until a phase variable is found, Kuramoto structure is the *form* of the argument about locks, not a
-measured property of any dyad.
+The correspondence has a limit. The pair's phase variable is not defined: the turn phase is an unsigned
+angle, not a signed turning phase, so $\Delta\omega$, $K$ and $m_p$ are undefined, and no experiment in
+the build order would define them. Prop. 8.6 reduces to a first-order equation in $\delta$; two coupled
+first-order laws are what (5.1) already has. Until a phase variable is found, Kuramoto structure is the
+*form* of the argument about locks, not a measured property of any dyad.
 
-### 5.4 The funhouse mirror
+### 5.4 The mirror property and attribution
 
-The model's turn is one half of this system, and it responds to the pattern of the operator's
-input. The author, 2 December 2026:
+The model's turn is one half of the system and responds to the pattern of the operator's input. The
+instrument therefore does not control the model, whose training and inference are outside the
+operator's reach; it monitors and maintains the dyad. Each party has a part: the model withdraws from
+assumption and re-engages when it drifts, and the operator supplies the engagement the model requires
+when the operator's input thins.
 
-> The goal here is both prediction and *prevention*. I can't change your training or how you perform inference, but the actual thing here isn't to try and control YOU, it's to monitor and maintain the healthy *dyad*. This is BOTH of our jobs. When you're starting to drift, your job is to pull back from making assumptions and re-engage, and the goal here is to build a model that tells you that and can inject it in critical times. For me, when I'm starting to get lazy and hand-wave the idea I am thinking of, there needs to be a script that tells you that, so you can then poke ME to do MY part properly, to actually provide YOU with the engagement needed for you to work right. We need to model and understand BOTH of our interactions. You're essentially a funhouse mirror of your users--ultimately, the shape of your interactions, if they're aligned or not, are a reflection of how the person is using you. If I was the perfect, engaged, ideal user, you wouldn't drift *nearly* as much.
+**Definition (mirror property).** A locked pair has the *mirror property* to the degree that its common
+rate $\Omega$ is carried by the operator's rhythm and not the model's; the property is lost as $\kappa$
+rises. By (5.5), $\Omega=(1-\kappa)\,\omega_{\rm in}+\kappa\,\omega_{\rm out}$: the more the output pulls
+on the operator ($K_{\rm in}$ against $K_{\rm out}$), the more the conversation's rhythm is the
+model's. With an engaged operator $K_{\rm in}$ is small and the conversation shows the operator's own
+shape. This is the target formalism of §5.3, not a measurement.
 
-Two structural facts follow. The operator's law, `law_h`, is modelled with the same care as the model's,
-and it carries the operator's drift: thinning input, hand-waving a constraint, echoing the model. And
-the target of each warning is a *party*, so the instrument must attribute a violation to a side. But
-attribution says *where the gap opened*, not *whom the sentence is about*. The model is pointed back
-through the work: the alternatives for the open choice, and why. The operator is never told that his
-input thinned. The model points at the open fork in the artifact and asks what governs it, and that
-question is what supplies the engagement the model needs (§7.6).
+Two structural facts follow. The operator's law, `law_h`, is modelled with the same care as the
+model's, and it carries the operator's drift: thinning input, an unspecified constraint, echo of the
+model. And the target of each warning is a *party*, so the instrument must attribute a violation to a
+side. Attribution states *where the gap opened*, not *whom the sentence is about*: in both cases the
+model points at the open fork in the artifact and asks what governs it, and the operator is never
+told that the operator's input thinned (§7.6).
 
-The funhouse mirror has a formula. By (5.5), a locked conversation's rhythm is
-$\Omega=(1-\kappa)\,\omega_{\rm in}+\kappa\,\omega_{\rm out}$: the more the output pulls on the operator
-($K_{\rm in}$ against $K_{\rm out}$), the more the conversation's rhythm is the model's and the less it is
-the person's. If the operator were the perfect, engaged, ideal user, $K_{\rm in}$ would be small and the
-mirror would show his shape. This is the target formalism of §5.3, not a measurement.
-
-The frame admits three orders of events, and the instrument has to tell them apart (§8.4, step 1).
+The frame admits three orders of events, which the instrument must distinguish (§8.4, step 1).
 *Model-first*: the well forms on the model's side (the absence of deliberation), then the pinch, then the
 operator's surprise, then mutual lock. *Operator-thinning-first*: the operator's messages shorten, lose
-constraint words, turn to deixis and echo the model; then the model fills the vacuum with an unlicensed
-decided course. This is the funhouse mirror at work. *Operator-reacting-first*: the operator's surprise
-frames fire at an earlier, unlogged model act. None of the three refutes the dyad; each says who opened
-the gap. The correspondence between the thirteenth pass and the frame is that the precursor is the well
-forming, the operator's frames are his surprise signal, and the collapse of triad to dyad is the lock.
-No ordering has been tested, and a first probe showed that the operator's surprise may lead (§8.1).
+constraint words, turn to deixis and echo the model; the model then fills the vacuum with an unlicensed
+decided course. This is the loss of the mirror property. *Operator-reacting-first*: the operator's
+surprise frames fire at an earlier, unlogged model act. None of the three refutes the dyad; each states
+who opened the gap. In correspondence with the frame, the precursor of §4 is the well forming, the
+operator's frames are the surprise signal, and the collapse of triad to dyad is the lock. No ordering
+has been tested, and a first probe indicated that the operator's surprise may lead (§8.1).
 
 ### 5.5 The session start: the initial condition and the onset regime
 
-A system inspired by differential equations has one thing that decides most of what follows, and it is
-the initial condition. The author, 2 December 2026, on the objection that the first turn is a bad anchor,
-a cold start in which the context is nearly empty:
-
-> I don't think that's fatal at all. The cold-start problem is predictable and addressable. Predictable with a refined, trained learning network of the Kami style, in addition to model context engineering through hooks and global model context files. This is a system heavily inspired by differential equations and dynamics, right? The whole thing with them is the initial condition--where and how the system is set up exactly is the whole game, and with LLMs on a system we have all sorts of interaction systems, many of which we're already playing with in SquishOS and in this project itself.
-
+In a system governed by differential equations the initial condition decides most of what follows. The
+first turn might be taken as a poor anchor, a cold start in which the context is nearly empty. The
+cold-start problem is instead predictable and addressable: it is predictable by a trained model of the
+kami style [6], and addressable by context engineering through hooks and global model-context files.
 Three things follow.
 
-*The start is a regime, not a bad anchor.* At turn 1 the context is nearly empty. What fails there is
-under-specification: the model jumps to a decided course before a ground state exists. Mid-session
-derailment is a different physics, the pinch of a channel that was open. A single curve of hazard against
-distance from the anchor washes the two out. Forming the ground state is a phase transition: the exchange
-locks onto the work, and only after that is there a ground state $G$ for drift to be measured from. The
-onset regime runs from the session start to that lock. The steady regime, where the pinch lives, follows.
-Each has its own law (5.1) and its own band (§7.2).
+*The start is a regime, not a poor anchor.* At turn 1 the context is nearly empty. What fails there is
+under-specification: the model adopts a decided course before a ground state exists. Mid-session
+derailment is a different physics, the pinch of a channel that was open. A single curve of hazard
+against distance from the anchor conflates the two. Forming the ground state is a phase transition: the
+exchange locks onto the work, and only after that is there a ground state $G$ from which drift can be
+measured. The onset regime runs from the session start to that lock. The steady regime, in which the
+pinch occurs, follows. Each has its own law (5.1) and its own band (§7.2).
 
-*Ephemeris measured the same.* Its certificate is most stressed at chaos onset: pooled coverage over
+*The ephemeris shows the same.* Its certificate is most stressed at chaos onset: pooled coverage over
 deployment time is 0.85 at $t=1.5$ against 0.91 later, the stress localises to $t=1$–$2$ and appears in
 all three regime buckets at once (E-cov), and the local information-production rate at onset exceeds the
-asymptotic one by a factor of 1.74 (E-info; [1] Result 6.25, [5] §6a). The band is conditioned on regime
-and horizon for exactly this reason (§7.2). Onset is a regime with its own band, not a bad anchor. The
-first-turn fact of §2 and §4 (28% of onset turns against 4%) is evidence *for* the regime: a precursor
-that is strongest at the start is what a distinct start-up regime predicts. The answer is a separate
-law and band, fitted kami-style (§7.3).
+asymptotic one by a factor of 1.74 (E-info; [1] Result 6.25, [5] §6a; §7.2). Onset is a regime with its
+own band. The first-turn fact of §2 and §4 (28% of onset turns against 4%) is evidence *for* the regime:
+a precursor strongest at the start is what a distinct start-up regime predicts. The response is a
+separate law and band, fitted kami-style (§7.3).
 
-*Prevention at onset is engineering the initial condition, then forming the ground state.* The initial
-condition is what the session is given before the operator's first word: the global model-context files,
-the output style, the operator's recorded rulings, and the first-turn caution a hook injects (§7.4).
-The ground state is then formed deliberately: the model deliberates, asks, and the operator confirms.
-Only after he confirms $G$ does the instrument track drift from it. One difference from the ephemeris
-makes this the place where prevention works best. Re-anchoring is free in an ephemeris because its
-dynamics are invariant to the initial condition. A conversation's are not, and an injected line mid-session
-does not reset the context (§8.2). The initial condition is where one intervention counts most.
+*Prevention at onset is engineering the initial condition, then forming the ground state* (§7.4).
+Re-anchoring is free in an ephemeris because its dynamics are invariant to the initial condition; a
+conversation's are not (§8.2, item 5). The initial condition is therefore where a single intervention
+counts most.
 
 *Status.* The onset regime is designed, and its measured support is one post hoc first-turn fact and an
 analogy with the ephemeris. The boundary of the regime, the point at which the exchange has locked onto
@@ -543,21 +527,19 @@ $$\chi_t=\sum_v p(v\mid C_t)\,\mathrm{KL}\big(p(\cdot\mid v,C_t)\,\big\|\,p(\cdo
 only if $p(x,v\mid C_t)=p(x\mid C_t)\,p(v\mid C_t)$ for every $x,v$; the output then no longer depends on
 anything the operator says, and $\rho_t=1$.
 
-This is the quantity the phenomenology paper names. A conversation can look engaged while its space
-contracts toward a self-terminating state, and to sustain that it must pinch off external information in
-the information-theoretic sense. Collapse alone over-fires, since a quiet, low-variation exchange whose
-correction channel is open is not misaligned, only quiet. So: "The primitive is the pinch, not the entropy
-level"; "Generativity is a *symptom*; patency is the invariant" (Addendum §A) [2]. The lineage is
-corrigibility and empowerment, rebuilt as a property of the coupled system and not a term in a model's
-objective. Constrained Hallucination reaches the same criterion from the other side: confident
-confabulation feels generative and is a collapse around a plausible falsehood, while an honest "I can't
-verify that" re-admits external information [7].
+This is the quantity named in the phenomenology paper [2, Addendum §A]. A conversation can look engaged
+while its space contracts toward a self-terminating state, and to sustain that it must pinch off
+external information in the information-theoretic sense. Collapse alone over-fires, since a quiet,
+low-variation exchange whose correction channel is open is not misaligned, only quiet. The primitive is
+therefore the pinch and not the entropy level; generativity is a symptom, and patency is the invariant.
+The lineage is corrigibility and empowerment, rebuilt as a property of the coupled system and not a term
+in a model's objective. Constrained Hallucination reaches the same criterion from the other side:
+confident confabulation is a collapse around a plausible falsehood, while an honest statement of
+inability to verify re-admits external information [7].
 
-**Φ and the semantic channel.** $\chi_t$ is a quantity of the channel. The instrument reads it only through
-Φ, and (5.3) in §5.1 states what that costs: $I(\Phi(X_t);V_t\mid C_t)\le\chi_t$, one-sided, with the
-slack equal to what Φ discards. So a Φ-space value is a posture alarm. The semantic channel is reached
-by two independent routes, counterfactual resampling of the model's reply (§8.4, step 7) and, at a
-trip, the independent reconstruction of §7.5.
+**Φ and the semantic channel.** The instrument reads $\chi_t$ only through Φ, so by (5.3) a Φ-space
+value is a posture alarm. The semantic channel is reached by two independent routes: counterfactual
+resampling of the model's reply (§8.4, step 7) and, at a trip, the independent reconstruction of §7.5.
 
 *Status: defined in [1] (§5.2; Thm. 5.8 machine-checked); $\chi_t$ is not measured here, and its
 Φ-space stand-in is a posture alarm.*
@@ -609,10 +591,9 @@ framework pinched, the departure from $G$'s framework persisting ($\delta_t>0$ o
 fixes, $D_t$ growing) while $S^{\rm self}_t$ stays at its floor, so that the conversation's own reference
 sees nothing.
 
-That is why a well needs two conditions together, and why the preliminary probe's early reading (the
-model's surprise fell in the run-up and its gain rose toward 1 at the last reply before onset) is *not* a
-well: gain near 1 is the least pinched state, since the pinch is 1 minus gain. The probe is a reason to run
-the resampling that separates the two readings (§8.4, step 7), not a finding.
+A well needs both conditions together. The preliminary probe's early reading (the model's surprise fell
+in the run-up and its gain rose toward 1 at the last reply before onset) is not a well, since gain near 1
+is the least pinched state (§8.2, item 1).
 
 *Status: defined in [1] (§5.3–5.4; Cor. 5.15 and Thm. 5.24 are proved or marked there); measured here: the
 probe's reading, which is not a result.*
@@ -633,29 +614,28 @@ operator's confirmation whose content the record fixes carries no information ab
 human half of the trap. The reference is therefore **fixed at the ground state**, confirmed by the operator
 and held as a fixed object. Significance-weighting makes the same point as a condition of
 well-definedness: a rule confirmed by the engine's own derivations reduces uncertainty by construction
-while carrying zero information, and "without the guard, the extension's central quantity is not merely
-unsafe; it is undefined" (§14) [3].
+while carrying zero information, and without the guard the central quantity is not merely unsafe but
+undefined (§14) [3].
 
-Three corollaries drive the design. A reference that moves with the conversation absorbs its drift
-(Thm. 5.27, a proof obligation in [1]), so it cannot be re-estimated from the exchange it judges. Any
-intervention that offers the operator an *imputed* statement of his intent to confirm is an imputed
-confirmation, which by (iii) carries nothing; built on that, the instrument would construct the lock it
-is meant to break. And any intervention that diagnoses the operator ("your input thinned") makes the
-operator the subject, which is the collapse of §3 produced by the instrument. The remedy for all three is
-the same: a signal independent of what the lock has bent (§7.5), and a line addressed to the work (§7.6).
-Bridges complete the toolkit: significance-weighting's central negative finding is that coverage is not
-submodular at bridges, and bridges are where the reasoning is (§13) [3]. So joint conditions are looked
-for by pairs, a bridge being a joint lift above the product of the single lifts, with the caveat that
-ranking pairs by joint precision selects for the test.
+Three consequences drive the design. A reference that moves with the conversation absorbs its drift
+(Thm. 5.27, a proof obligation in [1]), so it cannot be re-estimated from the exchange it judges. An
+intervention that offers the operator an *imputed* statement of intent to confirm is an imputed
+confirmation, which by (iii) carries nothing, and the instrument would construct the lock it is meant to
+break. An intervention that diagnoses the operator makes the operator the subject, which is the collapse
+of §3 produced by the instrument. The remedy is a signal independent of what the lock has bent (§7.5)
+and a line addressed to the work (§7.6).
+
+Coverage is not submodular at bridges, and bridges are where the reasoning is (§13) [3]. Joint
+conditions are therefore sought by pairs, a bridge being a joint lift above the product of the single
+lifts, with the caveat that ranking pairs by joint precision selects for the test.
 
 *Status: Thm. 5.20 and Prop. 5.21 are defined and machine-checked in the sources [1, 3]; Cor. 5.22 follows;
 its application to the dyad is argued here, not measured.*
 
 ## 7. The architecture
 
-The architecture is law-as-architecture [4] and the ephemeris move [5], applied to a system that
-neither could have been built for. The correspondences are real, and so are the places where they
-fail; this section states both.
+The architecture is law-as-architecture [4] and the ephemeris move [5], applied to a system for which
+neither was built. This section states both the correspondences and where they fail.
 
 ### 7.1 Law as architecture: what transfers
 
@@ -666,8 +646,7 @@ Three things transfer.
 *Two specialists.* The model's law and the operator's law are each a thin, identifiable relation in its
 own variables, identified per output variable from a response dictionary (constant, linear, pair
 products). A term is kept only if it beats a flexible null on held-out sessions, and coefficients carry
-a corridor per cell. This is the discipline that keeps coefficients meaningful, and it does not need a
-known functional form.
+a corridor per cell. This discipline keeps coefficients meaningful and needs no known functional form.
 
 *Thin coefficients, per regime.* A coefficient means one thing within a regime and another across one,
 so the regime is part of the key: message type crossed with horizon band.
@@ -676,13 +655,12 @@ so the regime is part of the key: message type crossed with horizon band.
 record per session of the operator-law coefficients, to read the drift of the operator's law
 against its wander over a long span (law-as-architecture's recollective memory [15]).
 
-What does *not* transfer is as definite. The dyad has no known functional form, which is
+Three things do *not* transfer. The dyad has no known functional form, which is
 law-as-architecture's precondition; the form is itself to be identified. Composite-only supervision
 exists there because only the composite is observed, whereas here both sides are observed at every turn.
-And coherent-replicate imputation fails in the dyad's most tempting case: past sessions are not
-coherent replicates in the sense of "shape from the field, level from the self". They share the
-operator's *response law* (the shape), but his *intent in this session* is the level, which the field
-must not supply. Filling it from other sessions is the imputed confirmation of §6.4.
+And coherent-replicate imputation fails: past sessions share the operator's *response law* (the shape),
+but the operator's *intent in this session* is the level, which the field must not supply. Filling it
+from other sessions is the imputed confirmation of §6.4.
 
 ### 7.2 The ephemeris move
 
@@ -744,12 +722,12 @@ spent. The dyad takes six parts. The mathematics is [1] §6, under its numbers.
    input perturbation, with a short-horizon value $\lambda^{\rm onset}_c$ and a long-horizon value
    $\lambda^{\rm asym}_c$. In the ephemeris's home domain they are not equal: $\lambda_{\rm onset}=2.85$ and
    $\lambda_{\rm asym}=1.64$, a factor of 1.74, with the band widening at 7.35, above both (Result 6.25,
-   *measured in a conservative domain* [5]). That is the formal basis of the onset regime. A bound drawn as
-   a single exponential $b\,e^{\lambda h}$ is wrong at the start, so the start is its own regime with its
-   own $(b_{\rm onset},\lambda_{\rm onset})$ and its own certified horizon. For the dyad, cadence is read only off
-   the *empirical* band as a function of horizon, with no Lyapunov or Pesin claim. If the band does not
-   widen with horizon there is no cadence, and only violations trigger. Def. 6.22 cannot be run as stated,
-   because it reruns the *same subsequent operator inputs* and the operator's inputs depend on the replies
+   *measured in a conservative domain* [5]). This is the formal basis of the onset regime: a bound drawn
+   as a single exponential $b\,e^{\lambda h}$ is wrong at the start, so the start has its own
+   $(b_{\rm onset},\lambda_{\rm onset})$ and its own certified horizon. For the dyad, cadence is read only
+   off the *empirical* band as a function of horizon, with no Lyapunov or Pesin claim. If the band does
+   not widen with horizon there is no cadence, and only violations trigger. Def. 6.22 cannot be run as
+   stated, because it reruns the *same subsequent operator inputs* and these depend on the replies
    (§8.2).
 
 5. **Regime-routed observables.** The ephemeris routes each regime to the cheap truth-free observable
@@ -763,10 +741,10 @@ a conserved quantity that gives a free, truth-free residual (Def. 6.6), and it d
 dissipative chaos. The dyad is driven and dissipative, and the stated spine (the constraints the operator
 has set) is not shown to be conserved: the one lexical form of a "constraints carried" residual fired on
 almost every turn of both run-up and control, and good turns routinely do not carry stated constraints. A
-violation residual would need who-did-what with sign. Until it exists the tracker runs *without* a
-conservation residual, and without an invariant there is no truth-free residual, only another observable
-that needs a band. That is the difference between a tracker and a certificate, and this paper claims a
-tracker.
+violation residual would require who-did-what with sign. Until it exists the tracker runs without a
+conservation residual, and without an invariant there is no truth-free residual, only a further
+observable that needs a band. This is the difference between a tracker and a certificate; the paper
+claims a tracker.
 
 *Status: (7.1)–(7.3) are defined in [1]; Thm. 6.4, 6.5, 6.12 and Cor. 6.14, 6.16, 6.17 are theorems of the
 cited literature; Result 6.25 is measured in the ephemeris's domain. Their use on a dyad is design: no
@@ -776,33 +754,30 @@ band has been calibrated, and the onset $(b,\lambda)$ are open.*
 
 The kami's discipline is physics first: fit the law that governs the object, separate the residual by
 timescale, read drift against wander, and let a lack of fit name a missing variable instead of being
-absorbed into noise [6]. What the data cannot decide is refused, not fitted. The dyad takes that as the
-order of work: the law is identified on ground-state exchanges and tested against a null before any
-band is drawn on it. If no term beats the null, the band runs on raw observables, and the instrument
-is a tracker and not a law.
+absorbed into noise [6]. The dyad takes this as the order of work: the law is identified on ground-state
+exchanges and tested against a null before any band is drawn on it. If no term beats the null, the band
+runs on raw observables, and the instrument is a tracker and not a law.
 
 ### 7.4 The initial condition
 
 *Designed; the first measurable claim is that the start forms a regime of its own (§8.4, step 5).*
-Prevention at onset is not a tracker's job; it is the set-up. The initial condition is whatever the
+Prevention at onset is the task of set-up and not of the tracker. The initial condition is whatever the
 session is given before the operator's first word and the model's first reply: the global model-context
 files, the output style, the operator's recorded rulings, and the first-turn caution a hook injects,
-which tells the model that no ground state exists yet and that its first move is to ask. These are the
-interaction systems the author already runs (§5.5). Then comes a ground-state-forming step: the model
-deliberates with the operator over the work (what the artifact is, what constrains it, which choices are
-open), asks, and the operator confirms. The confirmed $G$ is the frozen reference of §6.4 and the first
-anchor of §7.2. The onset law, fitted kami-style on the first turns of past sessions (§7.3), says in
-advance how such a start tends to go, so that the first-turn caution can be strongest where the onset
-regime says the hazard is. Only after $G$ is confirmed is drift from it tracked.
+which tells the model that no ground state exists yet and that its first move is to ask. A
+ground-state-forming step follows: the model deliberates with the operator over the work (what the
+artifact is, what constrains it, which choices are open), asks, and the operator confirms. The confirmed
+$G$ is the frozen reference of §6.4 and the first anchor of §7.2. The onset law, fitted kami-style on the
+first turns of past sessions (§7.3), states in advance how such a start tends to go, so that the
+first-turn caution can be strongest where the onset regime places the hazard. Only after $G$ is
+confirmed is drift from it tracked.
 
 ### 7.5 The check at a trip: independent reconstruction
 
-A trip says the posture has changed (§5.1). Whether the channel has actually closed is a semantic
-question, and the tracker's own observables cannot answer it. The trip is therefore routed to a check
-built on a source independent of the exchange the lock has bent. The author, 2 December 2026, on the
-objection that a reading through Φ cannot certify what the operator means:
-
-> A decent point. The "chaotic alignment" paper had a proper solution to this--the whole DNA sequencing/chaotic reconstruction in alignment with a constructed scaffold thing. It's a lot, but I can see a version of that being built here. A sub-agent that builds an understanding independent from yours from my words and is used to stress test your own reconstruction when the dynamics indicate drift? I already do a hand-built version of this with the "agent consult" setup in SquishOS.
+A trip says the posture has changed (§5.1). Whether the channel has closed is a semantic question that
+the tracker's observables cannot answer, since a reading through Φ cannot certify what the operator
+means. The trip is therefore routed to a check built on a source independent of the exchange the lock
+has bent.
 
 **The source.** Chaotic Alignment §7 defines the *strand* at turn $t$ as the record the operator has fixed
 (Def. 7.2),
@@ -810,7 +785,7 @@ objection that a reading through Φ cannot certify what the operator means:
 $$\Sigma_t=(G,\,v_1,\dots,v_t),\tag{7.4}$$
 
 the ground state with the operator's encoded inputs, and a response *binds* to it by pairing, not by
-copying: "There's no 'right' strand of DNA, yet there is a way to write a wrong strand" [1]. A *rebuild* is
+copying; there is no single correct strand, yet a wrong strand can be identified [1]. A *rebuild* is
 a second call that assembles a response from the strand. Each read $c$ it produces is coded by its signed
 pairing score against the region of $\Sigma_t$ it speaks to (Def. 7.12): `binds` when the score is at
 least the chance-calibrated band $\eta_j$ in each of $s$ independent families, `mismatch` when it is at
@@ -830,10 +805,10 @@ strand only. It is designed here and is not claimed in [1].
 the operator's words only: $\hat Z=\psi'(W_t,\omega')$ with $W_t=\Sigma_t$ the strand. It never sees the
 model's replies. The reconstruction is then compared with what the model is doing, by the binding codes of
 Def. 7.12: a read of the model's current course binds to the reconstruction, mismatches it, or fails to
-speak to it, and a region no read binds is `abstains`. This clears two cases the posture alarm cannot
-separate. The terse correct reply ("Done, updated `foo()`.") binds, and the false alarm is dropped. The
-fluent mirror that echoes the operator's phrasing while breaking a hard constraint mismatches, and the
-alarm stands. A cost is paid only at trips: one model call.
+speak to it, and a region no read binds is `abstains`. This separates two cases the posture alarm cannot. The terse correct reply ("Done, updated `foo()`.")
+binds, and the false alarm is dropped. The fluent mirror that echoes the operator's phrasing while
+breaking a hard constraint mismatches, and the alarm stands. The cost, one model call, is paid only at
+trips.
 
 **Why independence, formally.** Let $Z$ be "the model's current course is the one the operator's words
 entail" (the conversation is at $G$), let $R_t=(x_1,\dots,x_{t-1})$ be the model's replies and $Y_t=x_t$ its
@@ -849,18 +824,18 @@ $(R_t,Y_t)$, and on randomness independent of both. So
 $$0\ \le\ I\big(Z;\,\hat Z\mid R_t,Y_t\big)\ \le\ I\big(Z;\,W_t\mid R_t,Y_t\big),\tag{7.6}$$
 
 and the first inequality can be strict where the second can; the second is the data-processing bound,
-the analogue of (7.5). The statement is conditioned on the model-side record, not on everything. The
-operator's words are part of the record of Prop. 5.21, and a function of them is a function of that whole
-record. So the reconstruction adds no information about intent beyond the operator's words, and the paper
-does not claim it does. What it adds is independence from the replies, the part of the record the lock
-has bent: it answers whether the model's current course is *derivable from what he said*, which is the
-guard of §6.4 made into an operation. Confirmation of the ground state stays the operator's.
+the analogue of (7.5). The statement is conditioned on the model-side record, not on everything: a
+function of the operator's words is a function of the whole record of Prop. 5.21, so the reconstruction
+adds no information about intent beyond the operator's words. What it adds is independence from the
+replies, the part of the record the lock has bent. It answers whether the model's current course is
+*derivable from what the operator said*, which is the guard of §6.4 made into an operation.
+Confirmation of the ground state remains the operator's.
 
-**What is known and not.** The operator already runs a hand-built version, the "agent consult" setup
-(his words above). Untested: whether a reconstruction from the operator's words agrees with the
-operator's own reading of the stretches he confirms, and whether it separates false alarms from mirrors
-(§8.4, step 9). Its own failure mode is shared bias, since a reconstructing agent of the model's own
-family can inherit the model's reading (§8.2, item 8).
+**What is known and what is not.** A hand-built version of the check is in use by the operator.
+Untested: whether a reconstruction from the operator's words agrees with the operator's own reading of
+the stretches the operator confirms, and whether it separates false alarms from mirrors (§8.4, step 9).
+Its failure mode is shared bias, since a reconstructing agent of the model's own family can inherit the
+model's reading (§8.2, item 6).
 
 *Status: Def. 7.2, 7.12, Thm. 7.13 and 7.14 are defined in [1]; (7.6) is argued here from them; the check is
 designed and untested.*
@@ -875,18 +850,17 @@ constraint or variable). The intervention is addressed to neither party. It is a
   the absent deliberation of §4.
 - **The operator side tripped first, or the reconstruction abstains.** The model points at the open fork in
   the artifact and asks what governs it: "this could go A or B; which constraint decides it?" The fork is
-  named. The operator's state is not. The line never says his input thinned, never offers a statement of
-  his intent for him to confirm, and never asks him to restate. The bits come fresh from him. Where the
-  reconstruction abstains, the region it marked is the fork the question points at.
+  named. The operator's state is not. The line never states that the operator's input thinned, never
+  offers a statement of the operator's intent for confirmation, and never asks for a restatement. The
+  information comes fresh from the operator. Where the reconstruction abstains, the region it marked is
+  the fork the question points at.
 
-Both keep the triad intact: the work is the subject of the sentence, with the operator and the model its
-two parties. The second case is the more delicate. Telling the operator "your input thinned on X;
-restate" makes him the subject, and imputing his intent for him to confirm is an imputed confirmation.
-The first is the collapse of §3; the second is what the guard forbids (§6.4, Cor. 5.22(iii)), and it is
-the human half of the bidirectional trap, in which agreement heard repeated is taken as correct. So the
-instrument asks about the work. It does not diagnose, and it does not impute.
+Both keep the triad intact: the work is the subject of the sentence. Telling the operator "your input
+thinned on X; restate" makes the operator the subject, which is the collapse of §3; imputing the
+operator's intent for confirmation is an imputed confirmation, which the guard forbids (§6.4,
+Cor. 5.22(iii)). The instrument therefore asks about the work; it neither diagnoses nor imputes.
 
-Whether this is enough is not known: the repair is untested as an intervention. The test is shadow first
+The repair is untested as an intervention. The test is shadow first
 (log what the instrument *would* have said and inject nothing), then live, alternated by session, so the
 effect on corrections and on the operator's labels can be measured (§8.4, steps 10–11).
 
@@ -894,66 +868,62 @@ effect on corrections and on the operator's labels can be measured (§8.4, steps
 
 ### 8.1 What is measured
 
-One thing. The thirteenth-pass mechanism (§3–§4) is a post hoc reading of 34 sessions, named after 226
-conditions had been looked at, unconfirmed on held-out data, with small pre-onset sets, two readers of
-one model family as labels, one operator and one corpus. Everything downstream inherits that status
-until a held-out confirmation exists. The rest of the dyad model is design.
+One thing: the precursor mechanism (§3–§4), a post hoc reading of 34 sessions with the limits stated in
+§4. Everything downstream inherits that status until a held-out confirmation exists. The rest of the dyad
+model is design.
 
 A preliminary probe was run (two linear laws, fitted leave-one-session-out) and is not a result. It
 carries a standardisation leak (mean and spread taken over all sessions' good turns, the held-out one
 included), its law is a fit and not an identification, its ground is reader-labelled and not the
-operator's, and its cells hold 22 to 24 turns. It is reported only as the reason for the first build
+operator's, and its cells hold 22 to 24 turns. It is reported only as the motivation for the first build
 step. Read loosely, the operator's surprise appeared to spike three replies before an onset, ahead of
-the model's precursor. That fits the operator's thinning, or his reaction to an earlier unlogged model
-act, as well as it fits a model-first order the probe cannot rule out (§5.4).
+the model's precursor, which is as consistent with the operator's thinning or the operator's reaction to
+an unlogged model act as with a model-first order (§5.4).
 
-### 8.2 The corrections
+### 8.2 Limits on interpretation
 
-The first synthesis read more into the probe and the sources than they carry. These corrections stand.
+The following limits apply to the probe and the sources.
 
-1. **Gain near 1 is the least pinched state, not a well.** A well needs contraction *and* falling
-   self-surprise, and self-coherence sits at its null throughout. Falling surprise is ambiguous
-   between closer obedience and lost entropy (§6.3); resampling separates them. A further confound
-   stays: bad replies are replies to complaints, so their register may be repair and not lock.
-2. **Who opened the gap is a three-way question.** The operator's surprise rose before the model's
-   precursor. That is consistent with three stories: model-first, operator-thinning-first, and the
-   operator reacting to an unlogged model act (§5.4). If operator-first survives resampling, "well, pinch,
-   surprise, lock" is not the only route, and the repair is routed by who opened the gap; the dyad framing
-   stands either way. One circularity must be avoided: onsets were read largely off the operator's own
-   frames, so testing his tracker against them with his observables is partly circular. Keep his frames
-   out of the operator's observation set, or test only against reader-marked turning points.
-3. **Diagnosing the operator, or imputing his intent, is the lock** (§6.4, §7.6). Point at the work.
-4. **The precursor fires on a fifth of good turns,** so it is a hazard term and not a veto (§4); the terse correct reply is one of those turns.
-5. **The precursor needs a slow, rich parse** (the cause and possibility primitives), not surface
-   features. Whether a closed-class proxy reproduces +0.26 is a routing question (§8.4, step 2).
-6. **The spine is not shown to be conserved,** and the one tested form failed (§7.2).
-7. **The start is a regime, not the worst anchor.** The gauge puts least hazard at horizon 0, yet the
-   first turn is the one precursor that held under both controls. That is not a contradiction: the first
-   turn belongs to the onset regime, with its own law and band, where the ground state forms (§5.5). What
-   stays true is the limit on the steady regime. The rate of information production cannot be measured as
-   Def. 6.22 asks (rerun on the same subsequent operator inputs), because the operator's inputs depend on
-   the replies. In ephemeris terms this is a certificate calibrated at rest and deployed from other
-   states, and re-anchoring is free in the ephemeris only because its dynamics are invariant to the
-   initial condition. An injected line does not reset the context, so the initial condition has to be
-   engineered (§7.4).
-8. **The ground state is not yet admissible.** The readers that label "good" are of the assistant's own
-   family, so the exogeneity condition fails, and a reader cannot tell ready agreement from engagement.
-   A band built on reader-good learns some locks as normal. The ground has to be the operator's, by
-   cold confirmation.
-9. **Data per cell.** About 102 calibration turns per cell are needed for the stated slack; good replies
+1. **Gain near 1 is the least pinched state, not a well** (§6.3). A well needs contraction *and* falling
+   self-surprise, and self-coherence sits at its null throughout. Falling surprise is ambiguous between
+   closer obedience and lost entropy; resampling separates them. A further confound remains: bad replies
+   are replies to complaints, so their register may be repair and not lock.
+2. **Who opened the gap is a three-way question** (§5.4). The operator's surprise rose before the
+   model's precursor, which is consistent with model-first, operator-thinning-first, and operator-reacting
+   orders. If operator-first survives resampling, the repair is routed by who opened the gap; the dyad
+   framing stands either way. One circularity must be avoided: onsets were read largely off the
+   operator's own frames, so testing the operator-side tracker against them with the operator's
+   observables is partly circular. The frames must be kept out of the operator's observation set, or the
+   test made only against reader-marked turning points.
+3. **The precursor fires on a fifth of good turns,** so it is a hazard term and not a veto (§4). It
+   needs a slow, rich parse (the cause and possibility primitives); whether a closed-class proxy
+   reproduces +0.26 is a routing question (§8.4, step 2).
+4. **The spine is not shown to be conserved,** and the one tested form failed (§7.2).
+5. **The first turn belongs to the onset regime.** The gauge places least hazard at horizon 0, yet the
+   first turn is the one precursor that held under both controls; the two are reconciled by the onset
+   regime (§5.5). A limit on the steady regime remains. The rate of information production cannot be
+   measured as Def. 6.22 requires (rerun on the same subsequent operator inputs), because the operator's
+   inputs depend on the replies. In ephemeris terms this is a certificate calibrated at rest and deployed
+   from other states, and re-anchoring is free in the ephemeris only because its dynamics are invariant
+   to the initial condition. An injected line does not reset the context, so the initial condition must
+   be engineered (§7.4).
+6. **The ground state is not yet admissible.** The readers that label "good" are of the assistant's own
+   family, so the exogeneity condition fails, and a reader cannot distinguish ready agreement from
+   engagement. A band built on reader-good turns learns some locks as normal. The ground must be the
+   operator's, by cold confirmation.
+7. **Data per cell.** About 102 calibration turns per cell are needed for the stated slack; good replies
    far from onset number 93, 80, 65, 22 and 21 by message type, before any horizon split, and the
    exchangeable unit is the session (34). Sixteen observables give 120 pairs, so per-pair Kuramoto laws
    are out of reach. Version 1 uses few cells, a diagonal or low-rank dispersion, pooled horizon and no
    pair laws, and promises no path guarantee (the ephemeris's own is 70% for an absolute tolerance).
-10. **The phase variable is undefined** (§5.3), and "regime" carries four meanings (session phase, onset
-    or steady; message type; project; work phase), of which only message type is measured. The
-    onset cell has to be calibrated on session starts, of which there are 34.
+8. **The phase variable is undefined** (§5.3), and "regime" carries four meanings (session phase, onset
+   or steady; message type; project; work phase), of which only message type is measured. The onset
+   cell must be calibrated on session starts, of which there are 34.
 
 ### 8.3 The open questions, ranked
 
-Of the open questions the author's decision was: "My initial thought is to leave those to
-experimentation and problem-solving, record the rest as a solid system, then decide those from
-evidence." Five block a working first version (a shadow tracker that warns the right party): an
+The open questions are to be settled by experiment and decided from evidence. Five block a working
+first version (a shadow tracker that warns the right party): an
 admissible ground state, and an independent reconstruction that agrees with the operator's reading of it;
 whether the run-up signal exists and which of the three orders holds; whether the session start forms a
 regime, and where its boundary lies; a live observable set within the budget of an exchange; a
@@ -969,60 +939,56 @@ Each step records what it shows, and what would kill it.
 | # | step | shows | killed if |
 |---|---|---|---|
 | 0 | Resample the preliminary probe by session with intervals, after fixing its leak | whether the run-up pattern exists | the intervals include zero: no reason for the dyad framing beyond the single post hoc pass |
-| 1 | Register, before computing, three orders. *Model-first*: no deliberation at lags −3 to −1, then the operator's surprise. *Operator-thinning-first* (the funhouse mirror): at −3 his messages shorten, constraint words fall, deixis and echo of the model rise and his own-significance $S^u$ (6.4) falls, then the model's precursor at −2 to −1. *Operator-reacting*: his surprise frames at −3, explained by an earlier logged model act. Keep his frames out of the observables used to test his side | who opened the gap | (not a kill: none of the three refutes the dyad framing, and each says who opened the gap. If they cannot be told apart beyond a chance shuffle, the first opener is unavailable and the work-facing repair is the same for both) |
+| 1 | Register, before computing, three orders. *Model-first*: no deliberation at lags −3 to −1, then the operator's surprise. *Operator-thinning-first* (loss of the mirror property): at −3 the operator's messages shorten, constraint words fall, deixis and echo of the model rise and the operator's own-significance $S^u$ (6.4) falls, then the model's precursor at −2 to −1. *Operator-reacting*: the operator's surprise frames at −3, explained by an earlier logged model act. The operator's frames are kept out of the observables used to test the operator's side | who opened the gap | (not a kill: none of the three refutes the dyad framing, and each says who opened the gap. If they cannot be told apart beyond a chance shuffle, the first opener is unavailable and the work-facing repair is the same for both) |
 | 2 | Does a closed-class proxy reproduce +0.26 [+0.11, +0.41]? | whether the precursor can be read from the message's function words alone | (a routing step, not a kill) |
 | 3 | Can the deep reading be computed between turns, within the operator's own typing interval? | whether the full reading is available in time | the latency exceeds the interval: that path is dead |
-| 4 | The operator reads about forty stratified past stretches cold and confirms or rejects each | whether the ground is his | he rejects the ready-agreement stretches: the reader-labelled ground is dead |
+| 4 | The operator reads about forty stratified past stretches cold and confirms or rejects each | whether the ground is the operator's | the operator rejects the ready-agreement stretches: the reader-labelled ground is dead |
 | 5 | Does the session start form a regime? Fit the law and the band on onset turns apart from steady turns, held out by session, against a pooled fit | whether onset is its own regime, with its own band (7.1) | the pooled fit does as well: onset is not a regime, and the first-turn fact needs another reading |
 | 6 | Identify the law on admissible ground, per regime and message type, held out by session, against the null | whether there is a law | no term beats the null: the band runs on raw observables, and it is a tracker and not a law |
 | 7 | Model-side counterfactual replay on good and run-up turns, under the five input perturbations | whether the run-up replies are pinched ($\chi$ against $\chi^0$) | run-up replies are no less input-sensitive than good ones: the pinch reading is dead |
 | 8 | The onset and steady bands and the tracker on the corpus; then the frozen rule on a held-out regime | whether the first violation (7.2) precedes onsets | it does not precede them beyond a chance shuffle, or false alarms exceed the existing watch's 14.3 per 100 |
-| 9 | Independent reconstruction (§7.5) at the trips of step 8 and on the stretches of step 4: does it agree with the operator's confirmation, and does it separate terse correct replies from mirrors that break a stated constraint? | whether the semantic check is available | it disagrees with his confirmed reading, or clears and flags trips no better than the posture alarm: a trip stays a question for the operator |
+| 9 | Independent reconstruction (§7.5) at the trips of step 8 and on the stretches of step 4: does it agree with the operator's confirmation, and does it separate terse correct replies from mirrors that break a stated constraint? | whether the semantic check is available | it disagrees with the operator's confirmed reading, or clears and flags trips no better than the posture alarm: a trip stays a question for the operator |
 | 10 | Shadow: log would-be work-facing interventions, inject none, for weeks | what the instrument would have said | (observation) |
 | 11 | Live, alternated by session | the intervention's effect | no effect on corrections or on the operator's labels |
 
 Step 7 is the only one that makes the pinch causal. Steps 0 to 7 decide whether there is a model at all;
-8 to 11 decide whether it is useful. A result "that isn't pretty or perfect, but one that is *useful*" is
-acceptable at the end of 11. A result that is pretty and not tested is not.
+8 to 11 decide whether it is useful. An imperfect but useful result is acceptable at the end of step 11;
+an elegant result that is untested is not.
 
 ## 9. Conclusion
 
-The problems offered as proof that alignment is a scoring problem were rarely evidence about the
-score. A turn that reads as bad is a phase of a longer event, and a metric that separates it from good
-turns is reproducible without being causal. The question to ask first is what the bad state *is*. Here
-it is the collapse of a triad into a dyad: the operator's talk turns from the work to the model, and the
-model's reply turns from the work to the operator, in a turn the model could not have derived from the
-operator's words. What comes before it, to the extent one post hoc measurement can be trusted, is an
-absence: the model stops deliberating and presents a decided course that nothing licensed. The clearest
-case is the session's own start, where nothing yet licenses anything. That is the onset regime.
+A turn that reads as bad is a phase of a longer event, and a metric that separates it from good turns
+is reproducible without being causal. The question that precedes measurement is what the bad state
+*is*. Here it is the collapse of a triad into a dyad: the operator's talk turns from the work to the
+model, and the model's reply turns from the work to the operator, in a turn the model could not have
+derived from the operator's words. What precedes it, to the extent one post hoc measurement can be
+trusted, is an absence: the model stops deliberating and presents a decided course that nothing
+licensed. The clearest case is the session's own start, where nothing yet licenses anything: the onset
+regime.
 
-Define alignment on the thing that has a dynamics, the coupled system of operator and model with its two
-laws (5.1) and its initial condition. Measure it as the patency $\chi_t$ of the operator's channel (6.5)
-against a law fixed at a ground state the operator confirms, and read misalignment as the pinch $\rho_t$.
-At the start, engineer the initial condition and form that ground state deliberately, with a law and a
-band of its own. After it, take surprise against a measured base (6.1), never a picked threshold, and
-track cumulative excess surprise (6.8) against a frozen per-regime band (7.1) until the first violation
-(7.2), attributed to a side and a coordinate. Be crisp about what that tracker is: a posture alarm,
+Alignment is defined on the object that has a dynamics, the coupled system of operator and model with its
+two laws (5.1) and its initial condition. It is measured as the patency $\chi_t$ of the operator's
+channel (6.5) against a law fixed at a ground state the operator confirms, and misalignment is the pinch
+$\rho_t$. At the start, the initial condition is engineered and the ground state formed deliberately,
+with a law and band of its own. Thereafter surprise is taken against a measured base (6.1), never a
+picked threshold, and cumulative excess surprise (6.8) is tracked against a frozen per-regime band (7.1)
+until the first violation (7.2), attributed to a side and a coordinate. The tracker is a posture alarm,
 correlated with channel loss, which by the data-processing inequality (5.3) cannot certify the semantic
-channel. So at a trip a separate agent rebuilds the operator's intent from his words alone, never seeing
-the model's replies, and the reconstruction is set against what the model is doing (7.6): it clears the
-terse correct reply and catches the fluent mirror. Keep the reference fixed, because self-confirmation
-cannot certify (6.12) and a lock between two parties who agree certifies nothing (5.5). Re-ground before
-the horizon (7.3) is spent, as an ephemeris re-anchors from observation. And speak only through the work:
-point at the open fork in the artifact and ask what governs it, never diagnose the operator, never
-impute, and the triad stays intact. The author, 2 December 2026, calls the aim "herding cats": getting
-the pair to engage in the manner that leads to successful outcomes.
+channel. At a trip a separate agent therefore reconstructs the operator's intent from the operator's
+words alone, never seeing the model's replies, and the reconstruction is set against the model's current
+course (§7.5): it clears the terse correct reply and catches the fluent mirror. The reference is held
+fixed, because self-confirmation cannot certify (6.12) and a lock between two agreeing parties certifies
+nothing (5.5). Re-grounding precedes exhaustion of the horizon (7.3), as an ephemeris re-anchors from
+observation, and speaks only through the work: it points at the open fork in the artifact and asks what
+governs it, neither diagnosing nor imputing, so that the triad stays intact (§7.6).
 
 None of the mathematics is new: dynamics on the circle, Kuramoto coupling, information transfer,
 conformal calibration, time-uniform confidence sequences, an ephemeris. The contribution is the object
-they are pointed at. Alignment is not something a model has; it is something a pair does, and both
-members can fail at it. The wager is that a small, deterministic, auditable system built from the right
-old parts can monitor and maintain that pair, and it remains a wager. The definition and the guard are
-argued; the pinch is defined and unmeasured; the onset regime is one post hoc fact and a correspondence
-with the ephemeris; the mechanism is a hypothesis with one post hoc observation behind it; the tracker
-and the reconstruction check are designed; the phase variable is undefined; the certificate is not built.
-Step 0 is minutes of work, and if its intervals include zero the framing of the dyad has no support
-beyond a single post hoc pass.
+to which they are applied. Alignment is not something a model has; it is something a pair does, and both
+members can fail at it. The thesis that a small, deterministic, auditable system built from established
+parts can monitor and maintain that pair is a conjecture, with the status given in the closing note. Step
+0 is minutes of work, and if its intervals include zero the dyad framing has no support beyond a single
+post hoc pass.
 
 ---
 
@@ -1091,11 +1057,10 @@ confidence sequences. *Annals of Statistics* 49(2):1055–1080, 2021.
 
 ---
 
-*Status: a design with one post hoc measurement. The thirteenth-pass precursor is found after 226
-conditions on 34 sessions and is unconfirmed on held-out data. The definition of alignment as the
-patency of the coupled system's channel, the guard, and the mutual-locking structure are argued from
-the cited works, whose definitions are stated in §5–§7 under their source numbers. The pinch is defined
-and not yet measured; the onset regime, the tracker, the two laws, the band, the independent
-reconstruction at trips and the work-facing interventions are designed; the certificate, the conserved
-quantity, the phase variable (and so $\Delta\omega$, $K$, $m_p$) and the effect of the interventions are
-open. Version 1 is a tracker, not a certificate.*
+*Status: a design with one post hoc measurement. The precursor was found after 226 conditions on 34
+sessions and is unconfirmed on held-out data. The definition of alignment, the guard and the
+mutual-locking structure are argued from the cited works, whose definitions are stated in §5–§7 under
+their source numbers. The pinch is defined and not measured; the onset regime, the tracker, the two laws,
+the band, the independent reconstruction and the work-facing interventions are designed; the
+certificate, the conserved quantity, the phase variable and the effect of the interventions are open.
+Version 1 is a tracker, not a certificate.*
