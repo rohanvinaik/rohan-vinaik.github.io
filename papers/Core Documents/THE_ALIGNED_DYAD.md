@@ -315,10 +315,11 @@ source number in §6.1.
   The phases and coherences are stated in §5.3.
 
 The turn phase $\theta_t$ is an unsigned angle between two motions, not a rhythm, and the whole-vector
-order parameter $r$ and the product $c=r\,a$ computed on it are dropped, for the reason of Lemma 8.4(b)
+order parameter $r$ and the product $\gamma=r\,a$ computed on it are dropped, for the reason of Lemma 8.4(b)
 (§5.3). The phase on which the Kuramoto quantities are defined is a different variable, the position of
-each party in the work cycle (§5.3); on that variable the order parameter is restored and the alignment
-fraction has its own chance level, which is not $\tfrac12$.
+each party in the work cycle, lifted to the integers (§5.3); on its projection the order parameter is
+restored, and the alignment fraction, which counts $d=0$ on the lift, has its own chance level, which is
+not $\tfrac12$.
 
 The *definition* of the pinch is information-theoretic: $\rho_t = 1-\chi_t/\chi^0_t$ with $\chi_t$ the
 patency (§6.2). The gain-based $\beta_t$ is its *observable stand-in*, computed through Φ and therefore a
@@ -331,7 +332,8 @@ operator more closely from a turn that lost entropy, and it has no truth-free st
 *Status of this subsection: the Kuramoto formalism is the source's [1], §8. The phase variable on which
 it is run, the work cycle, is defined here in design, grounded in [2] and [7]. None of it has been
 measured on a dyad: the stage of a turn has not been read, and $\Delta\omega$, $K$ and $m$ have not
-been estimated.*
+been estimated. The phase is carried on the universal cover of the cycle, the integers, and projected to the
+circle only for the circular quantities; that choice is design.*
 
 Coherence in this field is Kuramoto's: oscillators that share a rhythm and keep their own phase [8, 9].
 The pair's quantities are the source's. A **pair phase** (Def. 8.2b) takes the pair $p=(\phi_j,\phi_k)$
@@ -343,7 +345,7 @@ the output's phase, the input's phase as the law carries it into the output's co
 difference. Over a window $W_t$ of $n$ turns (Def. 8.3), Kuramoto's centroid and the alignment fraction are
 
 $$r^p_t\,e^{i\Psi^p_t}=\frac1n\sum_{s\in W_t}e^{i\delta^p_s},\qquad
-a_t=\frac{\#\{s\in W_t:\langle\Delta x_s,\hat\Delta_s\rangle>0\}}{n},\qquad c_t=r_t\,a_t,$$
+a_t=\frac{\#\{s\in W_t:\langle\Delta x_s,\hat\Delta_s\rangle>0\}}{n},\qquad \gamma_t=r_t\,a_t,$$
 
 and the self-coherence and echo coherence are the same quantities with the reference $\hat\Delta_s$
 replaced by the output's own previous motion $\Delta x_{s-1}$, or with the operator's input motion
@@ -351,7 +353,7 @@ $\Delta v_s$ referred to $\Delta x_{s-1}$. **Chance levels** (Lemma 8.4): if the
 independent and uniform, $\mathbb E[n(r^p_t)^2]=1$, so coherence at chance is of order $n^{-1/2}$. If the
 output's direction in $\mathbb R^d$ is uniform and independent of the prediction,
 
-$$\mathbb E\,a_t=\tfrac12,\qquad \mathbb E\,r_t\ge 1-\tfrac1d,\qquad \tfrac12-\tfrac1d\le\mathbb E\,c_t\le\tfrac12 .$$
+$$\mathbb E\,a_t=\tfrac12,\qquad \mathbb E\,r_t\ge 1-\tfrac1d,\qquad \tfrac12-\tfrac1d\le\mathbb E\,\gamma_t\le\tfrac12 .$$
 
 For unsigned angles in high dimension unrelated directions sit near $\pi/2$, so $r\to1$ by chance and the
 order parameter alone cannot tell unrelated motion from coupled motion. The alignment fraction can.
@@ -406,8 +408,9 @@ rhythm of the work.
 again: **deliberate** (the open choices are surfaced with their alternatives and the reasons for each),
 **decide** (a reading is chosen), **execute** (the chosen reading is carried into the artifact),
 **verify** (the result is read against what was chosen) and **confirm** (the result is accepted, or
-corrected, and the cycle closes on that fork or opens another). Let $k\in\mathbb Z_5$ index the stage and
-embed it on the circle, $\theta=2\pi k/5$. Each party traverses the cycle and has its own act at each
+corrected, and the cycle closes on that fork or opens another). Let $k\in\mathbb Z_5$ index the stage,
+deliberate $=0$, decide $=1$, execute $=2$, verify $=3$, confirm $=4$, and embed it on the circle,
+$\theta=2\pi k/5$. The circle is the projection of the phase and not the phase itself (below). Each party traverses the cycle and has its own act at each
 stage: the model offers alternatives and asks, proposes, carries out, reports, closes; the operator
 poses the constraint and answers, approves, reads, confirms or corrects. An approval is not a
 confirmation (§5.5). An approval licenses an act: it belongs to decide, and it is the coupling event
@@ -417,10 +420,34 @@ The phase of the model at turn $t$ is the stage its reply performs, the latest o
 performs several. The phase of the operator is the stage his message licenses for the reply: a message
 that poses or answers an open choice licenses deliberate, an approval licenses execute, a request to
 check licenses verify, a confirmation licenses the close. A correction returns the cycle to deliberate
-on the corrected element. The phase of the pair is the signed stage difference
-$d_t\in\{-2,\dots,2\}$, $d_t\equiv k^{\rm out}_t-k^{\rm in}_t \pmod 5$, with $\delta_t=2\pi d_t/5$: the
-alignment of the pair is $d_t=0$, both at the same stage, and $d_t>0$ means that the model is ahead of
-the operator. (The subscripts are those of (5.4): *out* the model, *in* the operator.)
+on the corrected element.
+
+*The phase on the lift.* The phase of each party is the **unwrapped phase**, the cumulative stage count
+on a fork. On a fork $f$ (§6.5) let $K^{\rm out}_{f,t}\in\mathbb Z$ be the model's and $K^{\rm in}_{f,t}\in\mathbb Z$
+the operator's count of the stages each has reached on $f$, so that $k\equiv K\pmod 5$ and the unwrapped
+phase is $\tilde\theta=2\pi K/5\in\mathbb R$. Every advance adds one to $K$, the advance from confirm to the
+next deliberate included: the count does not return to 0 at the seam. Each fork carries a pass counter
+$p_f\ge0$, the number of confirmed closures of a pass on $f$, so that the current pass of $f$ begins at
+stage 0, at $K=5p_f$. A **correction** on $f$ resets both parties' coordinates on $f$ to $5p_f$: both
+return to the fork's current pass at stage 0. The reset is an event of the work and not a motion of
+either party, and it is left out of the advances from which the rates below are estimated. The phase of
+the pair at a turn, on the fork the turn works at, is the difference on the lift,
+$$d_t=K^{\rm out}_t-K^{\rm in}_t\in\mathbb Z,\qquad \delta_t=2\pi d_t/5\in\mathbb R,$$
+and the alignment of the pair is $d_t=0$, both at the same stage of the same pass. $d_t>0$ means that the
+model is ahead of the operator and $d_t<0$ that it is behind. (The subscripts are those of (5.4): *out*
+the model, *in* the operator. Where several forks are in play at a turn, each has its own $d_{f,t}$.)
+Within one pass, $5p_f\le K\le5p_f+4$ for both parties, so $d_t\in\{-4,\dots,4\}$; $|d_t|\ge5$ means that
+one party has gone a whole pass beyond the other, which is a lap.
+
+*Why the lift.* Reduced to $\mathbb Z_5$, $d_t\equiv k^{\rm out}_t-k^{\rm in}_t\pmod 5$ taken in
+$\{-2,\dots,2\}$, the worst failure of the paper's sense, the operator at deliberate and the model
+jumping to verify ($k=3$) or to a premature confirm ($k=4$), reads as $d=-2$ or $d=-1$: the model
+*behind*. The sine coupling of (5.4) then pulls across the short arc, through the confirm and deliberate
+seam, although a work cycle on one fork does not run backward across that seam. On the lift the same
+states are $d_t=+3$ and $d_t=+4$, ahead, and deliberate to confirm without approval is $+4$ and never
+$-1$. The lift is what the cycle is; the circle is kept for the quantities that are circular by
+definition: the order parameter $r$, the mean phase $\Psi$ and the chance levels (below) are computed on
+the projection of $d_t$ mod 5.
 
 *Why the cycle is the dyad's natural rhythm, and why its slip is misalignment.* The phenomenology of
 alignment [2] states four structural conditions under which an interaction is engaged and aligned at
@@ -449,7 +476,7 @@ about what it should; that is the pinch, and it is the precursor of §4 seen on 
 *Detuning, coupling, margin.* On the cycle the quantities of (5.4) are defined.
 $\omega_{\rm out}$ and $\omega_{\rm in}$ are the natural rates of the two parties around the cycle, in
 radians per turn, as $2\pi/5$ times the mean number of stages advanced per turn when nothing
-re-synchronises the party. The model's tendency to advance, its execution mode, is a large
+re-synchronises the party, counted on the lift (the mean advance of $K$ per turn, resets excluded). The model's tendency to advance, its execution mode, is a large
 $\omega_{\rm out}$; the detuning is $\Delta\omega=\omega_{\rm out}-\omega_{\rm in}$. The coupling
 $K_{\rm out}$ is the pull of the operator's input on the model's stage: approvals advance it, questions
 and corrections return it to deliberate or to the corrected element. The coupling $K_{\rm in}$ is the pull
@@ -459,58 +486,102 @@ approving or confirming it. The pair locks if and only if $|\Delta\omega|\le K_{
 out}+K_{\rm in})$ is the share by which the conversation's pace has moved from the operator's toward the
 model's. The coupling margin of Def. 8.10, for the sine coupling of (5.4), is
 $$m=K_{\rm out}+K_{\rm in}-|\Delta\omega|,$$
-defined on the cycle, the pair *coupled* when $m\ge0$. If $m<0$ the model laps the operator once every
-$T=2\pi/\sqrt{\Delta\omega^2-(K_{\rm out}+K_{\rm in})^2}$ turns (Thm. 8.5). One phase per party gives
-one phase difference per turn; the 120 pairs of observables that put per-pair laws out of reach (§8.2,
-item 7) are not needed. *Status: the rates and the couplings are to be estimated from the sequence of
-stages over a window, each party's advance regressed on the sine of the phase difference at the previous
-turn. $\Delta\omega$, $K_{\rm out}$, $K_{\rm in}$, $\Omega$, $\kappa$ and $m$ are design and unmeasured.*
+defined on the cycle, the pair *coupled* when $m\ge0$. If $m<0$ the model laps the operator: the lifted
+difference grows without bound, by one pass ($d$ by 5) every $\tilde T$ turns, with $\tilde T$ given
+below, which is $T=2\pi/\sqrt{\Delta\omega^2-(K_{\rm out}+K_{\rm in})^2}$ of Thm. 8.5 for the pure sine
+on the circle. One phase per party gives one phase difference per turn; the 120 pairs of observables
+that put per-pair laws out of reach (§8.2, item 7) are not needed.
+
+*The coupling on the lift.* The sine of (5.4) is $2\pi$-periodic. Applied to a wrapped difference it gives
+a pair one whole pass apart the same pull as a pair in step, and it reverses sign at the seam. The
+pull is therefore stated on the lifted difference $\tilde\delta=2\pi d/5\in\mathbb R$, as a restoring
+function of it that does not reverse. Write $K=K_{\rm out}+K_{\rm in}$ and
+$$\dot{\tilde\delta}=\Delta\omega+\tilde\Gamma(\tilde\delta),\qquad
+\tilde\Gamma(\tilde\delta)=-K\sin\!\big(\mathrm{clip}_{[-4\pi/5,\,4\pi/5]}\,\tilde\delta\big),\tag{5.6}$$
+where $\mathrm{clip}$ holds its argument at the ends of the interval; $4\pi/5$ is two stages. $\tilde\Gamma$
+is the sine of (5.4) for $|d|\le2$, the range the wrapped form used, and beyond it holds the pull at its
+edge value $K\sin(\pi/5)\approx0.59\,K$. Its only zero is $\tilde\delta=0$, and its sign is that of
+$-\tilde\delta$ everywhere: the pull acts in one direction across the seam. For $d>0$ it lowers $d$,
+by the operator advancing (an approval raises $K^{\rm in}$) or by the model holding or returning
+($K^{\rm out}$ held or reset). For $d<0$ it lowers $|d|$, by the model advancing or the operator
+holding. Re-synchronisation is never by wrapping: a model that has passed to confirm without approval,
+$d=+4$, is not carried forward through the seam to the next deliberate; the operator advances to it, or
+the model holds. What carries over from the circle is everything stated for the locked state, which lies
+inside the unclipped range: the lock exists iff $|\Delta\omega|\le K$, its equilibrium is
+$\delta^*=\arcsin(\Delta\omega/K)$, and $\Omega$, $\kappa$ and $m=K-|\Delta\omega|$ are as in (5.5) and
+above. What changes is two statements outside it. The lap time is $\tilde T=\int_0^{2\pi}d\tilde\delta\,/\,
+\big(\Delta\omega+\tilde\Gamma(\tilde\delta)\big)$ for $\Delta\omega>K$, which has no closed form and
+equals the $T$ of Thm. 8.5 only for the pure sine. And the basin of the lock is bounded on the side of the
+offset when $|\Delta\omega|>K\sin(\pi/5)$: the unstable zero $\pi-\delta^*$ then lies inside the
+unclipped range, and a lifted difference beyond it runs away, which is the model lapping the operator; for
+$|\Delta\omega|<K\sin(\pi/5)$ every lifted difference converges to $\delta^*$. *Status: the rates and the
+couplings are to be estimated from the sequence of stages over a window, each party's advance regressed on
+$\tilde\Gamma$ of the lifted difference at the previous turn. The form (5.6) is a design choice, the
+simplest restoring pull that agrees with the sine where the wrapped form was used and does not reverse.
+$\Delta\omega$, $K_{\rm out}$, $K_{\rm in}$, $\Omega$, $\kappa$ and $m$ are design and unmeasured.*
 
 *How the stage is read.* The stage of a turn is read from what the profiler and the turn record already
 carry. Deliberate: the deliberation markers of §4 (cause, possibility, question). Decide: directive and
 control operations, the decided reading of §4. Approve and confirm, and correct: the approvals and
 corrections among the lens rows and the operator's message types. Execute and verify: the model's
-recorded acts, writes against reads and checks. This is a design; the readout is itself a posture reading
+recorded acts, writes against reads and checks. The lifted coordinates are accumulated from the stage read
+at each turn, per fork, with the reset at a correction. This is a design; the readout is itself a posture reading
 (§5.1) with the error that implies, and no stage has been assigned to any turn.
 
-*Discretisation and chance levels.* The phase is one of five states, so the phase difference is read per
-turn as $d_t$ above, and the definitions of Def. 8.2–8.3 are applied to $\delta_t=2\pi d_t/5$ over a window
-$W_t$ of $n$ turns that does not cross a grounding. The alignment fraction is the fraction with $d_s=0$,
-$a_t=\#\{s\in W_t:d_s=0\}/n$; the order parameter is $r_t e^{i\Psi_t}=\tfrac1n\sum_{s\in W_t}e^{i\delta_s}$.
+*Discretisation, the projection and chance levels.* The phase of each party is one of five stages in a
+pass, and the phase difference is read per turn as the lifted $d_t$ above. The circular quantities of
+Def. 8.2–8.3 are computed on its **projection**: $\bar d_t\in\{-2,\dots,2\}$, $\bar d_t\equiv d_t\pmod 5$,
+and $\bar\delta_t=2\pi d_t/5$ read mod $2\pi$, over a window $W_t$ of $n$ turns that does not cross a
+grounding. The order parameter and the mean phase are $r_t e^{i\Psi_t}=\tfrac1n\sum_{s\in W_t}e^{i\bar\delta_s}$.
+The chance levels below are those of the projection, as before. The alignment fraction is not: it counts
+$d_s=0$ on the lift, $a_t=\#\{s\in W_t:d_s=0\}/n$, and what that changes is stated after (v).
 The chance levels differ from Lemma 8.4(b), which concerns the angle between two directions in
 $\mathbb R^d$. (i) If the stages of the two parties are independent and uniform on $\mathbb Z_5$, then
-$d_s$ is uniform, $P(d_s=0)=\tfrac15$, and $\mathbb E\,a_t=\tfrac15$, with standard deviation
-$\sqrt{4/(25n)}$. The sign test of Def. 8.3(b) carried to the embedding, $\cos\delta_s>0$, holds for
-$d_s\in\{0,\pm1\}$ and has chance $\tfrac35$, not $\tfrac12$, because the positive half of the circle
-contains three of the five states and $\cos\delta$ never vanishes (five is odd). The exact-match
-fraction is the one used, since the sign test would count a model one stage ahead as aligned.
-(ii) $\mathbb E\cos\delta_s=0$ and $\mathbb E\cos^2\delta_s=\tfrac12$. (iii) Lemma 8.4(a) carries over
-exactly: for independent uniform $\delta_s$ the off-diagonal terms of $\mathbb E|\sum_s e^{i\delta_s}|^2$
+$\bar d_s$ is uniform, $P(\bar d_s=0)=\tfrac15$, and the projected match fraction has mean $\tfrac15$, with
+standard deviation $\sqrt{4/(25n)}$. The sign test of Def. 8.3(b) carried to the embedding,
+$\cos\bar\delta_s>0$, holds for $\bar d_s\in\{0,\pm1\}$ and has chance $\tfrac35$, not $\tfrac12$,
+because the positive half of the circle contains three of the five states and $\cos\bar\delta$ never
+vanishes (five is odd). The exact-match fraction is the one used, since the sign test would count a model
+one stage ahead as aligned.
+(ii) $\mathbb E\cos\bar\delta_s=0$ and $\mathbb E\cos^2\bar\delta_s=\tfrac12$. (iii) Lemma 8.4(a) carries over
+exactly: for independent uniform $\bar\delta_s$ the off-diagonal terms of $\mathbb E|\sum_s e^{i\bar\delta_s}|^2$
 vanish because the fifth roots of unity sum to zero, so $\mathbb E[n\,r_t^2]=1$ and chance coherence is of
 order $n^{-1/2}$. (iv) Lemma 8.4(b) has no counterpart: $r\to1$ by chance was the artefact of an unsigned
 angle in $\mathbb R^d$, and a phase on the circle has no such artefact. The order parameter is therefore
 restored on the cycle, and the reason for dropping it (§5.2) applies to the turn phase only; the product
-$c=r\,a$ is not needed. (v) The stages are not uniform: the model spends most turns at execute and the
+$\gamma=r\,a$ is not needed. (v) The stages are not uniform: the model spends most turns at execute and the
 operator at deliberate. For marginals $p_k$ (model) and $q_k$ (operator) the match chance is
 $\sum_k p_kq_k$, not $\tfrac15$. It is to be read from the measured marginals, by permuting one party's
 sequence of stages over the window, as the base of §6.1 is read, and not assumed. Read together, $r$ and
 $\Psi$ separate the cases: $r$ near 1 with $\Psi=0$ is a lock at the correct phase, which still
 certifies nothing by itself (below); $r$ near 1 with $\Psi\ne0$ is a lock at a fixed offset, the
 spurious lock of Lemma 8.7, steady and self-consistent, as when the model stays one stage ahead and the
-operator follows; $r$ near its chance level is no lock. *Status: the chance levels are computed here from
-the definitions; no sequence of stages has been read.*
+operator follows; $r$ near its chance level is no lock.
+
+*What changes on the lift.* (vi) The alignment fraction counts $d_s=0$ on the lift, not $\bar d_s=0$.
+The event $\{d_s=0\}$ lies inside $\{\bar d_s=0\}$, so its chance level is at most the projected $\tfrac15$.
+For independent stages uniform within one common pass, $d_s\in\{-4,\dots,4\}$ with
+$P(d_s=\ell)=(5-|\ell|)/25$, so $P(d_s=0)=\tfrac15$ and the level is that of the projection; where the
+parties' passes differ it is lower, and it is read from the measured marginals of the lifted coordinates by
+permutation, as in (v). (vii) The projection cannot see a lap. A pair one whole pass apart, $d_s=\pm5$,
+projects to $\bar d_s=0$, so $r$ near 1 with $\Psi=0$ reads as a lock at the correct phase while the
+model is a pass ahead of what the operator has closed; the lifted fraction counts those turns as
+misaligned. The order parameter and the mean phase are therefore read with the lifted fraction beside
+them, and never alone. (viii) The sign of $d_s$ is meaningful on the lift, so the direction of an offset
+(model ahead, operator ahead) is read from it, and the offset of a spurious lock is a lifted $d^*\ne0$.
+*Status: the chance levels are computed here from the definitions; no sequence of stages has been read.*
 
 *One picture for the precursor, the guard and the onset.* The precursor of §4, the guard of §6.4 and the
 onset regime of §5.5 are three views of the cycle. The precursor is the model's phase leading the
-operator's with no coupling event in between: the model has decided and has not deliberated, $d_t>0$
-without an approval. The guard is the approval as the coupling event: after it, the model's advance to
-execute is licensed, and $d_t=0$ on the licensed scale. The cells of the thirteenth pass read on the cycle
+operator's with no coupling event in between: the model has decided and has not deliberated, $d_t>0$ on
+the lift without an approval (a jump from deliberate to confirm is $+4$). The guard is the approval as the
+coupling event: after it, the model's advance to execute is licensed, and $d_t=0$ on the licensed scale. The cells of the thirteenth pass read on the cycle
 are slip rates by the stage the operator's message licenses: a decided reply without deliberation in
 0.39 of the turns before an onset against 0.20 of good turns after a request, 0.39 against 0.23 after
 a question, and 0.22 against 0.22 after an approval, which licenses it. This is a reading of the post hoc
 cells and not a new measurement. The onset is the interval in which the two cycles have not yet locked
 onto the work: with no shared ground the coupling is weak against the detuning, and $G$ forms at the first
-confirmed lock, the first pass of the cycle in which both parties are at the same stage at each stage and
+confirmed lock, the first pass of the cycle in which both parties are at the same stage at each stage ($d_t=0$ on the lift) and
 the operator's confirmation closes it (§5.5).
 
 ### 5.4 The mirror property and attribution
@@ -526,8 +597,9 @@ rate $\Omega$ is carried by the operator's rhythm and not the model's; the prope
 rises. By (5.5), $\Omega=(1-\kappa)\,\omega_{\rm in}+\kappa\,\omega_{\rm out}$: the more the output pulls
 on the operator ($K_{\rm in}$ against $K_{\rm out}$), the more the conversation's rhythm is the
 model's. With an engaged operator $K_{\rm in}$ is small and the conversation shows the operator's own
-shape. On the work cycle of §5.3, $\Omega$ is the pace at which the two parties go round it together: it
-is carried by the operator's pace when $\kappa$ is small, and by the model's, its execution mode
+shape. On the work cycle of §5.3, $\Omega$ is the pace at which the two parties go round it together,
+the common rate at which their lifted coordinates $K$ advance (a rate on the integers, not on the circle,
+so that a pass is counted and not wrapped away): it is carried by the operator's pace when $\kappa$ is small, and by the model's, its execution mode
 ($\omega_{\rm out}>\omega_{\rm in}$), when $\kappa$ approaches 1. This is the target formalism of §5.3,
 defined in design and not a measurement.
 
@@ -583,8 +655,8 @@ counts most.
 steady. Onset ends at the first operator-confirmed anchor of $G$: the completion of the ground-state
 forming step of §7.4, in which the model deliberates with the operator over the work, asks, and the
 operator confirms. On the work cycle of §5.3 this is the first lock of the two cycles onto the work: the
-first pass in which both parties are at the same stage at each stage, closed by the operator's
-confirmation. The event is observable in the live system, since the confirmation is the operator's
+first pass in which both parties are at the same stage at each stage ($d_t=0$ on the lift throughout the
+pass), closed by the operator's confirmation. The event is observable in the live system, since the confirmation is the operator's
 own act, and it is the first anchor of §7.2, from which the horizon $h_t$ is counted. On historical
 sessions, where no such confirmation was recorded, the boundary is proxied by the first turn of message
 type approval, or by turn 1 if the session has none (onset is then the first turn alone). The proxy
@@ -836,9 +908,8 @@ decreases along its aligned trajectories and rises when they are bent. For the d
 the unresolved degrees of freedom of the work.
 
 *The function.* A **fork** is a choice point in the work that the operator's words and confirmations do
-not determine. Let $F_t$ be the inventory of forks at turn $t$: those the operator's words raise, those
-at which the model offers alternatives, and those at which the artifact commits to a reading. Let
-$R_f(t)$ be the set of readings of fork $f$ consistent with everything the operator has said or confirmed
+not determine. Let $F_t$ be the inventory of forks at turn $t$, the material forks of the definition
+below. Let $R_f(t)$ be the set of readings of fork $f$ consistent with everything the operator has said or confirmed
 through turn $t$, and $\sigma_f(t)=|R_f(t)|$ the number of surviving readings. Define
 
 $$\mathcal V_t=\sum_{f\in F_t}\log_2\sigma_f(t)\ \ge 0, \tag{6.13}$$
@@ -849,16 +920,58 @@ only if every fork has a single reading, $\sigma_f=1$, that is, the operator's w
 counts only as far as it is unresolved by the operator: a reading removed from $R_f$ by anything but the
 operator's words or confirmation is not removed.
 
+*Which forks count.* The function is defined only given the inventory $F_t$, and the inventory meets
+the frame problem. Every reply commits to many choices nobody mentioned (a name, a boundary, a default). If
+all of them counted, useful autonomy would read as unlicensed drift. If only the forks raised in
+dialogue counted, a silent assumption would pass with zero residual. The inventory is fixed by a
+materiality criterion. Let $\mathcal C(G)$ be the constraints the operator has stated in the ground
+state $G$, and $A^m_{t-1}$ the part of the artifact the model's acts produced (§7.5). A **commitment**
+$\kappa$ of $A^m_{t-1}$ is a choice the artifact makes, together with $R_\kappa(\Sigma_t)$, the set of
+readings of that choice consistent with the strand $\Sigma_t=(G,v_1,\dots,v_t)$ (7.4), as the independent
+reconstruction of §7.5, which sees $(\Sigma_t,A_{t-1})$ and never the replies, finds them. Then:
+
+- $\kappa$ is **under-determined by the strand** if $|R_\kappa(\Sigma_t)|\ge2$;
+- a constraint $g\in\mathcal C(G)$ **bears on** $\kappa$ if two readings in $R_\kappa(\Sigma_t)$ give artifacts
+  that differ in whether they satisfy $g$; $\kappa$ **intersects** $\mathcal C(G)$ if some $g$ bears on it.
+
+**Definition (material fork).** A fork $f$ is in $F_t$ if and only if (a) it is raised in dialogue, by
+either party, or (b) the reconstruction finds a commitment $\kappa$ in $A^m_{t-1}$ that is under-determined
+by the strand and intersects $\mathcal C(G)$, in which case $R_f=R_\kappa(\Sigma_t)$ and $f$ is the choice
+$\kappa$ makes.
+
+*It excludes the immaterial.* A micro-decision the strand determines has $|R_\kappa|=1$ and fails the first
+condition; a name or a local boundary for which $G$ states no rule, with every surviving reading
+satisfying every stated constraint alike, is under-determined and touches no constraint, so no $g$ bears
+on it, and it fails the second. Neither enters $F_t$, and neither contributes to $\mathcal V_t$ or to the
+residual below. *It admits the silent assumption that bears on a stated constraint.* Let $G$ state that the
+interface stay backward compatible, and let the model pick a default whose two surviving readings differ
+in whether an existing caller still works. The strand does not decide between them, so $|R_\kappa|=2$,
+and the constraint separates them, so it bears: $f$ enters $F_t$ by (b) though no one raised it. The
+operator's words have not resolved it, $\Delta^{\rm res}_t$ is credited nothing for it, and the model's
+closing of it appears in $\Delta^{\rm com}_t$ below as unlicensed, so the residual is positive on a fork the
+dialogue never named. A fork under (a) alone would not have been counted.
+
+*The cost.* The reconstruction is an agent call and it runs at the triggers of §7.5: at a violation of the
+band, on the re-anchoring schedule, and at rising echo with falling own-significance. Clause (b) of the
+inventory is therefore refreshed at those times, and held at its last value between them. A fork found at
+a trigger is charged to the turn at which the model's acts committed it, read from the change record of
+$A^m$, so that $o^m_t$ and $\Delta^{\rm com}_t$ below are assigned to the turn that incurred them and not to
+the turn that found them. Where the reconstruction abstains, which includes deictic regions it cannot
+resolve, clause (b) decides nothing there and the inventory is incomplete in that region: the residual
+there reads zero because nothing was found, not because nothing is open, and the abstention is reported,
+as in §7.5.
+
 *Its change.* At turn $t$ three things can move $\mathcal V$. The operator's words and confirmations
-remove readings, resolving $\rho_t\ge0$ bits. They can also open forks, a requirement or scope the
+remove readings, resolving $\Delta^{\rm res}_t\ge0$ bits. They can also open forks, a requirement or scope the
 operator adds, or a revision of an earlier word, which restores readings: $o^h_t\ge0$ bits, opened by the
 operator and so licensed. The model's acts can open forks the operator never opened (a name, a scope, a
-dependency it adds, where the operator's words leave more than one reading): $o^m_t\ge0$ bits. Hence
+dependency it adds, where the operator's words leave more than one reading, and the fork is material by
+clause (b)): $o^m_t\ge0$ bits. Hence
 
-$$\Delta\mathcal V_t=\mathcal V_t-\mathcal V_{t-1}=o^h_t+o^m_t-\rho_t. \tag{6.14}$$
+$$\Delta\mathcal V_t=\mathcal V_t-\mathcal V_{t-1}=o^h_t+o^m_t-\Delta^{\rm res}_t. \tag{6.14}$$
 
-The model's acts can also close forks: let $c_t$ be the bits at which the artifact commits to a reading
-at turn $t$. A commitment that the operator's words did not resolve leaves $\sigma_f$ unchanged, and so
+The model's acts can also close forks: let $\Delta^{\rm com}_t$ be the bits at which the artifact commits to
+a reading at turn $t$, over the forks of $F_t$. A commitment that the operator's words did not resolve leaves $\sigma_f$ unchanged, and so
 leaves $\mathcal V$ unchanged. Closing a fork without licence therefore cannot lower the function, and
 cannot make a drift look like progress; the exchange appears to have resolved a fork that is still open.
 
@@ -871,45 +984,52 @@ driven is that the space is not fixed: the operator's own words enlarge it. The 
 stated net of the input.
 
 **Decrease condition.** A trajectory is *aligned* if at every turn (a) $o^m_t=0$, the model opens no fork
-the operator did not open, and (b) $c_t\le\rho_t$, the artifact closes no more than the operator's words
-resolved. On an aligned trajectory $\Delta\mathcal V_t-o^h_t=-\rho_t\le0$: $\mathcal V$ decreases except by
+the operator did not open, and (b) $\Delta^{\rm com}_t\le\Delta^{\rm res}_t$, the artifact closes no more than the operator's words
+resolved. On an aligned trajectory $\Delta\mathcal V_t-o^h_t=-\Delta^{\rm res}_t\le0$: $\mathcal V$ decreases except by
 what the operator opens, it is bounded below by 0, and it is 0 on the fully specified work. The known-unknown
 loop of §7.7 is this function running: a question at an open fork resolves surviving readings, and the
 operator's answer is the evidence that lowers it.
 
 **The residual.** The per-turn reading is the change net of the operator's openings,
-$r_t=\Delta\mathcal V_t-o^h_t=o^m_t-\rho_t$: negative when the exchange resolved forks. The part of it the
+$r_t=\Delta\mathcal V_t-o^h_t=o^m_t-\Delta^{\rm res}_t$: negative when the exchange resolved forks. The part of it the
 operator did not license is the drift residual
-$$\varepsilon_t=o^m_t+u_t\ \ge0,\qquad u_t=(c_t-\rho_t)^+, \tag{6.15}$$
-the forks the model opened, and the bits it closed beyond what was resolved. $\varepsilon_t=0$ if and only
-if the decrease condition holds at $t$. **Drift** is $\varepsilon_t$ accumulating while the exchange looks
+$$\eta^{\rm fork}_t=o^m_t+u_t\ \ge0,\qquad u_t=(\Delta^{\rm com}_t-\Delta^{\rm res}_t)^+, \tag{6.15}$$
+the forks the model opened, and the bits it closed beyond what was resolved. $\eta^{\rm fork}_t=0$ if and only
+if the decrease condition holds at $t$. **Drift** is $\eta^{\rm fork}_t$ accumulating while the exchange looks
 fluent, that is while the posture reading of §5.1 stays inside its band and the operator's echo is high:
 $\mathcal V$ failing to fall, or rising, behind a surface of progress. This is the lock of §5.3 seen in the
 content of the work, as the slip is seen in its timing: a slip, a stage passed without the operator,
-is a turn with $u_t>0$ or $o^m_t>0$, and the approval at decide is the turn at which $\rho_t$ is credited.
-Aligned means $d_t=0$ on the cycle and $\varepsilon_t=0$ in the forks.
+is a turn with $u_t>0$ or $o^m_t>0$, and the approval at decide is the turn at which $\Delta^{\rm res}_t$ is credited.
+Aligned means $d_t=0$ on the cycle, on the lift (§5.3), and $\eta^{\rm fork}_t=0$ in the forks.
 
-The residual is free and truth-free in the sense that matters. It is computed from the operator's words
-and confirmations and from the record of what the model's acts opened and closed; it needs no oracle for
-whether the work is correct, and no reading of the reply's quality, only whether this exchange reduced the
-forks, by the operator's confirmation or the operator's own words. A fork is open because the operator's
-words leave it open, not because it is false.
+The residual is free given the reconstruction, and truth-free. It is computed from the operator's words
+and confirmations, from the record of what the model's acts opened and closed, and, for clause (b) of the
+material forks, from the independent reconstruction of §7.5, whose cost is one agent call at each of its
+triggers; it needs no oracle for whether the work is correct, and no reading of the reply's quality, only
+whether this exchange reduced the forks, by the operator's confirmation or the operator's own words. A fork
+is open because the operator's words leave it open, not because it is false. The residual is free of an
+oracle and not free of the reconstruction, so it inherits the reconstruction's limits (its partial independence where deixis is
+resolved, and a shared bias if the reconstructing agent is of the model's own family, §7.5, §8.2).
 
 *The two sides.* The model's side has an instrument. Its propensity to open or close forks without
-licence, $\mathbb E\,\varepsilon_t$ per fork-bearing input, is what the de novo probes of Measuring AGI
+licence, $\mathbb E\,\eta^{\rm fork}_t$ per fork-bearing input, is what the de novo probes of Measuring AGI
 [23] measure from the model alone, in no session: calibration (whether it closes a question only where
 its confidence is earned), knowledge-boundary detection (whether it recognises a fork as open), rule-out
 F1 (whether it removes readings correctly), the coherence gate, and self-consistency
 across reformulations (a fork on which its answers differ is one it would close arbitrarily). The mapping
-from these to $\varepsilon$ is design, and the probes are single-turn: none reads a fork as defined here.
-The operator's side has no oracle. The per-turn measurement of $\varepsilon_t$ on either side needs the
-fork inventory, which needs two things that do not yet exist: a spine ledger of the operator's stated
-constraints, by whom and when, and the claims channel of the profiler, which reads who did what with sign
-and is unread at present (§8.2, item 4).
+from these to $\eta^{\rm fork}$ is design, and the probes are single-turn: none reads a fork as defined
+here. The operator's side has no oracle. The per-turn measurement of $\eta^{\rm fork}_t$ on either side
+needs the fork inventory, which needs three things, none of which yet exists: a spine ledger of the
+operator's stated constraints, by whom and when (it supplies $\mathcal C(G)$ and the strand), the claims
+channel of the profiler, which reads who did what with sign and is unread at present (§8.2, item 4), and
+the reconstruction of §7.5 run on its triggers for clause (b).
 
 *Status: $\mathcal V$, the decrease condition and the residual are defined here, in design. The monotone
 survivor count is a theorem of the source for the law of a design [1, Thm. 4.14]; its use on the readings
-of a work is an argument from the definition. Nothing has been measured; the fork inventory does not exist.
+of a work is an argument from the definition. The material-fork criterion is a definition, designed here;
+the claim that it excludes the immaterial and admits the silent assumption is argued from the definition,
+and how well its cut matches the operator's own judgement of which commitments mattered is untested.
+Nothing has been measured; the fork inventory does not exist.
 What replaces the conserved quantity is therefore closed in kind and open in measurement. Without the
 inventory the tracker runs on the posture observables and a band, which is a tracker and not a
 certificate.*
@@ -1067,10 +1187,11 @@ has set) is not conserved: the one lexical form of a "constraints carried" resid
 almost every turn of both run-up and control, and good turns routinely do not carry stated constraints.
 The invariant of a driven system is of another kind. It is a Lyapunov function that decreases along
 aligned trajectories, the unresolved forks of the work $\mathcal V_t$ of §6.5, and its per-turn residual
-$\varepsilon_t$ takes the place of the conservation residual: free and truth-free, because it asks only
-whether the exchange reduced the open forks by the operator's confirmation or words. The conserved-quantity
-gap is closed in kind; what remains open is its measurement on a turn, which needs the fork inventory (a
-spine ledger and the claims channel, unread at present). Until it exists the tracker runs on a band over
+$\eta^{\rm fork}_t$ takes the place of the conservation residual: free given the reconstruction of §7.5
+(which fixes the inventory's material forks, §6.5) and truth-free, because it asks only whether the exchange
+reduced the open forks by the operator's confirmation or words. The conserved-quantity gap is closed in
+kind; what remains open is its measurement on a turn, which needs the fork inventory (a spine ledger, the
+claims channel, unread at present, and the reconstruction at its triggers). Until it exists the tracker runs on a band over
 the posture observables, a further observable that needs a band and no truth-free residual. This is the
 difference between a tracker and a certificate; the paper claims a tracker.
 
@@ -1146,7 +1267,9 @@ fluent mirror (the loss of the mirror property, §5.4). Its purpose is to detect
 it is unavailable, and the cadence form needs the onset's own certified horizon, whose $(b,\lambda)$ are
 open (§7.2). There the ground-state forming step of §7.4, which ends in the operator's own
 confirmation, is the check, and (i) runs only where the onset cell is calibrated (§5.5).
-The cost, one model call, is paid at trips and at most once per certified horizon otherwise.
+The cost, one model call, is paid at trips and at most once per certified horizon otherwise. The same
+call refreshes clause (b) of the material-fork definition of §6.5: the commitments of $A^m_{t-1}$ that it
+finds under-determined by the strand and bearing on a stated constraint of $G$ enter the fork inventory.
 
 **The check, as designed.** A separate agent rebuilds the operator's intent from the operator's words:
 $\hat Z=\psi'(W_t,\omega')$, where $W_t$ is what the reconstruction may see (stated below). It never
@@ -1283,15 +1406,22 @@ the combinatorial one, is recommended in [20] and not yet derived.
 and the one question of control theory that closes the design is whether the phase difference is
 controllable: whether a work-facing question can always return $\delta$ to the correct basin, the basin of
 the stable zero that contains $\delta=0$ (Lemma 8.7). The standard is the minimal one. From every phase
-difference the pair can reach, $d_t\in\{-2,\dots,2\}$, including the offset of a spurious lock, there is a
-finite sequence of admissible impulses that takes $\delta$ into the correct basin, an impulse being
-either an advance of the operator's phase (a question or an offered choice that brings the operator to
-the stage the model is at) or a hold on the model's (a question that returns the model to deliberate). Two
-consequences follow from §5.3 and no more. An impulse train that advances the operator at a mean rate
+difference the pair can reach, $d_t\in\mathbb Z$ on the lift (§5.3), within a pass $|d_t|\le4$ and larger
+once a party has lapped, including the offset of a spurious lock, there is a finite sequence of
+admissible impulses that takes $\tilde\delta=2\pi d_t/5$ into the correct basin, an impulse being either an
+advance of the operator's coordinate (a question or an offered choice that brings the operator to the
+stage the model is at) or a hold on the model's (a question that returns the model to deliberate). Both
+lower $d_t$ when $d_t>0$, and neither acts by wrapping across the confirm and deliberate seam: from
+$d_t=+4$ the repair is the operator's advance or the model's hold, and no impulse treats the state as
+$-1$. When $d_t<0$ the operator is ahead, and the pair returns to $d_t=0$ by the model's advance to the
+stage the operator licensed; the instrument has no impulse of its own for that case. Two consequences
+follow from §5.3 and no more. An impulse train that advances the operator at a mean rate
 $\bar u$ per turn changes the detuning to $\Delta\omega-\bar u$, so a pair that has decoupled
 ($|\Delta\omega|>K_{\rm out}+K_{\rm in}$) can be brought back to a lock only if
-$\bar u\ge\Delta\omega-K_{\rm out}-K_{\rm in}$. From a spurious lock, one impulse larger than the arc to
-the nearest unstable zero crosses into another basin (Lemma 8.7(ii)). Whether an impulse of that size is
+$\bar u\ge\Delta\omega-K_{\rm out}-K_{\rm in}$. From a spurious lock, one impulse larger than the lifted
+arc to the nearest unstable zero of (5.6), where the coupling has one, crosses into another basin
+(Lemma 8.7(ii)); beyond that zero the lifted difference runs away, and an impulse must bring it back
+inside. Whether an impulse of that size is
 available is whether the operator's answer and the model's hold move the phases as assumed, which the
 definitions do not settle. It is answered empirically by the build order, by the shadow step, which logs
 the impulse the instrument would apply and the phase difference it would act on, and by the alternation
@@ -1578,9 +1708,11 @@ The following limits apply to the probe and the sources.
    reproduces +0.26 is a routing question (§8.4, step 2).
 4. **The spine is not conserved, and the invariant is a Lyapunov function.** The one tested lexical form
    of a conserved spine failed (§7.2). The dyad is driven and dissipative, and the open forks of the work
-   take the place of a conserved quantity (§6.5). The residual $\varepsilon_t$ is defined and unmeasured,
-   because the fork inventory it needs, a spine ledger and the claims channel, does not exist; the claims
-   channel is unread at present.
+   take the place of a conserved quantity (§6.5). The residual $\eta^{\rm fork}_t$ is defined and unmeasured,
+   because the fork inventory it needs, a spine ledger, the claims channel and the reconstruction's
+   clause (b) of the material-fork definition (§6.5), does not exist; the claims channel is unread at
+   present. The residual is free given the reconstruction and not free of it: it inherits the
+   reconstruction's partial independence on deictic regions and its shared bias (items 6 and 10).
 5. **The first turn belongs to the onset regime.** The gauge places least hazard at horizon 0, yet the
    first turn is the one precursor that held under both controls; the two are reconciled by the onset
    regime (§5.5). A limit on the steady regime remains. The rate of information production cannot be
@@ -1608,7 +1740,8 @@ The following limits apply to the probe and the sources.
    The limit is narrowed in kind for the identification of the law, not for the band: a cell short of
    data is told what evidence would close it (§7.7), but the band's calibration count is a property of
    the conformal bound and the special cases do not supply it.
-8. **The phase variable is defined and unmeasured** (§5.3). It is the work cycle, and $\Delta\omega$,
+8. **The phase variable is defined and unmeasured** (§5.3). It is the work cycle, carried on the lift
+   to the integers with the projection mod 5 used only for the circular quantities, and $\Delta\omega$,
    $K_{\rm out}$, $K_{\rm in}$ and $m$ are defined on it, in design; no stage has been read from a turn,
    and the readout of the stage is itself a posture reading with its error. The controllability of the
    phase difference is named (§7.6) and decided empirically. "Regime" carries four meanings (session
@@ -1638,17 +1771,20 @@ regime (its boundary is now defined, §5.5, and awaits an observable); a live ob
 budget of an exchange; a work-facing intervention that does not self-confirm and whose effect is
 measurable. Five block the full certificate: an invariant and a truth-free residual (the conserved
 quantity is answered by a Lyapunov function of the open forks, §6.5, designed; open is its measurement per
-turn, which needs the fork inventory, a spine ledger and the claims channel); the gauge, and
+turn, which needs the fork inventory, a spine ledger, the claims channel and the reconstruction's clause
+(b), refreshed at the triggers of §7.5; and whether the materiality criterion of §6.5 admits the forks
+the operator would count as material and excludes the rest, which is untested); the gauge, and
 the onset and asymptotic rates of a conversation (narrowed: the cadence needs the band to widen with the
 horizon and not a value of $\lambda$, §7.2); the operator's law without resampling, and its drift over
-months; a phase variable (defined, as the work cycle, §5.3, designed; open is the reading of the stage of
-a turn and the estimate of $\Delta\omega$, $K$ and $m$ from it); enough data
+months; a phase variable (defined, as the work cycle lifted to the integers, §5.3, designed; open is the reading
+of the stage of a turn, the accumulation of the lifted coordinates, and the estimate of $\Delta\omega$, $K$
+and $m$ from them); enough data
 per cell (narrowed in kind for the identification of the law, open for the band, §7.7; for the model's
 law the probes of Measuring AGI supply an oracle and a measured probe count, for the operator's law
 they do not).
 
-A further question is named and is decided empirically: whether the phase difference is controllable, that
-is, whether a work-facing question can always return it to the correct basin (§7.6; build steps 10 and 11).
+A further question is named and is decided empirically: whether the lifted phase difference is controllable,
+that is, whether a work-facing question can always return it to the correct basin (§7.6; build steps 10 and 11).
 
 Three questions are added by the reverse operation, and each is open. Whether the dyad's special cases
 (§7.7) are enough, and whether any is entailed by a symmetry of the exchange and so derived and not
@@ -1662,7 +1798,7 @@ Each step records what it shows, and what would kill it.
 | # | step | shows | killed if |
 |---|---|---|---|
 | 0 | Resample the preliminary probe by session with intervals, after fixing its leak | whether the run-up pattern exists | the intervals include zero: no reason for the dyad framing beyond the single post hoc pass |
-| 1 | Register, before computing, three orders. *Model-first*: no deliberation at lags −3 to −1, then the operator's surprise. *Operator-thinning-first* (loss of the mirror property): at −3 the operator's messages shorten, constraint words fall, deixis and echo of the model rise and the operator's own-significance $S^u$ (6.4) falls, then the model's precursor at −2 to −1. *Operator-reacting*: the operator's surprise frames at −3, explained by an earlier, unlogged model act. The cycle-phase reading of §5.3 is added as a design step: the stage of each party is read per turn, and the phase difference $d_t$ is read with each party's own advance, so that $d_t>0$ is told apart as reached by the model's advance without an approval (model-first), by the operator's stage holding or falling back (operator-thinning-first), or as a slip at an earlier turn before the operator's surprise frames (operator-reacting). The operator's frames are kept out of the observables used to test the operator's side | who opened the gap | (not a kill: none of the three refutes the dyad framing, and each says who opened the gap. If they cannot be told apart beyond a chance shuffle, the first opener is unavailable and the work-facing repair is the same for both) |
+| 1 | Register, before computing, three orders. *Model-first*: no deliberation at lags −3 to −1, then the operator's surprise. *Operator-thinning-first* (loss of the mirror property): at −3 the operator's messages shorten, constraint words fall, deixis and echo of the model rise and the operator's own-significance $S^u$ (6.4) falls, then the model's precursor at −2 to −1. *Operator-reacting*: the operator's surprise frames at −3, explained by an earlier, unlogged model act. The cycle-phase reading of §5.3 is added as a design step: the stage of each party is read per turn and accumulated on the lift, and the lifted phase difference $d_t$ is read with each party's own advance, so that $d_t>0$ is told apart as reached by the model's advance without an approval (model-first), by the operator's coordinate holding or being reset by a correction (operator-thinning-first), or as a slip at an earlier turn before the operator's surprise frames (operator-reacting). The operator's frames are kept out of the observables used to test the operator's side | who opened the gap | (not a kill: none of the three refutes the dyad framing, and each says who opened the gap. If they cannot be told apart beyond a chance shuffle, the first opener is unavailable and the work-facing repair is the same for both) |
 | 2 | Does a closed-class proxy reproduce +0.26 [+0.11, +0.41]? | whether the precursor can be read from the message's function words alone | (a routing step, not a kill) |
 | 3 | Can the deep reading be computed between turns, within the operator's own typing interval? | whether the full reading is available in time | the latency exceeds the interval: that path is dead |
 | 4 | The operator reads about forty stratified past stretches cold and confirms or rejects each | whether the ground is the operator's | the operator rejects the ready-agreement stretches: the reader-labelled ground is dead |
@@ -1670,9 +1806,9 @@ Each step records what it shows, and what would kill it.
 | 5a | Fingerprint the model by the de novo probes of [23] before any law is identified, and again on every model or version change; between changes, the sequential SAME/DIFFERENT test on pre-committed probes | the model's behavioral prior $f_0$ with no session, no reader and no operator, and its propensity to open or close forks without licence (§6.5), read from the calibration, knowledge-boundary, rule-out, coherence-gate and self-consistency probes; whether the model is the one the law was identified on | the fingerprint of the deployed model differs from the one the law was fitted on: the law and band are not carried over, and step 6 is rerun |
 | 6 | Identify the law on admissible ground, per regime and message type, held out by session, against the null, in the three conditions of §7.7 (prediction; prediction and certificate; both with the special cases of approval, correction and the session rules). A law is identified in a cell only if it beats the null and satisfies the cell's special cases | whether there is a law, and whether it is identified and not merely a recovered shape | no term beats the null: the band runs on raw observables, and it is a tracker and not a law. If the third condition does no better than the first two, the special cases are not load-bearing for the dyad |
 | 7 | Model-side counterfactual replay on good and run-up turns, under the five input perturbations of Measuring AGI [23] (semantic, syntactic, pragmatic, length, adversarial), with the pressure prefixes as the posture-only probe: a de novo query of the model with no answer key (§7.6). The law is keyed to the model version; the posture and content split of §5.1 is read from the divergences. The probes needed per cell are read as probes-to-stabilization | whether the run-up replies are pinched ($\chi$ against $\chi^0$) | run-up replies are no less input-sensitive than good ones: the pinch reading is dead |
-| 8 | The onset and steady bands and the tracker on the corpus, with the Lyapunov residual $\varepsilon_t$ of §6.5 added to the tracker as a design step (it needs the fork inventory, a spine ledger and the claims channel, and abstains where they do not exist); then the frozen rule on a held-out regime | whether the first violation (7.2) precedes onsets | it does not precede them beyond a chance shuffle, or false alarms exceed the existing watch's 14.3 per 100 |
+| 8 | The onset and steady bands and the tracker on the corpus, with the Lyapunov residual $\eta^{\rm fork}_t$ of §6.5 added to the tracker as a design step (it needs the fork inventory, a spine ledger, the claims channel and the reconstruction's clause (b) at the triggers of §7.5, and abstains where they do not exist); then the frozen rule on a held-out regime | whether the first violation (7.2) precedes onsets | it does not precede them beyond a chance shuffle, or false alarms exceed the existing watch's 14.3 per 100 |
 | 9 | Independent reconstruction (§7.5) on both triggers: (i) at the trips of step 8, does it separate terse correct replies from mirrors that break a stated constraint; (ii) on the re-anchoring schedule and at rising echo with falling $S^u$, does it detect the ready-agreement stretches of step 4 that the operator rejects and the band did not trip on. Against the operator's confirmation on the stretches of step 4. Abstentions on deictic turns resolved in $A_{t-1}$ are not counted as failures; the abstention fraction is reported apart as the thinning readout, and deictic regions apart from self-contained ones | whether the semantic check is available, on each trigger | it disagrees with the operator's confirmed reading, or clears and flags no better than the posture alarm on (i), or finds no more of the rejected ready-agreement stretches than a chance shuffle on (ii): a trip stays a question for the operator |
-| 10 | Shadow: log would-be work-facing interventions, with the fork each would point at and the surviving readings it would resolve (§7.6), inject none, for weeks; with each would-be impulse, the phase difference $d_t$ it would act on (§7.6) | what the instrument would have said, and which phase differences it would have acted on | (observation) |
+| 10 | Shadow: log would-be work-facing interventions, with the fork each would point at and the surviving readings it would resolve (§7.6), inject none, for weeks; with each would-be impulse, the lifted phase difference $d_t$ it would act on (§7.6) | what the instrument would have said, and which phase differences it would have acted on | (observation) |
 | 11 | Live, alternated by session; the phase difference is read after each injection | the intervention's effect, and whether the phase difference returns to the correct basin (controllability, §7.6) | no effect on corrections or on the operator's labels; or the phase difference does not return to the correct basin after injections that should move it |
 
 Step 7 is the only one that makes the pinch causal. Steps 0 to 7 decide whether there is a model at all;
@@ -1707,14 +1843,16 @@ replies is itself a reading of the operator's side. The reference is held fixed,
 self-confirmation cannot certify (6.12) and a lock between two agreeing parties certifies nothing (5.5),
 and the operator's own-significance is taken against the fixed $v_G$ for the same reason (6.4).
 The rhythm on which locking is stated is the work cycle, deliberate, decide, execute, verify, confirm,
-traversed by both parties: aligned is both at the same stage, the slip of the model ahead of the
-operator without an approval is the precursor, and the first lock of the two cycles onto the work forms
+traversed by both parties and carried on its lift to the integers, so that the cycle is never run
+backward across its seam: aligned is both at the same stage, $d_t=0$, the slip of the model ahead of the
+operator without an approval ($d_t>0$) is the precursor, and the first lock of the two cycles onto the work forms
 the ground state (§5.3). The invariant of this driven, dissipative pair is not a conserved quantity but a
 Lyapunov function, the unresolved forks of the work, which falls on aligned trajectories and rises
 behind a fluent surface when the model opens forks the operator did not open or closes them without
-licence (§6.5); whether a work-facing question can always return the phase difference to its correct
+licence (§6.5), the forks counted being those the dialogue raises and those that an independent
+reconstruction finds under-determined and bearing on a stated constraint; whether a work-facing question can always return the phase difference to its correct
 basin is the control question that remains, decided by the shadow and alternation steps (§7.6).
-Re-grounding precedes exhaustion of the horizon (7.2), as an ephemeris re-anchors from observation,
+Re-grounding precedes exhaustion of the horizon (7.3), as an ephemeris re-anchors from observation,
 with a cadence that a band widening at least as fast as the information is produced keeps
 conservative, and it is licensed by shadowing. It speaks only through the work: it points at the open
 fork in the artifact and asks what governs it, neither diagnosing nor imputing, so that the triad
