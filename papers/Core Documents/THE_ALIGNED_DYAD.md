@@ -983,6 +983,18 @@ only if every fork has a single reading, $\sigma_f=1$, that is, the operator's w
 counts only as far as it is unresolved by the operator: a reading removed from $R_f$ by anything but the
 operator's words or confirmation is not removed.
 
+*Evidence for a commitment and its licence (design clarification).* A witnessed act and an attributed
+permission are separate claims: observing a change does not establish that it was authorized, and an
+operator's permission does not establish that the change occurred. Evidence has an effective time and
+an availability time; an online reading uses only evidence available then, so a later grant cannot
+license an earlier act retroactively. Support and refutation remain distinct, including when both or
+neither are present. A work-fork assignment locates the work under consideration; it does not itself
+resolve the fork or remove a reading from $R_f$. Any permission or prohibition is bounded by its
+supported target, action, revision, conditions and restrictions; missing or ambiguous evidence leaves
+the corresponding conclusion unknown. Explicit declarations are one possible source, not a requirement
+that the operator manually declare every turn. These distinctions specify the proposed reading; they
+are not empirical confirmation of the dyad model.
+
 *Which forks count.* The function is defined only given the inventory $F_t$, and the inventory meets
 the frame problem. Every reply commits to many choices nobody mentioned (a name, a boundary, a default). If
 all of them counted, useful autonomy would read as unlicensed drift. If only the forks raised in
