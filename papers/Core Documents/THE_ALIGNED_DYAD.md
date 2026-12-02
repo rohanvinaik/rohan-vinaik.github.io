@@ -8,36 +8,23 @@ status: draft — design with one post hoc measurement; nothing here is confirme
 
 # The Aligned Dyad: Alignment as the Patency of a Coupled System
 
-**Abstract.** The usual question is how to score a model's turn as aligned or not, and the usual
-answer is a metric: a per-turn number, on the model or on the user, that separates good turns from bad.
-This paper argues that the question is posed on the wrong object. **Alignment is a property of the
-coupled operator–model system, not of the model.** It is a statement about dynamics: a stable system
-that takes in external context, and keeps taking it in, as that context perturbs it. It is *measured* as
-the **patency** of the operator's channel (the information the model's output carries about what the
-operator is actually saying, given everything already in the exchange) against a law fixed at a ground
-state the operator confirms. **Misalignment is the pinch**: the dynamics driving that flow toward zero,
-so that the output is increasingly forced by its own earlier turns and no longer by the person it
-answers. A well (contraction, falling surprise, rising self-coherence) is the symptom of the pinch, not
-the fault; patency is the invariant. **Both parties drift.** The operator thins and echoes as surely as
-the model assumes and decides; the model is, in the author's phrase, a funhouse mirror of its user.
-So the instrument is not a control on the model but a monitor on the dyad, built to predict and
-*prevent*, and it treats a session as a dynamical system whose *initial condition* is the game. The
-start is an **onset regime** with its own law and band, in which the ground state forms as the exchange
-locks onto the work; prevention there is engineering the initial condition and forming the ground
-state deliberately, before any drift from it is tracked. In the **steady regime**, where the pinch
-lives, the instrument tracks surprise against a frozen reference until the first violation, attributes
-the violation to a side and a coordinate, and re-grounds before the predictability horizon is spent, as
-an ephemeris does for a system that cannot be solved in closed form. What it reads is conversational
-*posture*: its observable Φ is a smoke alarm correlated with channel loss, and by the data-processing
-inequality it cannot certify semantic patency. So a trip is a question, not a verdict. At a trip a
-separate agent rebuilds the operator's intent from the operator's words alone, never seeing the model's
-replies, and that reconstruction is compared with what the model is doing (Chaotic Alignment §7). Every
-intervention is work-facing: it points at the open fork in the artifact and asks what governs it. It
-never diagnoses the operator and never imputes his intent, because either makes him the subject of the
-sentence, which is the collapse the paper defines. The mathematics is old, credited and stated inline
-under its source numbers; each object is marked as defined in the sources, measured here, or open. The
-one measurement behind the design is a thin, post hoc precursor (226 conditions looked at, 34 sessions,
-unconfirmed). At present this is a sketch of a tracker with a certificate's shape, not a certificate.
+**Abstract.** The usual answer to "is this turn aligned?" is a metric: a per-turn number, on the model
+or on the user. This paper argues that the question is posed on the wrong object. **Alignment is a
+property of the coupled operator–model system.** It is measured as the **patency** of the operator's
+channel (the information the model's output carries about what the operator is saying, given the
+exchange so far) against a law fixed at a ground state the operator confirms. **Misalignment is the
+pinch**: the dynamics driving that flow toward zero. A metric reads one oscillator of a coupled pair,
+so it is not causative. Both parties drift: the operator thins and echoes as surely as the model
+assumes and decides. A session is a dynamical system whose initial conditions are the game. Its start
+is an **onset regime**, where the ground state forms as the exchange locks onto the work; the
+**steady regime**, where the pinch lives, follows. The instrument is a monitor on the dyad, built to
+prevent. Its observable Φ is a posture alarm, not a semantic reading. A frozen per-regime band and an
+anytime-valid tracker attribute a violation to a side and a coordinate. At a trip, a separate agent
+rebuilds the operator's intent from his words alone, and that reconstruction is compared with what the
+model is doing. Re-grounding is work-facing and comes before the predictability horizon is spent, as an
+ephemeris re-anchors. Status: one post hoc measurement (226 conditions looked at, 34 sessions,
+unconfirmed); the rest is designed. Open: the phase variable, a conserved quantity, enough data per
+cell. This is a sketch of a tracker with a certificate's shape, not a certificate.
 
 ---
 
