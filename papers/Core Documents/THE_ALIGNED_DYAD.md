@@ -196,7 +196,8 @@ rollout starts from one completed pair and its eligible work state. It predicts 
 that prediction as forcing for $\hat x_t$, and advances both laws with the predicted pair. If later
 choices, licences or regime changes matter to the forecast, they require a supported state model,
 a declared forcing scenario, or abstention. The affine fit and the forecast substitutions have
-been exercised on authored trajectories (§8.1).
+been exercised on authored trajectories (§8.1). A separate held-out archive test forecasts one
+operator step on four observed text coordinates, with its population and source-slice results in §8.1.
 ([Affine fitter control](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_experiment.py),
 [shared forecast implementation](https://github.com/rohanvinaik/StoryClaude/blob/95c2c24ddddd6ef829c3fa1b2ef4e015ee2dccdd/src/storyclaude/dyad/law_deployment.py#L13-L27))
 
@@ -1930,6 +1931,37 @@ observable coordinates. Coverage of fork changes, held-out forecasting, causal i
 model-specific response and transfer remain open.
 ([App census and operator test](https://github.com/rohanvinaik/StoryClaude/blob/1cb883f1dd3704fcde84fda8461b04c75fe60e9a/evidence/interaction_dynamics.md#claude-app-operator-side-archival-panel-registration--2026-12-03))
 
+**Decision-first held-out operator tests.** An archived Claude app and ChatGPT cohort froze
+417 conversation families and their fit/evaluation assignments. Two source readers and separate
+scope adjudication established the decisions from prior exchanges, before the next human text
+was available for outcome reading. A companion substituted three origins using pre-outcome
+predictor evidence and kept every family's original assignment. Both full semantic fits abstained.
+The joint-design training rows with confirmed next-decision states had no variation in the prior
+operator state,
+including after enrichment. The preceding-assistant-only fit scored 29 and 30 strict outcomes
+and 27 and 28 named-course outcomes across the primary and companion. Its Brier loss exceeded
+the training-frequency intercept in each comparison. Strict mean absolute error was descriptively
+lower for the fitted model, with one held-out deferral in each cohort. The tests retain scope
+changes, unrelated replies and unresolved targets in their coverage accounting. The two cohorts share 126 of their
+128 evaluated origins. The full semantic coefficients in (5.1) remain unestimated.
+
+**Held-out four-observable operator forecast.** This instance of Φ uses mean sentence length,
+question-ending sentence share, and first- and second-person word shares. A total of 264 primary
+conversations had independently grounded origin decisions. The
+one-step affine model used 103 measured training conversations and sealed forecasts for 138
+evaluation origins. Of these, 117 next-submit targets measured. Joint and own-history MSE
+on the four train-standardized coordinates were 2.119 and 2.104. The paired difference
+was +0.015, with a 95% interval of [−0.036, +0.070] from resampling held-out families
+conditional on the frozen fit. The preregistered Claude app slice
+(31 cases) passed the pointwise criterion at −0.047 [−0.096, −0.003]. The ChatGPT slice
+(86 cases) gave +0.037 [−0.030, +0.109]. The source intervals are pointwise. The fixed
+plain-text projection omitted 23 training and 21 evaluation ChatGPT multimodal messages. Those
+native human submits were present, including string text in 15 and 18 respectively. The pooled result gave no support for incremental reply
+information. The Claude app result concerns these surface observables and this retrospective
+population. The analysis supplies no source-interaction test or multiplicity-adjusted inference.
+It leaves semantic response, causal influence, live forecasting and transfer unresolved.
+([Frozen populations, tests and held-out receipts](https://github.com/rohanvinaik/StoryClaude/blob/3a5b63b90279d7661ef8287810216342ee90ee99/evidence/interaction_dynamics.md#decision-first-archival-operator-test-registration--2026-12-03))
+
 **Operator choices in structured Codex client questions.** A separate native replay found 44 rooted
 question opportunities and 41 unique literal selections in 15 conversation roots. Every selection
 fell in the fixed training split, leaving the registered held-out comparison without cases. A post
@@ -2115,12 +2147,15 @@ review packet and deferred human review. Step 5 needs witnessed starts, independ
 disjoint support for both regimes. The public probes contribute model-side evidence to step 5a.
 Forecast qualification still requires exact model and harness linkage.
 
-For step 6, §8.1 records a chronological abstention, an archival model-side development fit
-and an operator-side app test that abstained. Archived exchanges can supply new fit or evaluation
-lineages when their source, independence and ground qualify for the intended claim. The operator
-test can condition on a witnessed previous reply with unknown model identity. Exact model and
-harness linkage is needed for model-specific attribution and transfer, and a joint law still
-requires supported role and work-state trajectories and an independent test against its null.
+For step 6, §8.1 records a chronological abstention, an archival model-side development fit,
+and the decision-first archive tests. The operator surface comparison ran on held-out forecasts.
+The full semantic operator fit abstained and the partial fit failed to improve the registered Brier
+comparison. The semantic joint design still needs comparable grounded work decisions supporting
+variation in prior operator stance, preceding assistant act and next operator response. Archived
+lineages can supply such rows when their source, independence and ground qualify. A causal
+response contrast additionally requires independent reply variation on comparable operator history
+and scope. A joint law requires supported role and work-state trajectories and an independent
+test against its null. Model-specific attribution and transfer require exact model and harness linkage.
 The finite public panel in §8.1 contributes scoped constraint sensitivity toward step 7.
 Steps 8 and 9 still need frozen bands, held-out triggers and independent reconstruction judgments.
 Actual shadow coverage and work-facing intervention outcomes remain open for steps 10 and 11.
