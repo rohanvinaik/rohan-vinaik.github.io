@@ -137,6 +137,14 @@ wording can therefore carry different meanings, and a single turn can have diffe
 different forks. Maintain alternative chains and their opposing evidence where the sources leave
 the state unresolved. Where a premise is missing or conflicting, withhold the dependent assignment.
 
+The archive reader implements the provenance check for a proposed chain (§8.1). A candidate can
+declare alternative paths of required premises and specify which scope, revision or time fields
+must agree between adjacent premises. The binder verifies the cited text ranges and checks equality
+of the declared join fields. Whether paraphrases name the same referent remains open.
+Passing the check establishes that the declared path is assembled from located premises. Whether
+those premises support the claimed interpretation requires independent confirmation.
+([Archive reader controls](https://github.com/rohanvinaik/StoryClaude/blob/7177ed2298b64f613bd8671819d62c25ddb5c082/tests/dyad/test_archive_reader.py))
+
 The work cycle supplies a prospective mechanism (§5.3). On a material fork, the model can advance
 beyond what the operator has licensed or commit under-determined work without resolving the choice.
 Either can leave a gap between the model's course and the operator's available input. The gap may be
@@ -1792,6 +1800,30 @@ historical availability and cross-source independence unverified.
 ([Lineage tests](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_archive_lineage.py),
 [extraction tests](https://github.com/rohanvinaik/StoryClaude/blob/68b828b/tests/dyad/test_archive_examples.py),
 [native archive receipt](https://github.com/rohanvinaik/StoryClaude/blob/68b828b/evidence/interaction_dynamics.md#L1428))
+
+**Archive reader engineering through `7177ed2` (2026-12-02).** One fresh Sol reader processed
+nine cutoff views sequentially. They cover three transitions fixed in advance from a single atypical
+operator-recovery specimen (§3), with an operator, model and retrospective view per transition.
+The packets expose spans within the specified cutoffs. Two transitions also include one witnessed
+pair from the preceding compaction epoch. Packet visibility establishes which spans the later reader
+could cite. What the parties could access during the original exchange remains unverified. The
+packets display four whole-message surface measurements (`len`, `q`, `p1`, `p2`). None of the
+reader's claims cited a named measurement, and calibration of semantic orientation remains open.
+([Notebook and original receipts](https://github.com/rohanvinaik/StoryClaude/blob/7177ed2298b64f613bd8671819d62c25ddb5c082/evidence/interaction_dynamics.md#L1483-L1503),
+[measurement definitions](https://github.com/rohanvinaik/StoryClaude/blob/7177ed2298b64f613bd8671819d62c25ddb5c082/src/storyclaude/dyad/native_observations.py#L14-L22))
+
+Two of nine original proposals bound. Seven failed a required field check because stance and
+explanatory text were transposed. In a separately registered secondary replay, a reversible swap of
+those two fields in 40 premises let all nine of the same proposals bind. The replay produced 33
+provisional claims (17 proposed, six refuted by the reader and ten unknown), ten citations to spans
+from the preceding compaction epoch, and three paths with every required premise located and the
+declared literal joins satisfied. Authored controls exercise withheld paths when premises are missing
+or opposed or when a referent changes scope. The archived results establish that the pipeline can
+assemble and bind candidates on this specimen. Semantic truth, cross-epoch continuity, independent
+ground and admissible training evidence remain unverified. The exercise supplies no dyad state or
+pinch verdict.
+([Secondary replay and draft validation](https://github.com/rohanvinaik/StoryClaude/blob/7177ed2298b64f613bd8671819d62c25ddb5c082/evidence/interaction_dynamics.md#L1505-L1521),
+[archive reader controls](https://github.com/rohanvinaik/StoryClaude/blob/7177ed2298b64f613bd8671819d62c25ddb5c082/tests/dyad/test_archive_reader.py))
 
 **Tracker engineering through `d334e23`.** The separately registered routed (7.2) implementation
 and its authored controls are described in §7.2; the existing e-process remains the default. No real
