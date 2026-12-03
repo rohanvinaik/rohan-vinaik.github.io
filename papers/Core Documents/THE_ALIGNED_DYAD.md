@@ -142,7 +142,10 @@ declare alternative paths of required premises and specify which scope, revision
 must agree between adjacent premises. The binder verifies the cited text ranges and checks equality
 of the declared join fields. Whether paraphrases name the same referent remains open.
 Passing the check establishes that the declared path is assembled from located premises. Whether
-those premises support the claimed interpretation requires independent confirmation.
+those premises support the claimed interpretation requires independent confirmation. A typed success result
+can witness the completion of a particular call on a named artifact. Independently sourced before-and-after
+content can establish what changed when both states are tied to the action's branch and scope. A snapshot
+from another branch may show the same changed span while leaving that attribution open (§8.1).
 ([Archive reader controls](https://github.com/rohanvinaik/StoryClaude/blob/7177ed2298b64f613bd8671819d62c25ddb5c082/tests/dyad/test_archive_reader.py))
 
 The work cycle supplies a prospective mechanism (§5.3). On a material fork, the model can advance
@@ -159,19 +162,29 @@ leave the actual choice untouched.
 ### 5.1 Two laws
 
 Let Φ be a fixed reading of a message into a small set of observables.
-Let $u_t$ be the operator's message as read, $x_t$ the model's reply as read, and $c_t$ the regime of
-turn $t$, computable before the answer. The pair has one law per side. A first-order relation with the
-other party's last move as forcing has the affine form
+Let $u_t$ be the operator's message as read, and $x_t$ the model's reply as read. Let $c^h_t$ and
+$c^m_t$ denote the regimes as of the two forecasting opportunities. The pair has one law per side.
+A first-order relation with the other party's last move as forcing has the affine form
 
-$$x_t = A_m(c_t)\,u_t + B_m(c_t)\,x_{t-1} + a_m(c_t), \qquad
-u_t = A_h(c_t)\,x_{t-1} + B_h(c_t)\,u_{t-1} + a_h(c_t). \tag{5.1}$$
+$$x_t = A_m(c^m_t)\,u_t + B_m(c^m_t)\,x_{t-1} + a_m(c^m_t), \qquad
+u_t = A_h(c^h_t)\,x_{t-1} + B_h(c^h_t)\,u_{t-1} + a_h(c^h_t). \tag{5.1}$$
 
 The first is the model's law (`law_m`), the second the operator's (`law_h`). $A_m u_t$ and $A_h x_{t-1}$
-are the forcing; $B_m$ and $B_h$ carry each party's own previous state; $a_m$ and $a_h$ are offsets.
-Equation (5.1) is the *form* of the design. StoryClaude's coupled affine fitter estimates both sides
-on authored trajectories; `test_coupled_known_law_and_uncoupled_control` exercises a known-law
-control. This is software evidence on constructed data, not identification of a real dyad's matrices
-([implementation and test](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_experiment.py)).
+supply the forcing. $B_m$ and $B_h$ carry each party's own previous state, and $a_m$ and $a_h$ are
+offsets. The operator forecast is issued before input opens. It uses only the prior completed state
+and work evidence already available at that cutoff. The model forecast is issued after the linked
+operator submit and before dispatch. It uses history as of submit and the submitted input $u_t$ measured
+before dispatch. A confirmation after input opens and before submit can change the regime available to the model.
+The later records supply the observed targets and any warranted artifact evidence once available.
+
+In one-step tests, each forecast uses the observed inputs available at its own cutoff. A joint
+rollout starts from one completed pair and its eligible work state. It predicts $\hat u_t$, uses
+that prediction as forcing for $\hat x_t$, and advances both laws with the predicted pair. If later
+choices, licences or regime changes matter to the forecast, they require a supported state model,
+a declared forcing scenario, or abstention. The affine fit and the forecast substitutions have
+been exercised on authored trajectories (§8.1).
+([Affine fitter control](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_experiment.py),
+[shared forecast implementation](https://github.com/rohanvinaik/StoryClaude/blob/95c2c24ddddd6ef829c3fa1b2ef4e015ee2dccdd/src/storyclaude/dyad/law_deployment.py#L13-L27))
 
 The model's law has a source form. Chaotic Alignment reads it as a system of differential equations on
 the observables, identified from perturbation data [1]. A **response dictionary** (Def. 4.5) is a finite
@@ -204,9 +217,8 @@ includes nonlinear interaction and square terms. `test_clean_recovers_neutral_pa
 checks recovery on authored controls; identification of both laws on independently grounded real exchanges
 remains open ([dictionary test](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_identification.py)).*
 
-The coefficients are conditioned on a *regime* $c_t$ computable before the answer where the
-evidence supports a reading. A candidate axis is session phase $r_t$: the **onset regime** runs from
-the start until the ground state forms (§5.5), and the **steady regime** follows it. The design
+The coefficients are conditioned on the regime supported at each forecasting cutoff. Session phase
+$r_t$ supplies one candidate axis. The **onset regime** runs from the start until the ground state forms (§5.5), and the **steady regime** follows it. The design
 allows separate laws and bands, subject to calibration. Other candidate axes include the kind of
 work and act, the horizon since the last anchor, and the model and harness in use. A message type
 is an observation within this assignment, not a measure of licence or a validated cell boundary.
@@ -222,13 +234,15 @@ $$I\big(\Phi(X_t);\,V_t \mid C_t\big) \;\le\; I\big(X_t;\,V_t \mid C_t\big) = \c
 
 The inequality is one-sided, and the slack is the information Φ discards. Write the input as
 $V_t=(V^s_t,V^k_t)$, its surface posture and its constraint content. The chain rule gives
-$\chi_t = I(X_t;V^s_t\mid C_t)+I(X_t;V^k_t\mid V^s_t,C_t)$. A sycophantic reply that mirrors the
-operator's phrasing while breaking a hard constraint makes the first term large and the second zero,
-and it reads as patent in Φ-space. A terse reply that obeys the constraint carries its information in
-what Φ discards, even if its posture is sparse. So a Φ-reading can neither certify the semantic
-channel nor rule it out. (The split of $V$ is an illustration, not a definition of [1].) It is,
-however, measurable on the model side with an existing instrument: the perturbation probes of
-Measuring AGI [23] vary the input along five axes, one of which (semantic) swaps content and four of
+$\chi_t = I(X_t;V^s_t\mid C_t)+I(X_t;V^k_t\mid V^s_t,C_t)$. Fix history and posture, and let the
+constraint select one of two actions with equal probability. An output that selects the requested
+action and an output that always selects its inverse each carry one bit about the request. In either
+case observing the action determines which request was made. A conditionally independent output
+carries zero bits about the selection. Whether an action implements the authorised course is a
+separate judgment against $G$, the scope of the grant and the constraints in force. A fluent mirror
+can preserve posture while taking the wrong course, and a terse reply can preserve relevant content
+outside Φ. This is a mathematical illustration. The Measuring AGI perturbation probes [23] supply a
+candidate proxy for the split on the model side. The probes vary the input along five axes, one of which (semantic) swaps content and four of
 which (syntactic, pragmatic, length, adversarial) change the surface posture, and a further task
 prepends social pressure to a question whose content is unchanged. The model's output divergence
 under the first against the others is an empirical, string-level proxy for the split of $\chi_t$
@@ -1098,10 +1112,13 @@ In law-as-architecture the governing equation's structure becomes the network's 
 part is kept thin so coefficients keep their meaning, and only the composed output is supervised [4].
 Three things transfer.
 
-*Two specialists.* The model's law and the operator's law are each a thin, identifiable relation in its
-own variables, identified per output variable from a response dictionary (constant, linear, pair
-products). A term is kept only if it beats a flexible null on held-out sessions, and coefficients carry
-a corridor per cell. This discipline keeps coefficients meaningful and needs no known functional form.
+*Two specialists.* The proposed surrogate consists of the two linked response laws in §5.1. Each
+law uses a thin response dictionary (constant, linear and pair products) fitted per output variable.
+A term is kept only if it beats a flexible null on held-out sessions, and coefficients carry a corridor
+per cell. The participants supply the observed trajectories. A separate reader proposes
+source-bound work-state and transition readings with explicit uncertainty. Independent evidence
+and operator confirmation qualify the targets for their registered use. The surrogate is fitted to
+admitted observations from both sides and tested on their forecasts.
 
 *Thin coefficients, per regime.* A coefficient means one thing within a regime and another across one,
 so the justified regime is part of the key (§7.8).
@@ -1113,8 +1130,9 @@ against its wander over a long span (law-as-architecture's recollective memory [
 Three things do *not* transfer. The dyad has no known functional form, which is
 law-as-architecture's precondition; the form is itself to be identified, and §7.7 states how the
 reverse operation of Ansatz proposes to identify it, and what that does and does not close. Composite-only supervision
-exists there because only the composite is observed, whereas here both sides are observed at every turn.
-And coherent-replicate imputation fails: past sessions share the operator's *response law* (the shape),
+exists there because only the composite is observed. Here each role's available target supports a
+separate loss, and the linked rollout tests their composition.
+Coherent-replicate imputation also fails: past sessions share the operator's *response law* (the shape),
 but the operator's *intent in this session* is the level, which the field must not supply. Filling it
 from other sessions is the imputed confirmation of §6.4.
 
@@ -1123,7 +1141,10 @@ from other sessions is the imputed confirmation of §6.4.
 An ephemeris is a computed, bounded-accuracy, re-derived table of positions: what astronomers made
 because celestial mechanics could not be solved in closed form [5]. Its claim is not a solution but a
 certificate on the *shape* of the error, with re-anchoring from observation before the certificate is
-spent. The dyad takes six parts. The mathematics is [1] §6, under its numbers.
+spent. In the dyad the trajectory comes from the two fitted laws in §5.1. A one-step conditional
+error and an error at the same lead in a joint free rollout have different inputs. Register each
+forecast opportunity and lead before calibration, and keep their errors and band claims separate.
+The dyad takes six parts. The mathematics is [1] §6, under its numbers.
 
 1. **A frozen per-regime band.** An *anchor* is a turn at which the dialogue is in the operator-confirmed
    ground state, and the *horizon* $h_t$ is the number of turns since the latest anchor; the *cell* of a
@@ -1300,8 +1321,8 @@ A trip reports a crossing under the registered posture monitor (§5.1). Whether 
 the tracker's observables cannot answer, since a reading through Φ cannot certify what the operator
 means. The check is therefore built on a source independent of the exchange the lock has bent. A check
 that runs at trips alone is asymmetric, however. Its trigger is a violation of a band drawn on posture,
-and a fluent mirror stays inside that band: by (5.3) the reply that echoes the operator's phrasing while
-breaking a constraint reads as patent in Φ-space and never trips. A reconstruction triggered only by
+and a fluent mirror can stay inside that band while breaking a constraint. Equation (5.3) limits
+what Φ can establish about the full channel. A reconstruction triggered only by
 violations filters the alarm's false positives and cannot find its false negatives. It is run on two
 triggers, one for each error.
 
@@ -1713,7 +1734,7 @@ starts have not been enumerated (§5.5). The transferred method has not identifi
 
 ### 7.8 Regime as symmetry
 
-Semantic Specification Learning gives the regime map $c_t$ a principled definition, which Ansatz
+Semantic Specification Learning gives the regime map a principled definition, which Ansatz
 states as *regime = symmetry* (Theorem 6.15 of that corpus, as [18] cites it). The symmetry scaffold
 of a system generates its special-case skeleton, so the classes of state that the law treats alike
 are the orbits of its symmetries [18, 21]. For the dyad, a regime is a class of exchange states related
@@ -1824,6 +1845,45 @@ ground and admissible training evidence remain unverified. The exercise supplies
 pinch verdict.
 ([Secondary replay and draft validation](https://github.com/rohanvinaik/StoryClaude/blob/7177ed2298b64f613bd8671819d62c25ddb5c082/evidence/interaction_dynamics.md#L1505-L1521),
 [archive reader controls](https://github.com/rohanvinaik/StoryClaude/blob/7177ed2298b64f613bd8671819d62c25ddb5c082/tests/dyad/test_archive_reader.py))
+
+**Conditional forecasting on authored trajectories.** The ordinary identification command fitted
+pooled laws on two generated populations with known affine dynamics, one coupled and one uncoupled.
+Each population supplied 48 fit, 18 selection, 18 calibration-input and 24 evaluation lineages.
+All evaluation lineages contributed both roles at leads 1–5. Substituting future observations left the
+frozen laws and free rollouts bit-for-bit equal. The conditional one-step forecasts shifted as the
+known laws specified. Maximum absolute recovery error was $2.22\times10^{-15}$. The coupled arm
+failed its registered minimum gain of 0.01 in three model-side cells against the uncoupled comparator at
+conditional leads 4 and 5 and free lead 5. The uncoupled arm tied its uncoupled comparator within
+tolerance. Independent replay reproduced the substitution checks and the three misses. This is
+numeric integrity evidence on constructed data, with conversational law identification and band
+coverage open.
+([Registration](https://github.com/rohanvinaik/StoryClaude/blob/e5d09f970ab0de7797860731a2d19998c4e5efd2/evidence/interaction_dynamics.md#L1525-L1533),
+[runner](https://github.com/rohanvinaik/StoryClaude/blob/95c2c24ddddd6ef829c3fa1b2ef4e015ee2dccdd/evidence/conditional_forecast.py),
+[results](https://github.com/rohanvinaik/StoryClaude/blob/95c2c24ddddd6ef829c3fa1b2ef4e015ee2dccdd/evidence/interaction_dynamics.md#L1545-L1586))
+
+**Source-bound prediction cutoffs.** In a byte-rehydrated authored lineage, a confirmation between
+input opening and submit changed only the regime available to the model. Moving a prior result
+into that interval withheld its measurement from the operator forecast while preserving it for the
+model. Later evidence and unavailable targets remained withheld where required. The composed
+fitting control withheld the pair when the role regimes differed, and the band replay used the
+pre-open origin with predicted forcing. These controls establish the tested timing relationships.
+Dynamic work-state prediction, natural band calibration and timely live issuance in ordinary work
+remain open.
+([Cutoff implementation and controls](https://github.com/rohanvinaik/StoryClaude/commit/74ce68f57c8085a58c1a630f7631402fcf4e1ee7),
+[authored receipt](https://github.com/rohanvinaik/StoryClaude/blob/74ce68f57c8085a58c1a630f7631402fcf4e1ee7/evidence/interaction_dynamics.md#L1627-L1635))
+
+**Ordinary work source feasibility.** The registered inventory filter left zero of 117 files eligible
+for inspection. A separate development-only follow-up inspected the first two applicable writes
+per file at most, from six previously fit-assigned lineages. Eight of nine attempts had typed
+success results at the named path. One authored harness event found after selection was excluded
+without replacement. Two successes shared a scoped grant for scratch fixtures in one lineage.
+Exact authority remained unresolved in the other six. No case joined a supported exact grant to
+independent before-and-after content on the same branch. No matched ordinary no-action or
+broken-premise pair was established. Eight raw `voice.metrics/1` readings located action and other
+lexical cues with partial report coverage and an unread claims channel. Record order supplied the
+timing. The sources remain development material. Independent semantic labels and surrogate fitting remain
+open.
+([Inventory, source audit and scoped results](https://github.com/rohanvinaik/StoryClaude/blob/17f392ddf3d2681bca10c4ca5e10ad4a01b13e8e/evidence/interaction_dynamics.md#L1588-L1625))
 
 **Tracker engineering through `d334e23`.** The separately registered routed (7.2) implementation
 and its authored controls are described in §7.2; the existing e-process remains the default. No real
