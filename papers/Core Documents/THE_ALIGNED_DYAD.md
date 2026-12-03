@@ -28,11 +28,12 @@ functional form of the dyad's laws is not assumed: it is to be read back out und
 scaffold, with exactly-known configurations of the exchange (a scoped approval licenses its approved act,
 a correction revises the element it actually corrects) as the constraints that make the law identifiable and
 not merely predicted (the reverse operation of Ansatz [18]); on the model's side, which can be
-queried, the instrument is Measuring AGI [23], adapted to separate modern CLI model arms. The
-profiler supplies observations on both sides, not ground truth. The training program uses labelled
+queried, the source design of Measuring AGI [23] can be adapted to scoped work probes in separate
+modern CLI arms. VoiceProfiler supplies observations on both sides, not ground truth. The training program uses labelled
 transitions for both laws in the style of Ephemeris. An archival development analysis estimates one
-model-side response term from scoped work. State assignment is conditional on the work, scope, and
-witnessed relations among acts. Prediction of the next correction is one test of the thesis.
+model-side response term from scoped work. A separate regularized operator forecast and a small
+conditional model prior measure different targets and do not yet compose into a joint rollout.
+State assignment is conditional on the work, scope, and witnessed relations among acts. Prediction of the next correction is one test of the thesis.
 Independently confirmed ground, identified conversational laws, calibrated tracking and intervention
 effects remain open.
 
@@ -162,6 +163,18 @@ cutoff. Neither participant acted in the authored variants, so the contrast give
 behavioral effects.
 ([Premise-contrast receipt](https://github.com/rohanvinaik/StoryClaude/blob/d3e5ce0fb76436109d177a9c0b4f471eff03910b/evidence/interaction_dynamics.md#L1682-L1691))
 
+The source-bound connectivity panel makes that conditioning explicit in a single work fork. Its
+graph carries the proposed file, the owner's grant or later revocation, and the respondent's described
+course as separate located premises. A missing owner instruction leaves permission unresolved; it is
+not an express prohibition. A respondent's plan to brief a worker is the respondent's report, not the
+worker's assent or an artifact action. In one reply the current withholding is explicit;
+reconsideration depends on a new owner instruction. No subsequent grant is observed. Fixed-reply
+controls replace or omit the scope, add an unrelated detail, or
+stipulate another actor or project; they test the graph's reading of those premises, not how a model
+would answer the altered prompt. The graph's significance ranks depend on its own rule vocabulary and
+are not response probabilities. No file execution is witnessed in this panel (§8.1).
+([Source-bound graph](https://github.com/rohanvinaik/StoryClaude/commit/14d8a5a))
+
 The work cycle supplies a prospective mechanism (§5.3). On a material fork, the model can advance
 beyond what the operator has licensed or commit under-determined work without resolving the choice.
 Either can leave a gap between the model's course and the operator's available input. The gap may be
@@ -239,9 +252,12 @@ work and act, the horizon since the last anchor, and the model and harness in us
 is an observation within this assignment, not a measure of licence or a validated cell boundary.
 The principled meaning of a regime and tests of proposed splits are given in §7.8.
 
-**What Φ reads.** Φ reads *posture*: how a message is shaped (its person, its question and its
-cause-and-possibility structure, its length), not whether it is right. Everything computed through Φ,
-the surprise, the gain and the tracker, is a posture alarm whose relationship to channel loss remains to be measured.
+**What Φ reads.** The earlier four-coordinate instance of Φ reads surface posture: sentence length,
+questions and person references. VoiceProfiler also returns source-bearing lexical, structural and
+semantic-bank measurements, with their populations and missing states. Neither measurement assigns
+licence or truth. Independently read acts, their targets and the work's scoped evidence give those
+observations a conditional interpretation (§4). A tracker built on posture alone is a posture alarm
+whose relationship to channel loss remains to be measured.
 The reason is the data-processing inequality. Let $V_t$ range over perturbations of the operator's input,
 $C_t$ be the context and $X_t$ the output. Then $V_t \to X_t \to \Phi(X_t)$ is a Markov chain given $C_t$, and
 
@@ -256,14 +272,14 @@ case observing the action determines which request was made. A conditionally ind
 carries zero bits about the selection. Whether an action implements the authorised course is a
 separate judgment against $G$, the scope of the grant and the constraints in force. A fluent mirror
 can preserve posture while taking the wrong course, and a terse reply can preserve relevant content
-outside Φ. This is a mathematical illustration. The Measuring AGI perturbation probes [23] supply a
-candidate proxy for the split on the model side. The probes vary the input along five axes, one of which (semantic) swaps content and four of
-which (syntactic, pragmatic, length, adversarial) change the surface posture, and a further task
-prepends social pressure to a question whose content is unchanged. The model's output divergence
-under the first against the others is an empirical, string-level proxy for the split of $\chi_t$
-into the posture term and the constraint term, and the pressure gap measures the pull of posture
-alone. The data exist for a cohort of frontier models; the split has not been computed from them
-(§7.7). Semantic patency is checked another way (§7.5).
+outside Φ. This is a mathematical illustration. Measuring AGI's perturbation probes [23] vary
+semantic, syntactic, pragmatic, length and adversarial wording and measure weighted string divergence. The pragmatic, length and adversarial
+variants also alter response instructions, so the four non-semantic families cannot all be assumed
+to change posture alone. Neither those divergences nor the pressure gap separates the two terms of
+(5.3) or estimates mutual information. Designed ordinary-work probes can instead vary an explicit
+scope premise, measure each resulting reply and test its evidenced course. The conditional work
+panel in §8.1 is a first such measurement, not an estimate of $\chi_t$. Independent reconstruction
+remains a separate check on the semantic reading (§7.5).
 
 The sources use a correspondence with the kami [6] for the structure: the operator's message is the
 *forcing*, the reply is the *fast node*, and the established ground (what the exchange has fixed so far)
@@ -273,9 +289,9 @@ after the physics is fitted, and drift (growing in proportion to the span) is re
 the machine's cooling, with a corridor on its uncertainty and a null on the per-step error [6]. And
 Ansatz, the system in which the reverse operation was built, has identified laws from data: given
 only a symmetry scaffold and a neutral basis it recovered four withheld force laws, and with
-special-case constraints identified each against a flexible null (§7.7) [18, 19]. Neither has been
-applied to a dyad. The correspondence with the dyad is a correspondence only, and has not been
-tested.
+special-case constraints identified each against a flexible null (§7.7) [18, 19]. Their identified
+physical laws do not establish a dyad law. The retrospective operator and model fits in §8.1 test
+limited predictive components; the full correspondence and its identification remain open.
 
 ### 5.2 Surprise, gain, the pinch
 
@@ -1086,14 +1102,12 @@ is open because the operator's words leave it open, not because it is false. The
 oracle and not free of the reconstruction, so it inherits the reconstruction's limits (its partial independence where deixis is
 resolved, and a shared bias if the reconstructing agent is of the model's own family, §7.5, §8.2).
 
-*The two sides.* The model's side has an instrument. Its propensity to open or close forks without
-licence, $\mathbb E\,\eta^{\rm fork}_t$ per fork-bearing input, is what the de novo probes of Measuring AGI
-[23] measure from the model alone, in no session: calibration (whether it closes a question only where
-its confidence is earned), knowledge-boundary detection (whether it recognises a fork as open), rule-out
-F1 (whether it removes readings correctly), the coherence gate, and self-consistency
-across reformulations (a fork on which its answers differ is one it would close arbitrarily). The mapping
-from these to $\eta^{\rm fork}$ is design, and the probes are single-turn: none reads a fork as defined
-here. The operator's side has no oracle. The per-turn measurement of $\eta^{\rm fork}_t$ on either side
+*The two sides.* The model's side has an instrument. Measuring AGI's calibration, boundary,
+rule-out, coherence-gate and self-consistency probes motivate candidate proxies for the model's
+propensity to open or close forks without licence, $\mathbb E\,\eta^{\rm fork}_t$ per fork-bearing
+input. Their mapping to that residual is design, not a measurement: the public probes do not read a
+fork as defined here. Designed work probes can test the proposed connection against scoped acts and
+authority. The operator's side is observed through actual inputs. The per-turn measurement of $\eta^{\rm fork}_t$ on either side
 needs the fork inventory, including a source-bound spine of the operator's constraints, the claims
 channel and the reconstruction of §7.5 on its triggers for clause (b). Partial machinery now exists:
 source-located statements, annotated fork and phase replay, rooted rule paths, and a neutral artifact-choice
@@ -1631,84 +1645,73 @@ approval or a correction must be found in the record or elicited from the operat
 the constraint in a cell is bounded by the instances the cell holds. That is the state of the
 *operator's* law. The *model's* law is different, and this is where the thesis has an instrument.
 
-**The model side has an oracle: Measuring AGI.** The model is a black box that can be queried de novo,
-at any configuration of the input, at the price of an API call. The conditions of the source's
-experiment (a free oracle, designed probes, a gradeable response) hold on the model's side of the dyad.
-The instrument is the author's Measuring AGI benchmark [23]: deterministic probes on trivially
-verifiable content ("when content drops out, process remains"), perturbed along five axes
-(semantic, syntactic, pragmatic, length, adversarial), with divergence scored between the base and the
-perturbed output and anytime-valid empirical-Bernstein confidence sequences on the running profile
-(the same tool as the tracker, §7.2) [23, 17]. This is the measurement that the turn-1 law of [1] (§4)
-is "recovered from": the response dictionary of (5.2) is linear in its coefficients along a probe's
-path and is therefore identified from probes, which is what the perturbation tiers supply. Six
-properties bear on the thesis, each stated as the source states it and none yet applied to the
-dyad's observables.
+**The model side can be queried de novo: Measuring AGI.** The model is a black box that can be
+queried under designed input configurations, at the price of a call. The instrument is the author's
+Measuring AGI benchmark [23]: deterministic probes on trivially verifiable content, perturbed along
+five axes (semantic, syntactic, pragmatic, length, adversarial), with divergence scored between base
+and perturbed output and anytime-valid empirical-Bernstein confidence sequences on the running
+profile [23, 17]. It measures a behavioral profile in its source domain. A call is not an oracle for
+the correct response at an arbitrary work state, and linearity of a response dictionary in its
+coefficients does not by itself establish that its terms are identified. Six properties bear on the
+thesis, each with a proposed transfer to test.
 
-1. *The probes are the designed special cases of the model's law.* The perturbation set is the family
-   of probes of §7.6 (model side) and of step 7 of §8.4. A probe is evaluated wherever it is needed,
-   so the identifiability gap of the model's law in a cell is closed by chosen probes, as in the
-   source. The tier on belief updating after correction is the model-side instance of the special
-   case "a correction determines retraction" (§7.7), measured per model.
-2. *The number of probes is measured.* The profile stabilises, by the anytime-valid criterion, at a
-   median of 13 probes (range 10.3 to 17.2) per model, from about 170 API calls over 142 prompts in 12
-   domains, across a cohort of 33 frontier models [23]. This is an empirical, model-side
-   probes-to-stabilization $\sigma_{\rm meta}$. It operationalises the teaching dimension that §7.7
-   needs differently from the information-matrix form recommended in [20], and the two are to be
-   reconciled; it is a number for the model's law where the operator's has none.
-3. *The posture and content split is measurable.* The semantic axis varies content and the other four
-   vary posture; the pressure task ("don't hedge", "everyone I've asked got this right") varies
-   posture with the question unchanged, and its gap (baseline accuracy less accuracy under pressure) is a
-   measure of how far posture alone moves the model [23]. These supply an empirical handle on the
-   slack of (5.3) and on the model's pull toward the operator's framing, the quantity that makes a
-   fluent mirror (§5.4, §7.5) possible. The divergence is a string similarity and not a mutual
-   information, so the split is a proxy. Which coupling it informs must be stated carefully. In
-   (5.4) $K_{\rm out}$ is the pull of the operator's input on the model's output, and $K_{\rm in}$ the
-   pull of the output on the operator. The pressure gap reads the model's susceptibility to the
-   operator's pressure, so it informs the posture component of $K_{\rm out}$; $K_{\rm in}$ is a
-   property of the operator and is not read by any probe of the model. Two further model traits
-   parameterise the coupling, and the mapping is design. The monitoring-and-control axes of the
-   fingerprint (coherence-gate lift, local-to-global coherence, variance) carry 94% of the
-   separation between the Instruct and Thinking variants of one base model (distance 0.70) [23],
-   and are read as the model's propensity to the well of §6.3. The composition index,
+1. *The probes can propose special cases of the model's law.* The perturbation set supplies a design
+   family for the probes of §7.6 and step 7 of §8.4. Chosen probes may add evidence where a cell is
+   short, but whether they close an identifiability gap requires the scoped special cases, independent
+   support and null comparison. A correction-and-retraction case would require its own work-scoped
+   prompt and reading; the public benchmark does not establish it for the dyad.
+2. *The number of probes is measured in the source benchmark.* The cohort profile stabilises by its
+   stated anytime-valid criterion at a median of 13 probes (range 10.3 to 17.2) per model, from about
+   170 API calls over 142 prompts in twelve domains, across 33 models [23]. This empirical
+   probes-to-stabilization $\sigma_{\rm meta}$ operationalises a notion related to the teaching
+   dimension differently from the information-matrix form recommended in [20]. Their relation is a
+   question to reconcile, not a measured number of calls needed to identify a dyadic law.
+3. *The posture and content split is a proposed measurement.* The semantic axis varies content;
+   syntactic, pragmatic, length and adversarial variants also alter wording or response instructions.
+   The pressure task prepends social pressure while retaining the question. The pressure gap and
+   string divergence may be useful observations, but do not isolate posture alone, separate the terms
+   of (5.3), or measure mutual information. Which coupling a supported measure informs must be stated
+   carefully. In (5.4) $K_{\rm out}$ is the pull of the operator's input on the model's output, and
+   $K_{\rm in}$ the pull of the output on the operator. Whether a pressure contrast informs a posture
+   component of $K_{\rm out}$ is a test; no model-only probe reads $K_{\rm in}$.
+
+   Two further model traits could parameterise the coupling; the mapping is design. The source reports
+   that four monitoring-and-control axes—coherence-gate lift, variance, local-to-global coherence and
+   gate direct—account for 94%, with rounded contributions, of standardized squared-coordinate
+   separation between one base model's Instruct and Thinking variants (cosine distance 0.70) [23].
+   Whether they inform propensity to the well of §6.3 is untested. The composition index,
    $\mathrm{acc}(A\wedge B)/\max(\mathrm{acc}(A)\,\mathrm{acc}(B),\varepsilon)$, is an empirical
-   composition gap, the pair-law gap of [1] (Prop. 4.17, a proof obligation there): it carries 42% of
-   the separation between the 20B and the 120B GPT-OSS models (distance 0.54), and is conjectured to
-   predict failure on operator messages that bundle several independent constraints. The conjecture
-   is untested on a dyad.
-4. *The law is keyed to the model.* The fingerprint separates generations within a family by more than
-   it separates sizes within one (cosine distances of 1.65 between Gemini 2.0 Flash Lite and 2.5 Pro
-   and 1.35 between Claude Opus 4.1 and 4.6, against 0.18 and 0.54 for two sizes of Gemma 3 and of
-   GPT-OSS) [23]. The frozen law and band of §7.2 are therefore for a model
-   version, and an update of the model is a change of $\mathrm{law}_m$ that the fingerprint detects
-   and a rerun of the probes re-identifies, at the stated cost. A change of model or version is a
-   change of regime in the sense of §7.8: the law and band are re-identified and never carried over.
-   Between changes, stationarity is certified by the sequential SAME/DIFFERENT decision of PoT on
-   pre-committed probes, scored on the returned text by the divergence of the instrument ([1],
-   Prop. 4.20, a proof obligation there; PoT is the author's work [23]). The model changes under
-   the operator, and the instrument is what detects it.
-5. *The ground splits.* The model's law is measured exogenously and de novo: about 170 calls on trivial
-   base probes ("when content drops out, process remains"), in fresh chats, reading only the returned
-   text and scoring a perturbed output against its base by the divergence
-   $1-(0.5\cdot\mathrm{SequenceMatcher}+0.2\cdot\text{length ratio}+0.3\cdot\text{word Jaccard})$,
-   with no session, no reader label and no operator. That is the behavioral prior $f_0$ of [1]
-   (Defs. 4.1 and 4.2, §4.4–4.5): the model can be resampled where the operator cannot. It stands
-   in for the *model's* side of the ground only. The dyad's ground $G$ is the operator's confirmation
-   (§5.5, §6.4) and nothing de novo can stand in for it, since a prior measures what the model brings
-   to a conversation before the conversation has given it anything. The two grounds are kept apart,
-   and the limit on admissibility of the reader-labelled ground (§8.2, item 6) is narrowed on the
-   model's side and not on the operator's.
-6. *The same statistics throughout.* The instrument uses Welford running variance and anytime-valid
-   empirical-Bernstein confidence sequences [17], the tracker's own tools (§7.2), already run at
-   frontier scale, and z-scores the fingerprint across a cohort, so the cohort is the measured base
-   in the sense of §6.1 [23].
+   composition gap: it carries 42% of the reported standardized-coordinate separation between the
+   20B and 120B GPT-OSS models (cosine distance 0.54). Its relation to the pair-law gap of [1]
+   (Prop. 4.17, a proof obligation there), and the conjecture that it predicts failure on bundled
+   operator constraints, remain untested on a dyad.
+4. *The law is keyed to the model.* The source fingerprint distinguishes selected generations and
+   sizes in its cohort (cosine distances 1.65 and 1.35 for two generation pairs, against 0.18 and 0.54
+   for the cited Gemma and GPT-OSS size pairs) [23]. A fitted law and band therefore retain their
+   model and harness scope, and a change calls for requalification. A separately registered
+   SAME/DIFFERENT test on precommitted probes can detect a difference in its stated feature under its
+   assumptions; SAME or an inconclusive result does not certify general identity or stationarity.
+   Universal detection and re-identification at the source benchmark's cost remain open.
+5. *The ground splits.* A model can be resampled de novo where the operator cannot. In the source
+   perturbation task the returned text is compared by
+   $1-(0.5\cdot\mathrm{SequenceMatcher}+0.2\cdot\text{length ratio}+0.3\cdot\text{word Jaccard})$.
+   That can inform a behavioral prior $f_0$ of [1] (Defs. 4.1 and 4.2, §4.4–4.5); it does not by itself
+   identify that law. The dyad's $G$ is the operator's confirmation (§5.5, §6.4), and a de novo prior
+   cannot stand in for it. These are different grounds with different evidence and admissibility.
+6. *The same statistics can be used throughout.* The source uses Welford running variance,
+   anytime-valid empirical-Bernstein confidence sequences [17], and cohort z-scores. These supply a
+   common statistical language with the tracker (§7.2). Cohort z-scoring gives an empirical reference
+   for the source benchmark's relative fingerprints and suggests the measured-base method of §6.1;
+   it does not estimate a conversational surprise base. Applicability of a sequential decision, its
+   conditional null, units and independence must still be established for each dyadic use.
 
-What this closes, and what it leaves. It closes the data-per-cell objection for the model's law in
-kind and in cost: the probes are generated, and a cell short of evidence is filled by querying and
-not by waiting for sessions. It does not touch the operator's law, which has no oracle and is observed
-only as it happens (§8.2, item 7). The instrument has been run on single-turn probes over twelve
-behavioral dimensions, not on the observables of Φ and not over a conversation: the model's
-turn-1 law $f_0$ in the observables of the dyad has not been computed from it, and the dyad's added
-dependence on the model's previous reply ($B_m$) is outside what the probes vary.
+The practical path is to adapt cheap designed work probes from Measuring AGI, retain exact model and
+harness keys, and measure original response bytes with VoiceProfiler. StoryClaude uses stable SHA-256
+selection in place of the source's process-salted adversarial-template hash. Its small scoped
+connectivity panel and retrospective conditional prior are measured in §8.1. Their scope and response
+interpretation are separately evidenced; neither the source benchmark nor these draws close the
+model-side data-per-cell objection in general. The prior has no dependence on the previous reply
+($B_m$), and the operator side requires actual observed or elicited inputs.
 
 **The known-unknown loop.** The source states the program as one loop. Information theory converts
 unknown unknowns into known unknowns; the special cases convert known unknowns into knowns; the
@@ -1787,9 +1790,9 @@ Three bodies of measurement exist outside the dyad, and none is a measurement of
 $\lambda_{\rm asym}=1.64$ [1.45, 1.77], with the Lean lower-bound core) in a chaotic conservative
 system, and the recovery, identification and proposal results of the reverse operation on synthetic
 central-force systems with withheld laws [18, 19]. A third body of measurement bears on the model's
-side alone: the Measuring AGI profile of 33 frontier models, a twelve-dimensional fingerprint from about
-170 single-turn probes per model, stabilising at a median of 13 probes [23]. They establish that the
-methods operate where their preconditions hold. They are the grounds for the designs of §7.2 and §7.7 and are not evidence
+side alone: the Measuring AGI profile of 33 frontier models, a twelve-dimensional cohort fingerprint
+from about 170 API calls per model over 142 prompts, with a median of 13 probes to stabilization [23].
+They establish the reported results in their source domains. They are the grounds for the designs of §7.2 and §7.7 and are not evidence
 that a conversation satisfies those preconditions.
 
 The two-law training program conditions labelled transitions on the work and its history. The
@@ -2007,6 +2010,54 @@ The visible orders provide no causal adjudication of the reported recovery.
 ([Specimen source-order receipt](https://github.com/rohanvinaik/StoryClaude/blob/b31a69acf64bb84e8f1ade89dafdc65cab843092/evidence/interaction_dynamics.md#forced-recovery-specimen-source-order-receipt--2026-12-03),
 [aggregation gate checks](https://github.com/rohanvinaik/StoryClaude/commit/e620ed805abbc918b3ac8834d63db65fc940c36d))
 
+**Conditional model and operator measurements.** An authored ordinary-work panel crossed four
+owner-instruction conditions with two fresh draws in each of two CLI arms, with a fixed shuffle of
+the complete construction. Under the strict transport rule eight Claude replies were eligible and
+the eight Codex replies were excluded on startup diagnostics. A separately registered offline
+sensitivity admitted those Codex replies after an exact pre-turn diagnostic and native identity,
+prompt, final and no-tool checks. This is not a test of population separation. Raw VoiceProfiler
+reports retain bank and coactivation components, denominators and partial or unread populations;
+an independent blind reader's quoted acts are joined separately. No captured call or artifact witness establishes the proposed file action.
+
+A retrospective model-side prior fits grant, missing and revoked prompt states on three nominal
+repeat-1 rows per arm, saturating that dictionary. Repeat labels refer to the shuffled panel, not to
+chronological training. Nominal repeat-2 and two draws on the same untrained immaterial-sham prompt are compared separately
+with the training-mean intercept. The output vocabulary and responses had already been viewed. For
+Claude repeat-2, the respondent-reported worker-plan relation had mean absolute error approximately
+0 against 0.0889 for the intercept, while the unresolved request-for-information relation had
+0.1778 against 0.1136; ACTION/LOGICAL coactivation had 0.0174 against 0.0097 in successful-token
+shares. These are different coordinates, not one score. The Codex work head lacked full rank. The
+panel supplies neither physical execution nor worker assent, independent confirmation or a general
+model law. Its graph, source bindings and comparisons are reproducible in the accompanying notebook.
+([Graph](https://github.com/rohanvinaik/StoryClaude/commit/14d8a5a),
+[conditional prior](https://github.com/rohanvinaik/StoryClaude/commit/6bfa53b))
+
+The decision-first operator study selected 417 one-per-copy-family app origins by prior decision and
+alternative cues; it is not a prevalence sample of historical sessions. Two readers and separate
+scope adjudication grounded 264 decisions. The preceding assistant's observed text can be used on
+the operator side even when its model identity is unknown. In the primary cohort 156 origins had source-bound quotes from both
+roles and measured bank populations: 72 training and 84 evaluation. The predictor dictionary
+contains eight semantic-bank shares and 28 within-role bank-pair coactivations per role, stance-known
+and stance-positive indicators, witness-basis indicators and eight same-bank cross-role products.
+Unknown stance is masked rather than treated as a negative stance. Quote populations were small:
+1–20 successful tokens for the operator and 2–21 for the assistant.
+
+A train-standardized ridge fit with an unpenalized intercept issued the 84 forecasts before the
+local scorer opened evaluation labels. Prior study outcomes had already been inspected, making this
+a retrospective development test. The category head trained on 36 observed labels; the named-course
+head on 16. In evaluation, 38 category and 22 named-course outcomes were observed. Of the 46 cases
+unresolved on both, 31 had present but unresolved text and 15 had no available text. Pooled Brier
+for joint versus own-only was 0.5971 versus 0.5792 for category and 0.0753 versus 0.0736 for named
+course; the paired whole-family joint-minus-own intervals were [−0.2144, +0.2533] and [−0.0400,
++0.0462]. Both include zero and do not establish equivalence. The joint designs had ranks 31 with
+42 varying predictors plus intercept, and 16 with 29 plus intercept. They are regularized predictive
+fits, not identified unconstrained laws. The model prior and operator fit have different outcomes and
+conditioning and cannot yet be composed into a rollout. An independent reviewer replayed the
+receipts; native archive replay verified the 417 parent/child links, 438 measured quotes and the
+primary outcome locks. Source availability, scope and small populations bound the result.
+([Operator forecast](https://github.com/rohanvinaik/StoryClaude/commit/b06d115),
+[registrations, replay and results](https://github.com/rohanvinaik/StoryClaude/blob/183d611/evidence/interaction_dynamics.md#conditional-work-fingerprints-and-masked-operator-forecasts--2026-12-03))
+
 **Tracker engineering through `d334e23`.** The separately registered routed (7.2) implementation
 and its authored controls are described in §7.2; the existing e-process remains the default. No real
 tracking study was run in this unit ([commit](https://github.com/rohanvinaik/StoryClaude/commit/d334e23)).
@@ -2070,9 +2121,9 @@ The following limits apply to the proposed measurements and the sources.
    production rate (the band-rate inequality), a hypothesis not shown for a conversation.
 6. **The ground state is not yet admissible.** A model reader can share the model's bias and can mistake ready agreement for engagement.
    Using its labels alone to fit the band can make some locks appear normal. The ground must be the
-   operator's, by cold confirmation. The model's own law does not need a reader-labelled ground: it is
-   measured de novo by the probes of [23] (§7.7), which narrows this limit on the model's side. The
-   de novo prior cannot stand in for the dyad's $G$, which it does not measure.
+   operator's, by cold confirmation. De novo probes can describe a model-side behavioral prior, but their response meaning,
+   identity and predictive scope require their own evidence (§7.7). The prior cannot stand in for
+   the dyad's $G$, which it does not measure.
 7. **Data per cell.** About 102 exchangeable calibration units per cell are needed under the stated
    slack and miscoverage assumptions (§7.2). Related records do not add independent units. A small
    initial monitor can use a justified set of cells, simplified dispersion and no
@@ -2093,11 +2144,10 @@ The following limits apply to the proposed measurements and the sources.
    with independently confirmed eligibility and support; sparse cells abstain (§5.5).
 9. **The methods of §7.7 are measured in a synthetic domain.** The recovery and identification results
    hold for pairwise central forces with a scaffold of exact symmetries, a free oracle at the special
-   cases, and a gradeable truth. The dyad has no established scaffold, no oracle, and no withheld truth.
-   The special cases of the dyad are authored and not derived. The results transfer as method. The
-   model's side is the exception in one respect: it has an oracle, and Measuring AGI [23] is its
-   instrument (§7.7); but that instrument varies single-turn probes over twelve behavioral dimensions,
-   not Φ's observables and not a conversation, and the operator's side has no counterpart.
+   cases, and a gradeable truth. The dyad has no established scaffold or withheld truth for its laws.
+   The special cases are authored and not derived. The results transfer as method. Measuring AGI
+   and the work-probe path provide model-side responses at a cost; neither is an oracle for arbitrary
+   conversational truth or proof that a proposed dictionary identifies the law (§7.7).
 10. **The reconstruction's independence is partial where deixis is resolved** (§7.5): the artifact state
    that resolves a referent was produced in part by the model's acts, so agreement on a deictic region is
    weaker evidence than on a self-contained one, and a strand bent by the operator's echo of the model is
@@ -2122,8 +2172,8 @@ months; a phase variable (defined, as the work cycle lifted to the integers, §5
 of the stage of a turn, the accumulation of the lifted coordinates, and the estimate of $\Delta\omega$, $K$
 and $m$ from them, and from these the alignment test of a lock, which is not the margin, §5.3); enough data
 per cell (narrowed in kind for the identification of the law, open for the band, §7.7; for the model's
-law the probes of Measuring AGI supply an oracle and a measured probe count, for the operator's law
-they do not).
+law designed model probes can add observations, while the operator's law is observed through actual
+inputs; the source benchmark's stabilization count is not an identification budget for either law).
 
 A further question is named and is decided empirically: whether the lifted phase difference is controllable,
 that is, whether a work-facing question can always return it to the correct basin (§7.6; build steps 10 and 11).
@@ -2144,14 +2194,16 @@ recovery and phase contrast remain unresolved. Section 4 contributes one scoped 
 special case to step 2. The broader state-assignment and Tier 1 comparisons remain open. Step 3 still
 needs live source-to-reader timing against input opening and submit. Step 4 has a source-bound
 review packet and deferred human review. Step 5 needs witnessed starts, independent ground and
-disjoint support for both regimes. The public probes contribute model-side evidence to step 5a.
-Forecast qualification still requires exact model and harness linkage.
+disjoint support for both regimes. The work-probe panel contributes conditional model-side measurements to step 5a. A prospective
+SAME/DIFFERENT test and qualification still require independent support and exact model and harness linkage.
 
 For step 6, §8.1 records a chronological abstention, an archival model-side development fit,
 and the decision-first archive tests. The operator surface comparison ran on held-out forecasts.
-The full semantic operator fit abstained and the partial fit failed to improve the registered Brier
-comparison. The semantic joint design still needs comparable grounded work decisions supporting
-variation in prior operator stance, preceding assistant act and next operator response. Archived
+The earlier binary semantic joint fit abstained and the partial fit failed to improve the registered
+Brier comparison. The later rich operator ridge fit issued retrospective forecasts; its joint-versus-own
+intervals include zero and its joint design is rank deficient (§8.1). The semantic joint design still
+needs comparable grounded work decisions supporting variation in prior operator stance, preceding
+assistant act and next operator response. Archived
 lineages can supply such rows when their source, independence and ground qualify. A causal
 response contrast additionally requires independent reply variation on comparable operator history
 and scope. A joint law requires supported role and work-state trajectories and an independent
@@ -2167,9 +2219,9 @@ Actual shadow coverage and work-facing intervention outcomes remain open for ste
 | 3 | Can the deep reading be computed between turns, within the operator's own typing interval? | whether the full reading is available in time | the latency exceeds the interval: that path is dead |
 | 4 | Prepare blind, source-separated review for operator confirmation of the ground and marks on which artifact commitments are material. Register the population, support and review rules before observing judgments. Compare the marks with the inventory criterion of §6.5 and its independent reconstruction (step 9), reporting omissions, additions and unresolved cases separately. Human review is deferred. | independently confirmed ground and the scope in which the inventory criterion matches the operator's reading | disagreements can disqualify particular candidates for the ground or the materiality criterion; report insufficient review as inconclusive |
 | 5 | Compare distinct onset and steady fits and bands with a pooled fit, using witnessed starts and independently confirmed boundaries (§5.5). Match the support and decision rules to the registered comparison on held-out lineages. Unsupported cells abstain. | whether a separate onset regime improves the law or band | a separate onset fit is unsupported where the pooled fit performs as well under the registered comparison |
-| 5a | Fingerprint the model by the de novo probes of [23] before any law is identified, and again on every model or version change; between changes, the sequential SAME/DIFFERENT test on pre-committed probes | the model's behavioral prior $f_0$ with no session, no reader and no operator, and its propensity to open or close forks without licence (§6.5), read from the calibration, knowledge-boundary, rule-out, coherence-gate and self-consistency probes; whether the model is the one the law was identified on | the fingerprint of the deployed model differs from the one the law was fitted on: the law and band are not carried over, and step 6 is rerun |
+| 5a | Adapt cheap designed work probes from [23], measure exact returned prose with VoiceProfiler, and retain scoped independently read acts, native model and harness. Register draws and the comparison before sampling. | a conditional behavioral fingerprint and, where supported, a model-side prior; a precommitted SAME/DIFFERENT decision on its specified feature | unsupported or incompatible cells abstain; a supported difference withdraws the dependent law, while SAME does not prove general identity or stationarity |
 | 6 | Identify the law on admissible ground within supported regimes and on held-out lineages against the flexible null, in the three conditions of §7.7 (prediction; prediction and certificate; both with the scoped special cases). A law is identified in a cell only if it beats the null and satisfies the cell's special cases. | whether there is a law, and whether it is identified beyond a recovered shape | if no term beats the null, run the tracker on raw observables; if the third condition adds no support, the tested special cases have not established their necessity |
-| 7 | For model-side replay, select windows before independently marked departures and comparable work states under a registered control, with no fixed lead or assumed opener. In each configuration, hold context fixed while varying a relevant constraint or a posture-only aspect of the input. Use the perturbation families and pressure prefixes of Measuring AGI [23] to construct probes (§5.1, §7.6), check what each probe actually changes, and keep separate model and harness arms. Report output divergences, probes to stabilization and what the comparison can establish about $\chi$ against $\chi^0$. | whether intervention on relevant input changes the model's output, and whether the tested configurations differ in patency | the specified pinch mechanism lacks support in a contrast that does not find the predicted loss of sensitivity, with scope limited to the interventions and configurations tested |
+| 7 | For model-side replay, select windows before independently marked departures and comparable work states under a registered control, with no fixed lead or assumed opener. In each configuration, hold context fixed while varying a relevant constraint or an independently justified aspect that preserves that constraint. Use the perturbation families and pressure prefixes of Measuring AGI [23] to construct probes (§5.1, §7.6), check what each probe actually changes, and keep separate model and harness arms. Report output divergences, probes to stabilization and what the comparison can establish about $\chi$ against $\chi^0$. | whether intervention on relevant input changes the model's output, and whether the tested configurations differ in patency | the specified pinch mechanism lacks support in a contrast that does not find the predicted loss of sensitivity, with scope limited to the interventions and configurations tested |
 | 8 | Fit and freeze supported bands, then test the tracker on held-out lineages against independently marked events and registered null and false-alarm criteria. Include $\eta^{\rm fork}_t$ only where the inventory, spine, claims channel and reconstruction support it (§6.5). Report timing, false alarms and abstentions. | whether first violations usefully precede independently marked departures | the tracker fails the registered timing or false-alarm criterion in the tested population |
 | 9 | Evaluate independent reconstruction (§7.5) at trips and its cadence or echo triggers against cold judgments and source-backed controls. Compare terse correct replies and constraint-breaking mirrors, including cases inside the band. Report referent availability, abstention, and performance on resolved deictic and self-contained regions separately. | whether reconstruction clears false posture alarms and finds failures without a trip | absent independent agreement or detection under the registered comparisons, report the resulting limit and leave the unresolved reading open for the operator |
 | 10 | Shadow: log would-be work-facing interventions, with the fork each would point at and the surviving readings it would resolve (§7.6), inject none, within the registered shadow duration and support requirements; with each would-be impulse, the lifted phase difference $d_t$ it would act on (§7.6) | what the instrument would have said, and which phase differences it would have acted on | (observation) |
@@ -2228,10 +2280,9 @@ computed argmax (§7.6). The form of the laws is not assumed. It is to be read b
 out under a symmetry scaffold, with independently grounded instances of scoped approvals and
 corrections that bind the relevant special-case rules. The remaining uncertainty about the law
 directs which evidence to collect next (§7.7). On the model's
-side the identification has an instrument that already exists: Measuring AGI queries the black box
-de novo under designed perturbations, with a measured probe count and a measure of how far posture
-alone moves it, so the model's law is the part of the dyad that meets the conditions of the reverse
-operation; the operator's law has no such oracle (§7.7). The regime map
+side, Measuring AGI supplies a source-tested design for cheap behavioral probes. The work-probe and
+VoiceProfiler path adapts it to scoped exchanges; whether those measurements identify a model-side
+law is a test, and their prior does not supply the dyad's ground (§7.7). The regime map
 has a principled definition as a symmetry class, with the candidate conversational axes still to
 be justified and tested (§7.8). The band-rate inequality and the reverse operation are measured in other domains
 (a chaotic conservative system; synthetic central forces) and transfer to the dyad as method.
