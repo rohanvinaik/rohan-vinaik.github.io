@@ -1254,11 +1254,21 @@ spent. The dyad takes six parts. The mathematics is [1] §6, under its numbers.
    the frozen bound and each has probability at most $\bar\delta$. The distinct Howard uniform-boundary
    width in Theorem 6.12 gives Corollary 6.14's anytime guarantee under the conditional-mean coupling null
    $\mathbb E[\xi_t\mid\mathcal G_{t-1}]\le\bar\delta$, without independence; that is not (7.2).
-   The implemented B6 tracker instead uses a fixed-mixture Bernoulli e-process under a registered
-   conditional null, not this alpha-spending width. Its sourced controls exercise the implementation;
-   they do not establish that a real conversational null or band is valid
-   ([tracker](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/src/storyclaude/dyad/tracker.py),
-   [B6 tests](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_band_tracking.py)).
+   B6 now also implements (7.2), separately from its default fixed-mixture Bernoulli e-process and
+   conditional null. A frozen monitor family registers a route for one side, coordinate and forecast
+   lead across specified age-specific band cells in one evaluation unit. One observation is pending;
+   from two, the tracker stops at the first strict crossing. An anchor, missing or unsupported origin,
+   or censor ends an epoch, and successive epochs receive allocated alpha shares. The routed sequence
+   requires its own externally evidenced bound and independence assumptions, conditional on the frozen
+   band, pre-epoch history and predictable eligibility, routing and censoring; the e-process null is
+   not transferred to it. A stateless registration cannot itself prevent competing registrations or
+   post-selection. A source-rehydrated CLI control exercises two successive ages; a longer authored
+   65-age control, with source and transfer gates stubbed, checks the arithmetic, first crossing and
+   gap and anchor resets. Neither control establishes a real conversational band, independence,
+   coverage, power or live latency
+   ([tracker](https://github.com/rohanvinaik/StoryClaude/blob/d334e23/src/storyclaude/dyad/band_tracking.py),
+   [source-backed control](https://github.com/rohanvinaik/StoryClaude/blob/d334e23/tests/dyad/test_identification.py),
+   [long control](https://github.com/rohanvinaik/StoryClaude/blob/d334e23/tests/dyad/test_band_tracking.py)).
 
 3. **Attribution.** Run one tracker per coordinate $j$ of the law in each segment $k$ between anchors, at
    level $\alpha_{j,k}=\alpha\,\pi_j/(k(k+1))$ with $\sum_j\pi_j=1$. Then the probability that any tracker
@@ -1353,8 +1363,9 @@ difference between a tracker and a certificate; the paper claims a tracker.
 
 *Status: (7.1)–(7.3) are defined in [1]; Thm. 6.4, 6.5, 6.12 and Cor. 6.14, 6.16, 6.17 are theorems of the
 cited literature; Result 6.25 is measured in the ephemeris's domain, and its lower-bound core is proved
-in Lean [18]. Their use on a dyad is design, and so is the transfer of the inequality and of shadowing:
-no real conversational band has been calibrated, and the onset $(b,\lambda)$ are open.*
+in Lean [18]. The two B6 tracker methods have authored implementation controls as above; their use on
+a dyad, and the transfer of the inequality and of shadowing, remain research questions: no real
+conversational band has been calibrated, and the onset $(b,\lambda)$ are open.*
 
 ### 7.3 Physics first, then the residual
 
@@ -1893,6 +1904,10 @@ app replies without per-reply model evidence remain unattributed, and archive ca
 The >30-turn, branch, compaction and split checks use authored fixtures, not an estimate of the user's
 historical corpus ([archive tests](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_archive_lineage.py),
 [branch tests](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_archive_examples.py)).
+
+**Tracker engineering through `d334e23`.** The separately registered routed (7.2) implementation
+and its authored controls are described in §7.2; the existing e-process remains the default. No real
+tracking study was run in this unit ([commit](https://github.com/rohanvinaik/StoryClaude/commit/d334e23)).
 
 The public MeasuringAGI-derived panels completed 216 eligible responses per modern CLI arm, with
 separate model and harness records; those source answers and text divergences do not measure
