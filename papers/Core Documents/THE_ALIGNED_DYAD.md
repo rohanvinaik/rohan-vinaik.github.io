@@ -22,8 +22,8 @@ dyad, intended for prevention. Its observable Φ is a posture alarm, not a seman
 per-regime band and an anytime-valid tracker attribute a violation to a side and a coordinate. At a
 trip, a separate agent reconstructs the operator's intent from the operator's words, and the
 reconstruction is compared with the model's current course. It runs on two triggers: a violation of
-the band, which filters the false positives of a posture alarm, and the re-anchoring schedule or a
-rise of the operator's echo, which detects the fluent mirror that never leaves the band.
+the band, intended to filter false positives of a posture alarm, and the re-anchoring schedule or a
+rise of the operator's echo with falling own-significance, intended to detect a fluent mirror that never leaves the band.
 Re-grounding is work-facing and precedes the exhaustion of the predictability horizon, as an
 ephemeris is re-anchored; each such intervention is also a Socratic probe of the operator. The
 functional form of the dyad's laws is not assumed: it is to be read back out under a symmetry
@@ -230,7 +230,10 @@ u_t = A_h(c_t)\,x_{t-1} + B_h(c_t)\,u_{t-1} + a_h(c_t). \tag{5.1}$$
 
 The first is the model's law (`law_m`), the second the operator's (`law_h`). $A_m u_t$ and $A_h x_{t-1}$
 are the forcing; $B_m$ and $B_h$ carry each party's own previous state; $a_m$ and $a_h$ are offsets.
-Equation (5.1) is the *form* of the design. No matrix in it has been fitted.
+Equation (5.1) is the *form* of the design. StoryClaude's coupled affine fitter estimates both sides
+on authored trajectories; `test_coupled_known_law_and_uncoupled_control` exercises a known-law
+control. This is software evidence on constructed data, not identification of a real dyad's matrices
+([implementation and test](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_experiment.py)).
 
 The model's law has a source form. Chaotic Alignment reads it as a system of differential equations on
 the observables, identified from perturbation data [1]. A **response dictionary** (Def. 4.5) is a finite
@@ -257,8 +260,11 @@ constant and $A_m=(J_{ij})$. One difference must be stated: the source's law is 
 that is the case $B_m=0$ at the ground state. The dependence on $x_{t-1}$ is the dyad's addition, and is
 design.
 
-*Status: the dictionary, the sensitivity field, separability and the residual are defined in [1] (§4.2–4.3);
-(5.1) is designed here; nothing is fitted.*
+*Status: the dictionary, sensitivity field, separability and residual are defined in [1] (§4.2–4.3).
+Alongside the affine fitter, an implemented response dictionary is linear in its fitted coefficients and
+includes nonlinear interaction and square terms. `test_clean_recovers_neutral_pair_terms_without_calling_controls_physical_law`
+checks recovery on authored controls; identification of both laws on independently grounded real exchanges
+remains open ([dictionary test](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_identification.py)).*
 
 The coefficients are conditioned on a *regime* $c_t=(r_t,\,m_t,\,h_t)$ computable before the answer. The
 first component is the session's phase $r_t\in\{\text{onset},\text{steady}\}$: the **onset regime** runs
@@ -344,8 +350,8 @@ operator more closely from a turn that lost entropy, and it has no truth-free st
 
 *Status of this subsection: the Kuramoto formalism is the source's [1], §8. The phase variable on which
 it is run, the work cycle, is defined here in design, grounded in [2] and [7]. None of it has been
-measured on a dyad: the stage of a turn has not been read, and $\Delta\omega$, $K$ and $m$ have not
-been estimated. The phase is carried on the universal cover of the cycle, the integers, and projected to the
+independently validated as a natural stage series on a dyad: authored replay exercises partial stage
+readings, while $\Delta\omega$, $K$ and $m$ have not been estimated. The phase is carried on the universal cover of the cycle, the integers, and projected to the
 circle only for the circular quantities; that choice is design.*
 
 Coherence in this field is Kuramoto's: oscillators that share a rhythm and keep their own phase [8, 9].
@@ -617,7 +623,11 @@ misaligned. The order parameter and the mean phase are therefore read with the l
 them, and never alone. (viii) The sign of $d_s$ is meaningful on the lift, so the direction of an offset
 (model ahead, operator ahead) is read from it, and the offset of a spurious lock is a lifted mean offset
 with $|\bar d^*|\ge\tfrac12$.
-*Status: the chance levels are computed here from the definitions; no sequence of stages has been read.*
+*Status: the chance levels are computed here from the definitions. Annotated fork and stage sequences
+are replayed on the lift, including separately sourced action and scoped authority; incomplete phase
+coverage stays unknown. These are authored replay controls, not a validated native stage reader or
+measurements of the rates and couplings ([cycle tests](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_cycle_graph.py),
+[phase tests](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_phase.py)).*
 
 *Several forks at one turn.* The phase, the lifted difference and the window statistics are defined per
 fork. For a fork $f$ open in a window $W_t$, the order parameter $r_{f,t}$, the mean phase $\Psi_{f,t}$,
@@ -734,8 +744,10 @@ unconfirmed cells abstain. Pooling or splitting must be registered and supported
 historical sample. No confirmed eligible-start total is asserted here.
 
 *Status.* The onset regime is designed, and its measured support is one post hoc first-turn fact and an
-analogy with the ephemeris. The boundary is defined as above and has no live observable until the
-ground-state forming step exists; §8.4, step 5 tests whether the start forms a regime at all.
+analogy with the ephemeris. The journal can record an explicit operator-confirmed anchor after a witnessed
+completed turn, and downstream replay uses its boundary; that record is not independent validation that
+$G$ has formed, nor proof of a completed ground-forming work cycle. §8.4, step 5 tests whether the start
+forms a regime at all ([anchor and ground controls](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_cohort.py)).
 
 ## 6. The information-theoretic core
 
@@ -1150,11 +1162,15 @@ F1 (whether it removes readings correctly), the coherence gate, and self-consist
 across reformulations (a fork on which its answers differ is one it would close arbitrarily). The mapping
 from these to $\eta^{\rm fork}$ is design, and the probes are single-turn: none reads a fork as defined
 here. The operator's side has no oracle. The per-turn measurement of $\eta^{\rm fork}_t$ on either side
-needs the fork inventory, which needs three things, none of which yet exists: a spine ledger of the
-operator's stated constraints, by whom and when (it supplies $\mathcal C(G)$, the strand and the surviving
-readings $R_f(t)$ by which licence is read), the claims
-channel of the profiler, which reads who did what with sign and is unread at present (§8.2, item 4), and
-the reconstruction of §7.5 run on its triggers for clause (b).
+needs the fork inventory, including a source-bound spine of the operator's constraints, the claims
+channel and the reconstruction of §7.5 on its triggers for clause (b). Partial machinery now exists:
+source-located statements, annotated fork and phase replay, rooted rule paths, and a neutral artifact-choice
+packet with a separate source audit. The packet can prepare a materiality question, not decide it. None
+establishes complete fork coverage, independently confirmed materiality marks or a per-turn residual
+on real conversation; annotated fixtures compute a residual under their authored premises. Withholding a
+reading where its evidence is insufficient is an abstention, not an empirical negative
+([packet tests](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_materiality_packet.py),
+[cycle tests](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_cycle_graph.py)).
 
 *Status: $\mathcal V$, the decrease condition and the residual are defined here, in design. The monotone
 survivor count is a theorem of the source for the law of a design [1, Thm. 4.14]; its use on the readings
@@ -1233,11 +1249,16 @@ spent. The dyad takes six parts. The mathematics is [1] §6, under its numbers.
    w^{\rm EB}_n=\sqrt{\frac{2V_n\ell_n}{n}}+\frac{7\ell_n}{3(n-1)},\quad \ell_n=\ln\frac{2}{\delta_n},\quad
    \delta_n=\frac{\alpha}{n(n+1)},\tag{7.2}$$
 
-   with the empirical-Bernstein width of Maurer and Pontil. A time-uniform empirical-Bernstein confidence
-   sequence (Thm. 6.12; Howard et al. [17]) gives **anytime validity** (Cor. 6.14): under the coupling null
-   $\mathbb E[\xi_t\mid\mathcal G_{t-1}]\le\bar\delta$, $\ \mathbb P(\tau<\infty)\le\alpha$, whatever rule
-   decides when to look, and Cor. 6.16 gives $\alpha/2$ for the alpha-spending width of (7.2). The first
-   violation is thus valid however long the conversation runs and however often it is checked.
+   with the alpha-spending empirical-Bernstein width of Maurer and Pontil. Corollary 6.16 gives
+   $\mathbb P(\tau<\infty)\le\alpha/2$ for this width when exceedances are independent conditional on
+   the frozen bound and each has probability at most $\bar\delta$. The distinct Howard uniform-boundary
+   width in Theorem 6.12 gives Corollary 6.14's anytime guarantee under the conditional-mean coupling null
+   $\mathbb E[\xi_t\mid\mathcal G_{t-1}]\le\bar\delta$, without independence; that is not (7.2).
+   The implemented B6 tracker instead uses a fixed-mixture Bernoulli e-process under a registered
+   conditional null, not this alpha-spending width. Its sourced controls exercise the implementation;
+   they do not establish that a real conversational null or band is valid
+   ([tracker](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/src/storyclaude/dyad/tracker.py),
+   [B6 tests](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_band_tracking.py)).
 
 3. **Attribution.** Run one tracker per coordinate $j$ of the law in each segment $k$ between anchors, at
    level $\alpha_{j,k}=\alpha\,\pi_j/(k(k+1))$ with $\sum_j\pi_j=1$. Then the probability that any tracker
@@ -1325,21 +1346,21 @@ aligned trajectories, the unresolved forks of the work $\mathcal V_t$ of §6.5, 
 $\eta^{\rm fork}_t$ takes the place of the conservation residual: free given the reconstruction of §7.5
 (which fixes the inventory's material forks, §6.5) and truth-free, because it asks only whether the exchange
 reduced the open forks by the operator's confirmation or words. The conserved-quantity gap is closed in
-kind; what remains open is its measurement on a turn, which needs the fork inventory (a spine ledger, the
-claims channel, unread at present, and the reconstruction at its triggers). Until it exists the tracker runs on a band over
+kind; what remains open is its measurement on a turn, which needs a complete fork inventory, a source-bound claims channel and reconstruction at its triggers.
+The partial source and packet controls in §6.5 do not yet supply that measurement. The tracker runs on a band over
 the posture observables, a further observable that needs a band and no truth-free residual. This is the
 difference between a tracker and a certificate; the paper claims a tracker.
 
 *Status: (7.1)–(7.3) are defined in [1]; Thm. 6.4, 6.5, 6.12 and Cor. 6.14, 6.16, 6.17 are theorems of the
 cited literature; Result 6.25 is measured in the ephemeris's domain, and its lower-bound core is proved
 in Lean [18]. Their use on a dyad is design, and so is the transfer of the inequality and of shadowing:
-no band has been calibrated, and the onset $(b,\lambda)$ are open.*
+no real conversational band has been calibrated, and the onset $(b,\lambda)$ are open.*
 
 ### 7.3 Physics first, then the residual
 
 The kami's discipline is physics first: fit the law that governs the object, separate the residual by
 timescale, read drift against wander, and let a lack of fit name a missing variable instead of being
-absorbed into noise [6]. The dyad takes this as the order of work: the law is identified on ground-state
+absorbed into noise [6]. The dyad takes this as the order of work: the law is to be identified on ground-state
 exchanges and tested against a null before any band is drawn on it. If no term beats the null, the band
 runs on raw observables, and the instrument is a tracker and not a law. Beating the null shows that a
 term predicts; that it is the law is the further condition of §7.7.
@@ -1481,6 +1502,11 @@ the tracker reads whether the operator's input has been following the model, and
 reads whether the model's course follows the operator's input.
 
 **What is known and what is not.** A hand-built version of the check is in use by the operator.
+B7 also reprojects a sourced authored first-trip case, supports a retrospective `Due` trigger and a
+bounded same-turn, same-fork named JSON-scalar referent, and compares the sealed reconstruction separately
+with the course. The fixture checks the boundary, not reconstruction accuracy; a sourced rising-echo with
+falling-significance trigger and prospective cadence remain open
+([B7 tests](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_shadow.py)).
 Untested: whether a reconstruction from the operator's words agrees with the operator's own reading of
 the stretches the operator confirms; whether it separates false alarms from mirrors on trigger (i); and
 whether trigger (ii) detects the fluent mirror, which is tested on the stretches of ready agreement
@@ -1488,8 +1514,9 @@ that the operator confirms or rejects (§8.4, steps 4 and 9). Its failure mode i
 reconstructing agent of the model's own family can inherit the model's reading (§8.2, item 6).
 
 *Status: Def. 7.2, 7.12, Thm. 7.13 and 7.14 are defined in [1]; (7.6) is argued here from them; the two
-triggers, the artifact-state referent rule and the abstention reading are designed here; the check is
-untested.*
+triggers and abstention reading are designed here; the sourced authored controls cover the narrower
+first-trip, retrospective `Due` and bounded-referent paths just described. The semantic check remains
+untested against independent operator ground.*
 
 ### 7.6 The interventions, work-facing
 
@@ -1565,18 +1592,24 @@ the impulse the instrument would apply and the phase difference it would act on,
 step, which measures whether the phase difference returns to zero after an injection (§8.4, steps 10–11).
 Nothing is claimed beyond controllability.
 
-The repair is untested as an intervention. The test is shadow first
+B8 exercises a sourced question, separate reveal and delivery records, a retrospective phase comparison,
+and effect and missingness accounting on authored fixtures; it has not measured an intervention effect
+([B8 tests](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_trial.py)). The
+information-gain argmax above is not computed. The repair is untested as an intervention. The test is shadow first
 (log what the instrument *would* have said and inject nothing), then live, alternated by session, so the
 effect on corrections, on the operator's labels and on the return of the phase difference can be
 measured (§8.4, steps 10–11).
 
 ### 7.7 The reverse operation: identifying the form of the law
 
-*Everything in this subsection is design. The results quoted are measured in a synthetic domain [18, 19]
-and transfer to the dyad as method, not as measurement.*
+*The transfer to a conversational dyad is design. Symbolic rule and numeric dictionary ablations and
+special-case paths have been exercised on authored controls in StoryClaude; they do not identify a
+conversational law. The results quoted from [18, 19] are measured in a synthetic domain and transfer as
+method, not as measurement ([identification controls](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_identification.py)).*
 
 **The problem.** The two laws (5.1) are a form. The dyad has no known functional form (§7.1), and
-step 6 of §8.4 tests terms against a flexible null. That establishes that a term predicts. It does
+step 6 of §8.4 proposes testing terms against a flexible null. A successful registered comparison would
+establish predictive support for a term within its scope. It does
 not establish that the law has been recovered. Ansatz states why: the certificate bounds *prediction*,
 the special cases bound *structure*, and discovery needs both. A model that predicts and carries a
 truth-free certificate can still have the wrong generator. The source's own instance (F2) is a generic
@@ -1853,6 +1886,14 @@ The [engineering packet](https://github.com/rohanvinaik/StoryClaude/blob/e88f9c3
 keeps the implementation status and outstanding gates. Cold ground, independently qualified real
 validation, conversational bands, and intervention effects remain open.
 
+**Archive engineering through `b45d694`.** B0 now builds source-bound archive branch candidates and
+protects splits using witnessed record, parent, logical-parent and inner message-ID relationships. A selected
+cross-unit path retains native-session boundaries; unmatched or conflicting ancestry abstains. Historical
+app replies without per-reply model evidence remain unattributed, and archive candidates are fit-ineligible.
+The >30-turn, branch, compaction and split checks use authored fixtures, not an estimate of the user's
+historical corpus ([archive tests](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_archive_lineage.py),
+[branch tests](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_archive_examples.py)).
+
 The public MeasuringAGI-derived panels completed 216 eligible responses per modern CLI arm, with
 separate model and harness records; those source answers and text divergences do not measure
 conversational semantic equivalence or pinch. Fingerprints, conditional model replay and the operator
@@ -1879,9 +1920,9 @@ The following limits apply to the proposed measurements and the sources.
 4. **The spine is not conserved, and the invariant is a Lyapunov function.** The one tested lexical form
    of a conserved spine failed (§7.2). The dyad is driven and dissipative, and the open forks of the work
    take the place of a conserved quantity (§6.5). The residual $\eta^{\rm fork}_t$ is defined and unmeasured,
-   because the fork inventory it needs, a spine ledger, the claims channel and the reconstruction's
-   clause (b) of the material-fork definition (§6.5), does not exist; the claims channel is unread at
-   present. The residual is free given the reconstruction and not free of it: it inherits the
+   because complete, independently validated fork coverage and clause (b) of the material-fork
+   definition (§6.5) are not established. Source, annotated replay and neutral packet paths are partial;
+   the claims channel is unread at present. The residual is free given the reconstruction and not free of it: it inherits the
    reconstruction's partial independence on deictic regions and its shared bias (items 6 and 10).
 5. **The first turn belongs to the onset regime.** The gauge places least hazard at horizon 0, yet the
    first turn is the one precursor that held under both controls; the two are reconciled by the onset
@@ -1971,6 +2012,9 @@ by related lineage, with preprocessing fitted only on training data. Register es
 nulls and budgets before evaluation; missing ground or support is inconclusive, and malformed or
 leaking inputs are engineering refusals. The table is a research agenda, not a claim that every step
 has run; its current receipts and precise decisions are in [StoryClaude §8.5](https://github.com/rohanvinaik/StoryClaude/blob/fc0b40a/docs/SESSION_DYNAMICS.md#85-the-system-components-data-flow-build-order).
+The implementation controls through `b45d694` are recorded in §8.1. The neutral step-4 packet and
+source-bound fitting and reconstruction controls prepare these tests; no independent human review or
+real conversational qualification follows from their execution on fixtures.
 
 | # | step | shows | killed if |
 |---|---|---|---|
@@ -2036,8 +2080,8 @@ Re-grounding precedes exhaustion of the horizon (7.3), as an ephemeris re-anchor
 with a cadence that a band widening at least as fast as the information is produced keeps
 conservative, and it is licensed by shadowing. It speaks only through the work: it points at the open
 fork in the artifact and asks what governs it, neither diagnosing nor imputing, so that the triad
-stays intact, and the question it asks is the one that resolves most of the surviving readings, a
-Socratic probe of the operator (§7.6). The form of the laws is not assumed. It is to be read back
+stays intact. Choosing the most informative work-facing question is a proposed Socratic probe, not a
+computed argmax (§7.6). The form of the laws is not assumed. It is to be read back
 out under a symmetry scaffold, with the exactly-known cases of approval, correction and the session
 rules as the constraints that make a recovered law identified and not merely predictive, and the
 gauge's account of where the law is unpinned directs the evidence to collect (§7.7). On the model's
