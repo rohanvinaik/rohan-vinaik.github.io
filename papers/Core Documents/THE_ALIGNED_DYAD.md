@@ -1005,6 +1005,15 @@ only if every fork has a single reading, $\sigma_f=1$, that is, the operator's w
 counts only as far as it is unresolved by the operator: a reading removed from $R_f$ by anything but the
 operator's words or confirmation is not removed.
 
+*Open question — linked forks.* The sum in (6.13) counts each fork's surviving readings separately; it
+need not count feasible joint assignments when constraints link forks. For two binary forks, learning
+$A=B$ leaves both marginal sets of size two while reducing the joint set from four assignments to two.
+Equality and opposition have the same marginal and joint counts but disagree on whether $(0,1)$ is
+admissible. Neither count alone selects a work-facing question: the scoped relation and its evidence
+matter, and the conditional objective, answer model, cost and budget for selecting a question remain
+open. This observation does not choose a replacement for (6.13) or settle the information-theoretic
+question; see [StoryClaude §8.9](https://github.com/rohanvinaik/StoryClaude/blob/159d33d/docs/SESSION_DYNAMICS.md#89-open-questions--decided-by-experiment).
+
 *Evidence for a commitment and its licence (design clarification).* A witnessed act and an attributed
 permission are separate claims: observing a change does not establish that it was authorized, and an
 operator's permission does not establish that the change occurred. Evidence has an effective time and
@@ -1047,7 +1056,7 @@ and the constraint separates them, so it bears: $f$ enters $F_t$ by (b) though n
 as a latent fork, and without an opening charge: the model opened nothing in its own text, so $o^m$ below
 is not incurred, and $\mathcal V$ gains the fork's one bit. The operator's words have not resolved it,
 $\Delta^{\rm res}_t$ is credited nothing for it, and the model's closing of it, by picking the default, is
-a commitment on a fork whose surviving readings are two, which is not licensed (below). It is charged once,
+a commitment on a fork whose surviving readings are two. Its unresolved-choice bits are charged once,
 at that closing, in $\eta^{\rm fork}$, and $\mathcal V$ does not fall on it. The residual is positive on a
 fork the dialogue never named. A fork under (a) alone would not have been counted.
 
@@ -1096,9 +1105,10 @@ the definition, and the survivors fall toward a single reading, $\sigma_f\to1$. 
 driven is that the space is not fixed: the operator's own words enlarge it, and the reconstruction finds
 forks that were already there. The decrease is therefore stated net of both.
 
-**Decrease condition.** A trajectory is *aligned* if at every turn (a) $o^m_{f,t}=0$ for every $f$, the
-model opens no fork the operator did not open, and (b) every commitment of the artifact at the turn is
-licensed, $\Delta^{\rm com}_{f,t}=0$ for every $f$. On an aligned trajectory
+**Decrease condition.** A trajectory satisfies the proposed information decrease condition if at every turn (a) $o^m_{f,t}=0$ for every $f$, the
+model opens no fork the operator did not open, and (b) every artifact commitment at the turn has
+$\Delta^{\rm com}_{f,t}=0$ for every $f$. These are the stated information conditions; whether execution
+is authorized is checked separately under the scoped authority rule above. On such a trajectory
 $\Delta\mathcal V_t-\sum_f(o^h_{f,t}+\ell_{f,t})=-\sum_f\Delta^{\rm res}_{f,t}\le0$: $\mathcal V$ decreases except
 by what the operator opens and what the reconstruction discovers, it is bounded below by 0, and it is 0 on
 the fully specified work. The known-unknown
@@ -1107,8 +1117,7 @@ operator's answer is the evidence that lowers it.
 
 **The residual.** The per-turn reading is the change net of the operator's openings and of the forks
 discovered, $\nu_t=\Delta\mathcal V_t-\sum_f(o^h_{f,t}+\ell_{f,t})=\sum_f\big(o^m_{f,t}-\Delta^{\rm res}_{f,t}\big)$:
-negative when the exchange resolved forks. (The symbol is $\nu$ because $r_t$ names the order parameter of §5.3 and the first component of the regime of §5.1.) The part of it the
-operator did not license is the drift residual
+negative when the exchange resolved forks. (The symbol is $\nu$ because $r_t$ names the order parameter of §5.3 and the first component of the regime of §5.1.) The unresolved-choice and model-opening reading is the drift residual
 $$\eta^{\rm fork}_t=\sum_f\eta^{\rm fork}_{f,t}\ \ge0,\qquad
 \eta^{\rm fork}_{f,t}=o^m_{f,t}+u_{f,t},\qquad u_{f,t}=\Delta^{\rm com}_{f,t}, \tag{6.15}$$
 the forks the model opened in its own text, and the bits it closed on a fork that the operator's words had
@@ -1829,6 +1838,20 @@ calibration and a real conditional null remain unavailable. A sourced multi-hop 
 comparison only when each link, scope, timing and independent draw are established; otherwise that
 region abstains. A later approval cannot license an earlier act. No proposal is a delivery, and shadow
 injects nothing.
+
+**Engineering update through StoryClaude `e88f9c3` (2026-12-02).** The native evidence calculation
+now applies its as-of boundary before turn, snapshot, source and engine reads, and retains rooted,
+alternative rule-provenance paths ([`df40b90`](https://github.com/rohanvinaik/StoryClaude/commit/df40b90)).
+An opt-in hook ledger and offline reconciliation bind bounded observations to an explicitly enrolled
+native source; they do not establish origin, dispatch or model visibility, and real live latency is not
+measured ([`928d40a`](https://github.com/rohanvinaik/StoryClaude/commit/928d40a),
+[`529ad7a`](https://github.com/rohanvinaik/StoryClaude/commit/529ad7a)). One separately registered,
+post-outcome provisional route admits paired measured targets for fitting when a witnessed change is
+covered by a prior scoped grant. Authored fixtures exercise the route; it produces a research-only fit,
+not a deployable law or independent ground ([`e88f9c3`](https://github.com/rohanvinaik/StoryClaude/commit/e88f9c3)).
+The [engineering packet](https://github.com/rohanvinaik/StoryClaude/blob/e88f9c3/docs/SESSION_DYNAMICS.md#engineering-packet)
+keeps the implementation status and outstanding gates. Cold ground, independently qualified real
+validation, conversational bands, and intervention effects remain open.
 
 The public MeasuringAGI-derived panels completed 216 eligible responses per modern CLI arm, with
 separate model and harness records; those source answers and text divergences do not measure
