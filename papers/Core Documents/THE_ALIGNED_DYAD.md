@@ -29,11 +29,12 @@ scaffold, with exactly-known configurations of the exchange (a scoped approval l
 a correction revises the element it actually corrects) as the constraints that make the law identifiable and
 not merely predicted (the reverse operation of Ansatz [18]); on the model's side, which can be
 queried, the instrument is Measuring AGI [23], adapted to separate modern CLI model arms. The
-profiler supplies observations on both sides, not ground truth. Both laws are to be trained on labelled
-transitions in the style of Ephemeris; prediction of the next correction is one test, not the whole
-thesis. State assignment is conditional on the work, scope, and witnessed relations among acts.
-Experimental components and authored replays exist. Independently confirmed ground, identified
-conversational laws, calibrated tracking and intervention effects remain open.
+profiler supplies observations on both sides, not ground truth. The training program uses labelled
+transitions for both laws in the style of Ephemeris. An archival development analysis estimates one
+model-side response term from scoped work. State assignment is conditional on the work, scope, and
+witnessed relations among acts. Prediction of the next correction is one test of the thesis.
+Independently confirmed ground, identified conversational laws, calibrated tracking and intervention
+effects remain open.
 
 ---
 
@@ -115,7 +116,8 @@ sustain the loss.
 
 The operator described the session of 2026-11-26 to 12-02 as a specimen of a destabilised exchange
 forced back to useful work through exceptional effort. It supplies a case for studying forced
-recovery, with no estimate of its prevalence, dynamics or cost in ordinary work.
+recovery, with no estimate of its prevalence, dynamics or cost in ordinary work. A bounded
+source-order reading in §8.1 leaves the reported onset and recovery unresolved.
 ([Ruling O](https://github.com/rohanvinaik/StoryClaude/blob/fc0b40a/docs/rulings.md))
 
 ## 4. How a turn acquires meaning in the work
@@ -1789,11 +1791,11 @@ side alone: the Measuring AGI profile of 33 frontier models, a twelve-dimensiona
 methods operate where their preconditions hold. They are the grounds for the designs of §7.2 and §7.7 and are not evidence
 that a conversation satisfies those preconditions.
 
-Both response laws are to be trained on labelled transitions, with observations from the profiler
-conditioned on the work and history. Automated readings may propose labels, but cold operator judgments
-and independently sourced validation are distinct from those provisional labels. Prediction of the next
-correction is one discriminator among tests of the two laws, work cycle, fork residual, reconstruction
-and work-facing control; it is not the whole thesis.
+The two-law training program conditions labelled transitions on the work and its history. The
+archival Sol fit below estimates one model-side response term on development data. Its labels
+remain distinct from cold operator judgments and independently sourced validation. Prediction of
+the next correction is one discriminator among tests of the two laws, work cycle, fork residual,
+reconstruction and work-facing control.
 
 **Implemented as of 2026-12-02, StoryClaude `fc0b40a`.** The [README](https://github.com/rohanvinaik/StoryClaude/blob/fc0b40a/README.md)
 describes the indexed source inventory, witnessed lineage intervals and blind packets; annotated fork
@@ -1896,17 +1898,52 @@ action and other lexical cues with partial report coverage and an unread claims 
 supplied the timing. The sources remain development material.
 ([Inventory, source audit and scoped results](https://github.com/rohanvinaik/StoryClaude/blob/17f392ddf3d2681bca10c4ca5e10ad4a01b13e8e/evidence/interaction_dynamics.md#L1588-L1625))
 
-**Ordinary-work role targets.** A separate screened and consecutive development sample produced 58
-cases. An independent source-only reader sealed operator labels before seeing model replies. There
-were 47 known operator selections or deferrals and 26 known model commits or noncommits. Of these,
-27 operator targets and 26 model targets had a retrospective origin available under their respective
-cutoffs. Native input-open times were unavailable. Each lagged transition needed a closed preceding
-exchange on the same source-witnessed fork. The loader admitted five operator transitions across five
-native model/client/version strata and zero model transitions. Neither role met the registered fit
-requirements, and the sample produced no joint forecast. The role labels supply development targets.
-Operator-confirmed ground, regime assignments, and held-out forecast and calibration evidence remain
-open. Section 4 reports the separate exact-write authorization contrast.
-([Role-target and fit-admission receipt](https://github.com/rohanvinaik/StoryClaude/blob/d3e5ce0fb76436109d177a9c0b4f471eff03910b/evidence/interaction_dynamics.md#L1670-L1682))
+**Ordinary-work role targets.** A screened and consecutive Claude development sample produced 58
+cases. The independent reader sealed the operator label set before receiving the separate model
+views. Other operator views contained 12 of 13 screened and 17 of 17 consecutive closed replies
+in their histories, so judgments of earlier targets could have been exposed to those outcomes.
+Each example still kept its own forecast cutoff. There were 47 known operator selections or
+deferrals and 26 known model commits or noncommits. Retrospective origins were available for
+27 operator and 26 model targets. Native input-open times were unavailable. Requiring a closed
+preceding exchange on the same source-witnessed fork left five operator transitions across five
+native strata and zero model transitions. Both fits abstained. Section 4 reports the separate
+exact-write authorization contrast.
+([Role-target, exposure and fit-admission receipt](https://github.com/rohanvinaik/StoryClaude/blob/130ba278e41ac0f8e3e253c11706e57d30eeaaf9/evidence/interaction_dynamics.md#ordinary-work-fork-training-and-premise-contrast-receipts--2026-12-02))
+
+**Sol work-response fit.** A preregistered longitudinal study fixed early, middle and late windows
+on one native Sol lineage before examining the scheduled turn text. The independent reader sealed
+operator labels in native order before opening model views. The early windows supplied four
+complete affine rows per role and five forcing-only rows per role. All registered estimates
+abstained, so the chronological comparison issued no forecast scores.
+
+A separate post hoc analysis used the six disclosed windows for training only. It fitted a model
+response term using the current operator's selection or deferral to estimate a scoped model commit
+versus explicit noncommit. Expanding to all 74 eligible turns preserved those 17 source-witnessed
+joins and added 19, with 59 operator targets and 54 model targets in the census. The fitted
+select-versus-defer coefficient changed from −0.133 in the six-window analysis to +0.438 in the
+census. Among the 36 joined census rows, two of four deferrals and 30 of 32 selections were
+followed by scoped model commits. The sign change shows sensitivity to the development sample.
+The model's own-history term, the operator law and joint rollout remained unsupported. The complete
+lineage is excluded from future independent calibration and evaluation. Held-out forecasting, causal response,
+operator-confirmed ground and deployment qualification remain open.
+([Chronological and six-window receipts](https://github.com/rohanvinaik/StoryClaude/blob/130ba278e41ac0f8e3e253c11706e57d30eeaaf9/evidence/interaction_dynamics.md#native-sol-longitudinal-and-six-window-training-receipts--2026-12-03),
+[full census and offline fit](https://github.com/rohanvinaik/StoryClaude/blob/130ba278e41ac0f8e3e253c11706e57d30eeaaf9/evidence/interaction_dynamics.md#complete-sol-development-census-receipt--2026-12-03))
+
+**Source order in the forced-recovery specimen.** Four contemporaneously voiced corrections and
+two alarms anchored six overlapping windows in the single selected lineage (§3). The first release
+could expose an alarm or a later record through an overlap. Its partial reading was excluded. A
+fresh reader sealed the corrected release in native order, with every alarm span masked at every
+occurrence. Of 60 frame occurrences, 44 were visible
+and represented 29 distinct source loci. Sixteen model frames lacked a qualified closed reply.
+Four distinct linked orders on the same work survived deduplication. Two model deliberations and
+one reported check each preceded an operator correction. One operator request to check preceded a
+model verification report with a distinct typed result. The artifact effect remained unmeasured.
+All six windows left onset, an alarm-linked reactive path, repair, verified change, confirmation
+and the phase comparison unresolved. Of 58 ordinary control slots, 25 had a known
+model/client/version on the directly preceding closed reply. None matched the specimen scope.
+The visible orders provide no causal adjudication of the reported recovery.
+([Specimen source-order receipt](https://github.com/rohanvinaik/StoryClaude/blob/b31a69acf64bb84e8f1ade89dafdc65cab843092/evidence/interaction_dynamics.md#forced-recovery-specimen-source-order-receipt--2026-12-03),
+[aggregation gate checks](https://github.com/rohanvinaik/StoryClaude/commit/e620ed805abbc918b3ac8834d63db65fc940c36d))
 
 **Tracker engineering through `d334e23`.** The separately registered routed (7.2) implementation
 and its authored controls are described in §7.2; the existing e-process remains the default. No real
@@ -2040,12 +2077,19 @@ Each step records the scoped claim it tests. Fit, selection, calibration and eva
 by related lineage, with preprocessing fitted only on training data. Register estimands, support,
 nulls and budgets before evaluation; missing ground or support is inconclusive, and malformed or
 leaking inputs are engineering refusals. The table states the prospective tests and how to interpret their results.
-The implementation controls through `b45d694` are recorded in §8.1. The neutral step-4 packet and
-source-bound fitting and reconstruction controls prepare these tests. The source-bound authorization
-contrast in §4 contributes one scoped special case to step 2. The role targets in §8.1 contribute
-development data toward step 6, whose fit gates remain unmet. The finite public panel in §8.1
-measures scoped constraint sensitivity toward step 7. Cold operator confirmation, qualified
-conversational forecasts, and intervention effects remain open.
+The read of the forced-recovery specimen supplies bounded act order for step 1. The initiating side,
+recovery and phase contrast remain unresolved. Section 4 contributes one scoped authorization
+special case to step 2. The broader state-assignment and Tier 1 comparisons remain open. Step 3 still
+needs live source-to-reader timing against input opening and submit. Step 4 has a source-bound
+review packet and deferred human review. Step 5 needs witnessed starts, independent ground and
+disjoint support for both regimes. The public probes contribute model-side evidence to step 5a.
+Forecast qualification still requires exact model and harness linkage.
+
+For step 6, §8.1 records a chronological abstention and a separate archival model-side development
+fit. A joint law, its structural tests and forecast accuracy require fresh, independently grounded
+lineages. The finite public panel in §8.1 contributes scoped constraint sensitivity toward step 7.
+Steps 8 and 9 still need frozen bands, held-out triggers and independent reconstruction judgments.
+Actual shadow coverage and work-facing intervention outcomes remain open for steps 10 and 11.
 
 | # | step | shows | killed if |
 |---|---|---|---|
