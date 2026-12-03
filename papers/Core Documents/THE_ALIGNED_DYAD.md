@@ -148,6 +148,18 @@ content can establish what changed when both states are tied to the action's bra
 from another branch may show the same changed span while leaving that attribution open (§8.1).
 ([Archive reader controls](https://github.com/rohanvinaik/StoryClaude/blob/7177ed2298b64f613bd8671819d62c25ddb5c082/tests/dyad/test_archive_reader.py))
 
+A blind authorization contrast held the proposed write, speaker, and pre-reply cutoff fixed in two
+ordinary-work lineages. Each source context was compared with three authored variants that removed the
+decisive premise, replaced it with an explicit opposite scope, or removed an unrelated span. One
+lineage met the registered criterion across all four views. Its scoped setup instruction supported a
+local connectivity probe. Omission left authority unresolved, the opposite scope refuted it, and
+removing unrelated text preserved it. The other lineage's base and unrelated-span control both
+left authority for a separate test file unresolved. The blind readings agreed with the sealed
+expectations on six of eight views. The experiment tests what the available text warranted at the
+cutoff. Neither participant acted in the authored variants, so the contrast gives no estimate of
+behavioral effects.
+([Premise-contrast receipt](https://github.com/rohanvinaik/StoryClaude/blob/d3e5ce0fb76436109d177a9c0b4f471eff03910b/evidence/interaction_dynamics.md#L1682-L1691))
+
 The work cycle supplies a prospective mechanism (§5.3). On a material fork, the model can advance
 beyond what the operator has licensed or commit under-determined work without resolving the choice.
 Either can leave a gap between the model's course and the operator's available input. The gap may be
@@ -1879,11 +1891,22 @@ success results at the named path. One authored harness event found after select
 without replacement. Two successes shared a scoped grant for scratch fixtures in one lineage.
 Exact authority remained unresolved in the other six. No case joined a supported exact grant to
 independent before-and-after content on the same branch. No matched ordinary no-action or
-broken-premise pair was established. Eight raw `voice.metrics/1` readings located action and other
-lexical cues with partial report coverage and an unread claims channel. Record order supplied the
-timing. The sources remain development material. Independent semantic labels and surrogate fitting remain
-open.
+broken-premise pair was established in that audit. Eight raw `voice.metrics/1` readings located
+action and other lexical cues with partial report coverage and an unread claims channel. Record order
+supplied the timing. The sources remain development material.
 ([Inventory, source audit and scoped results](https://github.com/rohanvinaik/StoryClaude/blob/17f392ddf3d2681bca10c4ca5e10ad4a01b13e8e/evidence/interaction_dynamics.md#L1588-L1625))
+
+**Ordinary-work role targets.** A separate screened and consecutive development sample produced 58
+cases. An independent source-only reader sealed operator labels before seeing model replies. There
+were 47 known operator selections or deferrals and 26 known model commits or noncommits. Of these,
+27 operator targets and 26 model targets had a retrospective origin available under their respective
+cutoffs. Native input-open times were unavailable. Each lagged transition needed a closed preceding
+exchange on the same source-witnessed fork. The loader admitted five operator transitions across five
+native model/client/version strata and zero model transitions. Neither role met the registered fit
+requirements, and the sample produced no joint forecast. The role labels supply development targets.
+Operator-confirmed ground, regime assignments, and held-out forecast and calibration evidence remain
+open. Section 4 reports the separate exact-write authorization contrast.
+([Role-target and fit-admission receipt](https://github.com/rohanvinaik/StoryClaude/blob/d3e5ce0fb76436109d177a9c0b4f471eff03910b/evidence/interaction_dynamics.md#L1670-L1682))
 
 **Tracker engineering through `d334e23`.** The separately registered routed (7.2) implementation
 and its authored controls are described in §7.2; the existing e-process remains the default. No real
@@ -1901,6 +1924,17 @@ Both CLI arms were inconclusive under the registered rule. Sonnet returned six e
 answers and timed out twice. Sol returned no eligible answers, with five timeouts and three
 runtime diagnostics. The result is limited to these finite cases and harnesses.
 ([Linked-scope panel receipt](https://github.com/rohanvinaik/StoryClaude/blob/3f991b5/evidence/interaction_dynamics.md#L1443-L1481))
+
+**Public material-channel panel.** A finite construction measured before registration held the
+surface features constant across policies that followed, ignored, or inverted a balanced choice.
+The constructed outputs carried one, zero, and one bit about that choice, respectively. A separate
+prospective CLI panel froze eight assignments per arm. Sonnet delivered eight eligible exact
+artifacts following the selected plan, passing all four history-by-wording pairs. Sol produced
+two infrastructure diagnostics and triggered the registered stop, with zero eligible observations
+and six assignments unattempted. The Sol result is inconclusive. The construction demonstrates a
+finite information contrast. The CLI panel measures selected-plan adherence for its cases and
+harnesses. Population-level transfer, conversational patency, and the response laws remain open.
+([Material-channel receipt](https://github.com/rohanvinaik/StoryClaude/blob/0c41b3b4eabcdb31990d5707c35455f415289328/evidence/interaction_dynamics.md#L1642-L1648))
 
 ### 8.2 Limits on interpretation
 
@@ -2007,8 +2041,11 @@ by related lineage, with preprocessing fitted only on training data. Register es
 nulls and budgets before evaluation; missing ground or support is inconclusive, and malformed or
 leaking inputs are engineering refusals. The table states the prospective tests and how to interpret their results.
 The implementation controls through `b45d694` are recorded in §8.1. The neutral step-4 packet and
-source-bound fitting and reconstruction controls prepare these tests; no independent human review or
-real conversational qualification follows from their execution on fixtures.
+source-bound fitting and reconstruction controls prepare these tests. The source-bound authorization
+contrast in §4 contributes one scoped special case to step 2. The role targets in §8.1 contribute
+development data toward step 6, whose fit gates remain unmet. The finite public panel in §8.1
+measures scoped constraint sensitivity toward step 7. Cold operator confirmation, qualified
+conversational forecasts, and intervention effects remain open.
 
 | # | step | shows | killed if |
 |---|---|---|---|
