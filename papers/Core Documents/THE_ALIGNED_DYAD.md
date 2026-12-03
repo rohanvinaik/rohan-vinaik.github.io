@@ -208,9 +208,19 @@ In one-step tests, each forecast uses the observed inputs available at its own c
 rollout starts from one completed pair and its eligible work state. It predicts $\hat u_t$, uses
 that prediction as forcing for $\hat x_t$, and advances both laws with the predicted pair. If later
 choices, licences or regime changes matter to the forecast, they require a supported state model,
-a declared forcing scenario, or abstention. The affine fit and the forecast substitutions have
-been exercised on authored trajectories (§8.1). A separate held-out archive test forecasts one
-operator step on four observed text coordinates, with its population and source-slice results in §8.1.
+a declared forcing scenario, or abstention. The affine fit and forecast substitutions have been
+exercised on authored trajectories (§8.1). A separate held-out archive test forecasts one operator
+step on four observed text coordinates, with its population and source-slice results in §8.1.
+
+The later source-bound fitter assigns each role its own regime and relational reading at that role's
+forecast cutoff. A confirmation after input opens is unavailable to the earlier operator forecast;
+only one available before submit can affect the model's regime. A regime difference does not withhold
+an otherwise supported single-role fit. A joint replay origin is selected from an eligible operator
+pre-open state and requires both fitted heads in that origin regime. Later model-cutoff evidence does
+not erase that origin. Evaluation censors subsequent windows whose role states leave the registered
+regime or anchor; a rollout still needs a supported forecast of changing work state, a declared
+scenario, or abstention. This is an authored cutoff and fit-admission result, not a qualified
+conversational law or dynamic work-state forecast ([StoryClaude `f12b503`](https://github.com/rohanvinaik/StoryClaude/commit/f12b5038faa2a8cec2a20e654c3bb14442a6f1b8); [receipt](https://github.com/rohanvinaik/StoryClaude/blob/f12b5038faa2a8cec2a20e654c3bb14442a6f1b8/evidence/interaction_dynamics.md#separate-role-fit-and-terminal-issuance--2026-12-03)).
 ([Affine fitter control](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_experiment.py),
 [shared forecast implementation](https://github.com/rohanvinaik/StoryClaude/blob/95c2c24ddddd6ef829c3fa1b2ef4e015ee2dccdd/src/storyclaude/dyad/law_deployment.py#L13-L27))
 
@@ -1469,11 +1479,20 @@ the tracker reads whether the operator's input has been following the model, and
 reads whether the model's course follows the operator's input.
 
 **What is known and what is not.** A hand-built version of the check is in use by the operator.
-B7 also reprojects a sourced authored first-trip case, supports a retrospective `Due` trigger and a
-bounded same-turn, same-fork named JSON-scalar referent, and compares the sealed reconstruction separately
-with the course. The fixture checks the boundary, not reconstruction accuracy; a sourced rising-echo with
-falling-significance trigger and prospective cadence remain open
-([B7 tests](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_shadow.py)).
+B7 reprojects a sourced authored first-trip case, supports a retrospective `Due` trigger and a
+bounded same-turn, same-fork named JSON-scalar referent, and compares the sealed reconstruction
+separately with the course. A later public three-turn transport-memo regression compared a fixed
+south-route proposal against two operator histories: continuing the north route, and an explicit
+later grant for the bounded south change. The reader comparison kept route scope separate from an
+unresolved count. Before the empty-question correction, the widened branch read aligned with both
+reader arms; the held-route branch failed the result-shape check. After the correction, both arms
+reported route mismatch and count unknown on the held-route branch. On widened-route reads after the
+correction, Claude first abstained on route (reason not captured); Codex then read it aligned. Thus the
+record contains a Claude aligned read before the correction and a later abstention, plus reader
+variability. The regression tested spoken route scope. Separate authored named-file/action controls
+require the file and operation, prior authority and same root; they do not establish the speech-only
+reader's accuracy. Neither result supplies independent ground. Rising-echo with falling-significance
+and prospective cadence remain open ([StoryClaude `6c09868`](https://github.com/rohanvinaik/StoryClaude/commit/6c09868f945cd3112e98432d5125065866fc4f7e); [public regression receipt](https://github.com/rohanvinaik/StoryClaude/blob/6c09868f945cd3112e98432d5125065866fc4f7e/evidence/interaction_dynamics.md#independent-comparison-by-work-scope--2026-12-03); [B7 tests](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_shadow.py)).
 Untested: whether a reconstruction from the operator's words agrees with the operator's own reading of
 the stretches the operator confirms; whether it separates false alarms from mirrors on trigger (i); and
 whether trigger (ii) detects the fluent mirror, which is tested on the stretches of ready agreement
@@ -1809,8 +1828,29 @@ these controls do not establish empirical orientation or semantic truth. The ind
 Native region identity across the operator strand and independent reconstruction, independent semantic
 calibration and a real conditional null remain unavailable. A sourced multi-hop identity can support a
 comparison only when each link, scope, timing and independent draw are established; otherwise that
-region abstains. A later approval cannot license an earlier act. No proposal is a delivery, and shadow
-injects nothing.
+region abstains. A later approval cannot license an earlier act.
+
+The opt-in ledger and offline reconciliation described above are observer paths; the separate
+shadow path still injects nothing. Scripted PTY runs on public controls exercised native startup in
+Claude Code 2.1.335 and Codex CLI 0.173.0. Claude recorded onset context in a native attachment before
+its request and reply; Codex recorded it as a native developer item after its hook was trusted in a
+disposable profile. These runs establish native onset-context delivery on the exercised clients.
+
+The authored positive-advice controls exercised prepared guidance at submit. In the public visitor-note
+control, the Codex path recorded the operator's explicit `current_instruction` choice and the following
+reply used that gate; no continuation guidance was needed. This is a controlled current-instruction
+path, not evidence of a positive artifact-facing advisory in an ordinary native session.
+
+The native timing also exposed a miss: an early Claude Code 2.1.335 background read exceeded the
+former 35-second budget, leaving the next submit silent. A later Claude session completed the two-stage
+Codex CLI 0.173.0 reader path (reconstruction followed by comparison) in 31.313 seconds and recorded
+a quiet outcome; a subsequent `continue` consumed a silent decision. Those stages are not independent
+observations. The prompt had asked for an options comparison and then a wait, so this does not establish
+a missed positive advisory in that case. The receipt identifies client versions; model identity for these
+reader calls is not established there. Native latency qualification, trained triggering, artifact-facing
+guidance, operator-confirmed ground, field effect and resumed-work continuity remain open. Native
+startup and submit transport are exercised; efficacy remains unmeasured
+([StoryClaude `3bd3e4c`](https://github.com/rohanvinaik/StoryClaude/commit/3bd3e4c5029dc3364c57c006b6b3db2e46d00f08); [native guidance receipt](https://github.com/rohanvinaik/StoryClaude/blob/3bd3e4c5029dc3364c57c006b6b3db2e46d00f08/evidence/interaction_dynamics.md#work-guidance-at-a-native-submit--2026-12-03)).
 
 **Engineering update through StoryClaude `e88f9c3` (2026-12-02).** The native evidence calculation
 now applies its as-of boundary before turn, snapshot, source and engine reads, and retains rooted,
@@ -1879,16 +1919,21 @@ coverage open.
 [runner](https://github.com/rohanvinaik/StoryClaude/blob/95c2c24ddddd6ef829c3fa1b2ef4e015ee2dccdd/evidence/conditional_forecast.py),
 [results](https://github.com/rohanvinaik/StoryClaude/blob/95c2c24ddddd6ef829c3fa1b2ef4e015ee2dccdd/evidence/interaction_dynamics.md#L1545-L1586))
 
-**Source-bound prediction cutoffs.** In a byte-rehydrated authored lineage, a confirmation between
-input opening and submit changed only the regime available to the model. Moving a prior result
-into that interval withheld its measurement from the operator forecast while preserving it for the
-model. Later evidence and unavailable targets remained withheld where required. The composed
-fitting control withheld the pair when the role regimes differed, and the band replay used the
-pre-open origin with predicted forcing. These controls establish the tested timing relationships.
-Dynamic work-state prediction, natural band calibration and timely live issuance in ordinary work
-remain open.
-([Cutoff implementation and controls](https://github.com/rohanvinaik/StoryClaude/commit/74ce68f57c8085a58c1a630f7631402fcf4e1ee7),
-[authored receipt](https://github.com/rohanvinaik/StoryClaude/blob/74ce68f57c8085a58c1a630f7631402fcf4e1ee7/evidence/interaction_dynamics.md#L1627-L1635))
+**Source-bound prediction cutoffs.** In byte-rehydrated authored lineages, a confirmation between
+input opening and submit changed only the regime available to the model. Moving a prior result into
+that interval withheld its measurement from the earlier operator forecast while preserving it for
+the model forecast. Later evidence and unavailable targets remained withheld where required. The
+revised fitter gives each role its own regime, relational input, and fit/selection lineages; a regime
+mismatch no longer discards a supported role-specific law. The joint replay origin uses the eligible
+operator pre-open state and requires both fitted heads in that origin regime. Later model-cutoff
+evidence does not move that origin. In the scoring window, a role-regime difference or intervening
+anchor censors the affected paired score; gaps also stop rollout. The authored free-rollout control
+requires both observed targets for evaluation and does not forecast changed semantic work state. These
+controls establish role-specific cutoff and fit behavior, not a qualified coupled law, natural band
+calibration or timely live issuance in ordinary work.
+([Role-specific fitter and terminal issuance](https://github.com/rohanvinaik/StoryClaude/commit/f12b5038faa2a8cec2a20e654c3bb14442a6f1b8),
+[role-cutoff receipt](https://github.com/rohanvinaik/StoryClaude/blob/f12b5038faa2a8cec2a20e654c3bb14442a6f1b8/evidence/interaction_dynamics.md#separate-role-fit-and-terminal-issuance--2026-12-03),
+[earlier cutoff controls](https://github.com/rohanvinaik/StoryClaude/commit/74ce68f57c8085a58c1a630f7631402fcf4e1ee7))
 
 **Ordinary work source feasibility.** The registered inventory filter left zero of 117 files eligible
 for inspection. A separate development-only follow-up inspected the first two applicable writes
