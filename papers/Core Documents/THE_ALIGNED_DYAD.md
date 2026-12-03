@@ -1910,6 +1910,26 @@ native strata and zero model transitions. Both fits abstained. Section 4 reports
 exact-write authorization contrast.
 ([Role-target, exposure and fit-admission receipt](https://github.com/rohanvinaik/StoryClaude/blob/130ba278e41ac0f8e3e253c11706e57d30eeaaf9/evidence/interaction_dynamics.md#ordinary-work-fork-training-and-premise-contrast-receipts--2026-12-02))
 
+**Operator-side test on the Claude app archive.** The six distinct exports contain 1,298
+conversation IDs and 25,025 distinct messages. Native parent references witness 2,424 typed
+prior-human → assistant → next-human opportunities in 146 conversations. Eighteen conversation
+IDs have a witnessed path with more than 30 text-bearing human submits, with a maximum of 120.
+Earlier snapshots supply 7,887 chronological candidates whose ancestry is unavailable. In the
+parented export itself, 275 of the 2,267 chronology-based candidates disagree with the witnessed
+exchange. The observed preceding reply can supply an operator input in (5.1) while its model
+identity remains unknown. This is a mixed historical population of observed behavior.
+
+A fixed sample of 90 adjacent exchanges in 18 archived conversations used two role readers and
+independent comparison of their source spans on the same decision. Two complete operator rows
+and four rows using only the preceding assistant coordinate survived. All were in fit
+conversations. The partial rows contain two deferrals after explicit noncommitment and two
+selections after commitment. Both tests abstained under their registered support floors and
+issued no forecast scores. Reader disagreements limited admission, and the next human text was
+needed to assess continuation of the same fork. This is a retrospective conditional test of
+observable coordinates. Coverage of fork changes, held-out forecasting, causal influence,
+model-specific response and transfer remain open.
+([App census and operator test](https://github.com/rohanvinaik/StoryClaude/blob/1cb883f1dd3704fcde84fda8461b04c75fe60e9a/evidence/interaction_dynamics.md#claude-app-operator-side-archival-panel-registration--2026-12-03))
+
 **Sol work-response fit.** A preregistered longitudinal study fixed early, middle and late windows
 on one native Sol lineage before examining the scheduled turn text. The independent reader sealed
 operator labels in native order before opening model views. The early windows supplied four
@@ -2085,9 +2105,13 @@ review packet and deferred human review. Step 5 needs witnessed starts, independ
 disjoint support for both regimes. The public probes contribute model-side evidence to step 5a.
 Forecast qualification still requires exact model and harness linkage.
 
-For step 6, §8.1 records a chronological abstention and a separate archival model-side development
-fit. A joint law, its structural tests and forecast accuracy require fresh, independently grounded
-lineages. The finite public panel in §8.1 contributes scoped constraint sensitivity toward step 7.
+For step 6, §8.1 records a chronological abstention, an archival model-side development fit
+and an operator-side app test that abstained. Archived exchanges can supply new fit or evaluation
+lineages when their source, independence and ground qualify for the intended claim. The operator
+test can condition on a witnessed previous reply with unknown model identity. Exact model and
+harness linkage is needed for model-specific attribution and transfer, and a joint law still
+requires supported role and work-state trajectories and an independent test against its null.
+The finite public panel in §8.1 contributes scoped constraint sensitivity toward step 7.
 Steps 8 and 9 still need frozen bands, held-out triggers and independent reconstruction judgments.
 Actual shadow coverage and work-facing intervention outcomes remain open for steps 10 and 11.
 
