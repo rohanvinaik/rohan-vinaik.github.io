@@ -1779,13 +1779,19 @@ The [engineering packet](https://github.com/rohanvinaik/StoryClaude/blob/e88f9c3
 keeps the implementation status and outstanding gates. Cold ground, independently qualified real
 validation, conversational bands, and intervention effects remain open.
 
-**Archive engineering through `b45d694`.** B0 now builds source-bound archive branch candidates and
-protects splits using witnessed record, parent, logical-parent and inner message-ID relationships. A selected
-cross-unit path retains native-session boundaries; unmatched or conflicting ancestry abstains. Historical
-app replies without per-reply model evidence remain unattributed, and archive candidates are fit-ineligible.
-The >30-turn, branch, compaction and split checks use authored fixtures, not an estimate of the user's
-historical corpus ([archive tests](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_archive_lineage.py),
-[branch tests](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_archive_examples.py)).
+**Archive engineering through `68b828b`.** B0 protects splits using witnessed record, parent,
+logical-parent and inner message-ID relationships. A selected cross-unit path retains native-session
+boundaries, and unmatched or conflicting ancestry abstains. Historical app replies without per-reply
+model evidence remain unattributed. Authored controls exercise long and branched paths, compaction,
+split protection and rejection of unidentified conversation records. `ArchiveExamples/2` counts
+recognised sidecars separately and records separate operator and model hypotheses with their respective
+cutoffs. On one selected native Claude Code branch, the revised CLI returned 79 supported role pairs
+and 26 within-segment transition candidates where the previous version abstained. These counts
+describe the selected extraction. The receipts are fit-ineligible and leave semantic ground,
+historical availability and cross-source independence unverified.
+([Lineage tests](https://github.com/rohanvinaik/StoryClaude/blob/b45d694/tests/dyad/test_archive_lineage.py),
+[extraction tests](https://github.com/rohanvinaik/StoryClaude/blob/68b828b/tests/dyad/test_archive_examples.py),
+[native archive receipt](https://github.com/rohanvinaik/StoryClaude/blob/68b828b/evidence/interaction_dynamics.md#L1428))
 
 **Tracker engineering through `d334e23`.** The separately registered routed (7.2) implementation
 and its authored controls are described in §7.2; the existing e-process remains the default. No real
@@ -1796,6 +1802,13 @@ separate model and harness records; those source answers and text divergences do
 conversational semantic equivalence or pinch. Fingerprints, conditional model replay and the operator
 law require their own admissible evidence. Cold operator confirmation and independent validation remain
 pending, and model-reader labels remain provisional.
+
+In a preregistered panel on one authored scope decision, the plan linked to the target artifact
+and the plan granted permission to implement were crossed and answer letters counterbalanced.
+Both CLI arms were inconclusive under the registered rule. Sonnet returned six eligible correct
+answers and timed out twice. Sol returned no eligible answers, with five timeouts and three
+runtime diagnostics. The result is limited to these finite cases and harnesses.
+([Linked-scope panel receipt](https://github.com/rohanvinaik/StoryClaude/blob/3f991b5/evidence/interaction_dynamics.md#L1443-L1481))
 
 ### 8.2 Limits on interpretation
 
