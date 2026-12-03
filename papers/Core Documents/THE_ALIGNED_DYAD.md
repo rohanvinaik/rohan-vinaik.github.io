@@ -1930,6 +1930,16 @@ observable coordinates. Coverage of fork changes, held-out forecasting, causal i
 model-specific response and transfer remain open.
 ([App census and operator test](https://github.com/rohanvinaik/StoryClaude/blob/1cb883f1dd3704fcde84fda8461b04c75fe60e9a/evidence/interaction_dynamics.md#claude-app-operator-side-archival-panel-registration--2026-12-03))
 
+**Operator choices in structured Codex client questions.** A separate native replay found 44 rooted
+question opportunities and 41 unique literal selections in 15 conversation roots. Every selection
+fell in the fixed training split, leaving the registered held-out comparison without cases. A post
+hoc leave-one-root-out check refitted position frequencies on the other roots and scored 0.40507
+Brier, against 0.52716 for uniform, with equal weight per omitted root. All four explicit
+recommendations occupied the first position, so the observed menus cannot identify an endorsement
+effect apart from position. This describes operator choices among recorded options. Forecasts of
+ordinary open-input turns and independently verified work outcomes remain untested here.
+([Structured Codex replay and result](https://github.com/rohanvinaik/StoryClaude/blob/f7a8269e2e0f3d19c02402e52c6937e694c06b79/evidence/interaction_dynamics.md#structured-codex-question-replies--2026-12-03))
+
 **Sol work-response fit.** A preregistered longitudinal study fixed early, middle and late windows
 on one native Sol lineage before examining the scheduled turn text. The independent reader sealed
 operator labels in native order before opening model views. The early windows supplied four
