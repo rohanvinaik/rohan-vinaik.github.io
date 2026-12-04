@@ -1,0 +1,10 @@
+{
+  "1": {
+    "status": "proven",
+    "name": "Well-formedness of 7-tuple ontology",
+    "sorries_before": 1,
+    "sorries_after": 0,
+    "dependencies": [],
+    "output_preview": "INFO - Validating input...\nINFO - Input Validated.\nINFO - Creating project...\nINFO - Created project 4db8a64f-b80c-4fa9-99db-fd93e3cbcb32\nINFO - Adding context files to project...\nINFO - 2 of 2 context files uploaded\nINFO - Added 2 context files to project\nINFO - Project 4db8a64f-b80c-4fa9-99db-fd93e3cbcb32\nfile name: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_01.lean\ndescription: Prove the weighted sum of constraint violations is measurable.\nstatus: QUEUED\ncreated: "
+  }
+}

@@ -1,0 +1,2 @@
+# Summary of changes
+Filled the `sorry` in `harmonicNumber_mono` in `residual_harmonic_mono.lean`. The proof unfolds `harmonicNumber` and applies `Finset.sum_le_sum_of_subset_of_nonneg` with `Finset.range_mono h` to show the subset inclusion, and `positivity` to discharge the nonnegativity of each term `1/(i+1)`. The file builds successfully with no sorries remaining.

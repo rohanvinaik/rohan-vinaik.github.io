@@ -1,0 +1,18 @@
+[2026-01-09 22:50:55] COEC Proof Runner started
+[2026-01-09 22:50:55] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_225055.log
+[2026-01-09 22:50:55] 
+============================================================
+[2026-01-09 22:50:55] STAGE 1: Proofs [2, 4]
+[2026-01-09 22:50:55] ============================================================
+[2026-01-09 22:50:55] Available as context: ['proof_01_aristotle']
+[2026-01-09 22:50:55] 
+[02] Fixed-point guarantee for constraint operators
+[2026-01-09 22:50:55]      Dependencies: [1]
+[2026-01-09 22:50:55]   Running Aristotle on proof_02.lean (sorries: 3)...
+[2026-01-09 22:50:55]     Context: coec-proofs-roadmap.md, coec-mathematical-foundations.md, proof_01_aristotle.lean
+[2026-01-10 01:42:39]   ○ unchanged (sorries: 3 → 3)
+[2026-01-10 01:42:39] 
+[04] Information gain non-negativity under constraints
+[2026-01-10 01:42:39]      Dependencies: [1]
+[2026-01-10 01:42:39]   Running Aristotle on proof_04.lean (sorries: 4)...
+[2026-01-10 01:42:39]     Context: coec-proofs-roadmap.md, coec-mathematical-foundations.md, proof_01_aristotle.lean

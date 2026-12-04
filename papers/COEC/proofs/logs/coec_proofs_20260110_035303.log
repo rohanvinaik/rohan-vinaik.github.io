@@ -1,0 +1,133 @@
+[2026-01-10 03:53:03] COEC Proof Runner started
+[2026-01-10 03:53:03] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_035303.log
+[2026-01-10 03:53:03] 
+============================================================
+[2026-01-10 03:53:03] RUNNING PROOF SEQUENCE: 02 → 04 → 03 → 05 → 06 → 07 → 08
+[2026-01-10 03:53:03] ============================================================
+
+[2026-01-10 03:53:03] 
+========================================
+[2026-01-10 03:53:03] [02] Fixed-point guarantee for constraint operators
+[2026-01-10 03:53:03] ========================================
+[2026-01-10 03:53:03] Running Aristotle on proof_02.lean
+[2026-01-10 03:53:03]   Sorries before: 3
+[2026-01-10 03:53:03]   Context: proof_02_context.md
+[2026-01-10 03:53:03]   Starting Aristotle...
+[2026-01-10 08:23:16]   ◐ partial (sorries: 3 → 1)
+[2026-01-10 08:23:16]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 940d3e1b-41e8-4a78-8637-bd3875c75d69
+INFO - Adding context files to project...
+INFO - 1 of 1 context files uploaded
+INFO - Added 1 context files to project
+INFO - Project 940d3e1b-41e8-4a78-8637-bd38...
+[2026-01-10 08:23:16] 
+========================================
+[2026-01-10 08:23:16] [04] Information gain non-negativity under constraints
+[2026-01-10 08:23:16] ========================================
+[2026-01-10 08:23:16] Running Aristotle on proof_04.lean
+[2026-01-10 08:23:16]   Sorries before: 4
+[2026-01-10 08:23:16]   Context: proof_04_context.md
+[2026-01-10 08:23:16]   Starting Aristotle...
+[2026-01-10 08:57:46]   ✓ proven (sorries: 4 → 0)
+[2026-01-10 08:57:46] 
+========================================
+[2026-01-10 08:57:46] [03] Lyapunov convergence for COEC systems
+[2026-01-10 08:57:46] ========================================
+[2026-01-10 08:57:46] Running Aristotle on proof_03.lean
+[2026-01-10 08:57:46]   Sorries before: 5
+[2026-01-10 08:57:46]   Context: proof_03_context.md
+[2026-01-10 08:57:46]   Starting Aristotle...
+[2026-01-10 09:23:10]   ◐ partial (sorries: 5 → 3)
+[2026-01-10 09:23:10]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 16740e59-92b3-4a9b-ab52-c8e1fe2d6c75
+INFO - Adding context files to project...
+INFO - 1 of 1 context files uploaded
+INFO - Added 1 context files to project
+INFO - Project 16740e59-92b3-4a9b-ab52-c8e1...
+[2026-01-10 09:23:10] 
+========================================
+[2026-01-10 09:23:10] [05] Free energy equivalence to Active Inference
+[2026-01-10 09:23:10] ========================================
+[2026-01-10 09:23:10] Running Aristotle on proof_05.lean
+[2026-01-10 09:23:10]   Sorries before: 6
+[2026-01-10 09:23:10]   Context: proof_05_context.md
+[2026-01-10 09:23:10]   Starting Aristotle...
+[2026-01-10 09:38:55]   ◐ partial (sorries: 6 → 2)
+[2026-01-10 09:38:55]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project df4fd5fd-64b8-4d08-9c9d-bef165a61a9d
+INFO - Adding context files to project...
+INFO - 1 of 1 context files uploaded
+INFO - Added 1 context files to project
+INFO - Project df4fd5fd-64b8-4d08-9c9d-bef1...
+[2026-01-10 09:38:55] 
+========================================
+[2026-01-10 09:38:55] [06] Turing universality of COEC
+[2026-01-10 09:38:55] ========================================
+[2026-01-10 09:38:55] Running Aristotle on proof_06.lean
+[2026-01-10 09:38:55]   Sorries before: 3
+[2026-01-10 09:38:55]   Context: proof_06_context.md
+[2026-01-10 09:38:55]   Starting Aristotle...
+[2026-01-10 09:57:12]   ◐ partial (sorries: 3 → 1)
+[2026-01-10 09:57:12]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 3a38ba34-293f-41ff-a313-f299fe49b400
+INFO - Adding context files to project...
+INFO - 1 of 1 context files uploaded
+INFO - Added 1 context files to project
+INFO - Project 3a38ba34-293f-41ff-a313-f299...
+[2026-01-10 09:57:12] 
+========================================
+[2026-01-10 09:57:12] [07] Busy Beaver uncomputability bound
+[2026-01-10 09:57:12] ========================================
+[2026-01-10 09:57:12] Running Aristotle on proof_07.lean
+[2026-01-10 09:57:12]   Sorries before: 4
+[2026-01-10 09:57:12]   Context: proof_07_context.md
+[2026-01-10 09:57:12]   Starting Aristotle...
+[2026-01-10 09:59:17]   ○ unchanged (sorries: 4 → 4)
+[2026-01-10 09:59:17]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 7f2a5a5e-44c5-433d-ad9e-00312b9b5c0b
+INFO - Adding context files to project...
+INFO - 1 of 1 context files uploaded
+INFO - Added 1 context files to project
+INFO - Project 7f2a5a5e-44c5-433d-ad9e-0031...
+[2026-01-10 09:59:17] 
+========================================
+[2026-01-10 09:59:17] [08] Catalytic space compression theorem
+[2026-01-10 09:59:17] ========================================
+[2026-01-10 09:59:17] Running Aristotle on proof_08.lean
+[2026-01-10 09:59:17]   Sorries before: 5
+[2026-01-10 09:59:17]   Context: proof_08_context.md
+[2026-01-10 09:59:17]   Starting Aristotle...
+[2026-01-10 10:29:43]   ◐ partial (sorries: 5 → 1)
+[2026-01-10 10:29:43]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 7a00577a-b778-477e-9dae-665af7c7904c
+INFO - Adding context files to project...
+INFO - 1 of 1 context files uploaded
+INFO - Added 1 context files to project
+INFO - Project 7a00577a-b778-477e-9dae-665a...
+[2026-01-10 10:29:43] 
+============================================================
+[2026-01-10 10:29:43] SEQUENCE COMPLETE
+[2026-01-10 10:29:43] ============================================================
+[2026-01-10 10:29:43] Proven: 1/7, Partial: 5, Unchanged: 1
+[2026-01-10 10:29:43]   [02] ◐ partial: Fixed-point guarantee for constraint ope
+[2026-01-10 10:29:43]   [04] ✓ proven: Information gain non-negativity under co
+[2026-01-10 10:29:43]   [03] ◐ partial: Lyapunov convergence for COEC systems
+[2026-01-10 10:29:43]   [05] ◐ partial: Free energy equivalence to Active Infere
+[2026-01-10 10:29:43]   [06] ◐ partial: Turing universality of COEC
+[2026-01-10 10:29:43]   [07] ○ unchanged: Busy Beaver uncomputability bound
+[2026-01-10 10:29:43]   [08] ◐ partial: Catalytic space compression theorem
+[2026-01-10 10:29:43] 
+Results saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/sequence_results.json
+[2026-01-10 10:29:43] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_035303.log

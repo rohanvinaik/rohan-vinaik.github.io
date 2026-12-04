@@ -1,0 +1,114 @@
+[2026-01-10 19:58:52] COEC Proof Runner started
+[2026-01-10 19:58:52] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_195852.log
+[2026-01-10 19:58:52] 
+============================================================
+[2026-01-10 19:58:52] SKIPPING COMPLETED PROOFS: 04, 05
+[2026-01-10 19:58:52] RUNNING PROOF SEQUENCE: 02 → 03 → 06 → 07 → 08
+[2026-01-10 19:58:52] ============================================================
+
+[2026-01-10 19:58:52] 
+========================================
+[2026-01-10 19:58:52] [02] Fixed-point guarantee for constraint operators
+[2026-01-10 19:58:52] ========================================
+[2026-01-10 19:58:52] Running Aristotle on proof_02.lean
+[2026-01-10 19:58:52]   Sorries before: 4
+[2026-01-10 19:58:52]   Shared defs: COEC_Shared.lean
+[2026-01-10 19:58:52]   Context: proof_02_context.md
+[2026-01-10 19:58:52]   Starting Aristotle...
+[2026-01-11 00:12:43]   ◐ partial (sorries: 4 → 3)
+[2026-01-11 00:12:43]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 93f3a92a-2bd5-4b17-8eeb-b28188425848
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 93f3a92a-2bd5-4b17-8eeb-b281...
+[2026-01-11 00:12:43] 
+========================================
+[2026-01-11 00:12:43] [03] Lyapunov convergence for COEC systems
+[2026-01-11 00:12:43] ========================================
+[2026-01-11 00:12:43] Running Aristotle on proof_03.lean
+[2026-01-11 00:12:43]   Sorries before: 4
+[2026-01-11 00:12:43]   Shared defs: COEC_Shared.lean
+[2026-01-11 00:12:43]   Context: proof_03_context.md
+[2026-01-11 00:12:43]   Starting Aristotle...
+[2026-01-11 00:17:50]   ○ unchanged (sorries: 4 → 4)
+[2026-01-11 00:17:50]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project cc3b0460-7f47-42d5-9206-d102fe815c8a
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project cc3b0460-7f47-42d5-9206-d102...
+[2026-01-11 00:17:50] 
+========================================
+[2026-01-11 00:17:50] [06] Turing universality of COEC
+[2026-01-11 00:17:50] ========================================
+[2026-01-11 00:17:50] Running Aristotle on proof_06.lean
+[2026-01-11 00:17:50]   Sorries before: 4
+[2026-01-11 00:17:50]   Shared defs: COEC_Shared.lean
+[2026-01-11 00:17:50]   Context: proof_06_context.md
+[2026-01-11 00:17:50]   Starting Aristotle...
+[2026-01-11 00:19:55]   ○ unchanged (sorries: 4 → 4)
+[2026-01-11 00:19:55]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project d51fedeb-7667-461f-a164-86e0a04628c5
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project d51fedeb-7667-461f-a164-86e0...
+[2026-01-11 00:19:55] 
+========================================
+[2026-01-11 00:19:55] [07] Busy Beaver uncomputability bound
+[2026-01-11 00:19:55] ========================================
+[2026-01-11 00:19:55] Running Aristotle on proof_07.lean
+[2026-01-11 00:19:55]   Sorries before: 3
+[2026-01-11 00:19:55]   Shared defs: COEC_Shared.lean
+[2026-01-11 00:19:55]   Context: proof_07_context.md
+[2026-01-11 00:19:55]   Starting Aristotle...
+[2026-01-11 00:21:59]   ○ unchanged (sorries: 3 → 3)
+[2026-01-11 00:21:59]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 5297f565-d08d-4fe0-883f-aa1983e61bf0
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 5297f565-d08d-4fe0-883f-aa19...
+[2026-01-11 00:21:59] 
+========================================
+[2026-01-11 00:21:59] [08] Catalytic space compression theorem
+[2026-01-11 00:21:59] ========================================
+[2026-01-11 00:21:59] Running Aristotle on proof_08.lean
+[2026-01-11 00:21:59]   Sorries before: 2
+[2026-01-11 00:21:59]   Shared defs: COEC_Shared.lean
+[2026-01-11 00:21:59]   Context: proof_08_context.md
+[2026-01-11 00:21:59]   Starting Aristotle...
+[2026-01-11 00:23:33]   ○ unchanged (sorries: 2 → 2)
+[2026-01-11 00:23:33]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 42b37b48-9b46-426c-9dc5-c4cf00f7bc5a
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 42b37b48-9b46-426c-9dc5-c4cf...
+[2026-01-11 00:23:33] 
+============================================================
+[2026-01-11 00:23:33] SEQUENCE COMPLETE
+[2026-01-11 00:23:33] ============================================================
+[2026-01-11 00:23:33] Proven: 0/7, Partial: 1, Unchanged: 4
+[2026-01-11 00:23:33]   [02] ◐ partial: Fixed-point guarantee for constraint ope
+Traceback (most recent call last):
+  File "/Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/run_stage.py", line 546, in <module>
+    main()
+  File "/Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/run_stage.py", line 504, in main
+    results = run_proof_sequence()
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/run_stage.py", line 319, in run_proof_sequence
+    r = results[pid]
+        ~~~~~~~^^^^^
+KeyError: 4

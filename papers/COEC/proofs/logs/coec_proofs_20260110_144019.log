@@ -1,0 +1,15 @@
+[2026-01-10 14:40:19] COEC Proof Runner started
+[2026-01-10 14:40:19] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_144019.log
+[2026-01-10 14:40:19] 
+============================================================
+[2026-01-10 14:40:19] RUNNING SINGLE PROOF: [07] Busy Beaver uncomputability bound
+[2026-01-10 14:40:19] ============================================================
+[2026-01-10 14:40:19] Running Aristotle on proof_07.lean
+[2026-01-10 14:40:19]   Sorries before: 3
+[2026-01-10 14:40:19]   Formal context: COEC_Shared.lean
+[2026-01-10 14:40:19]   Context: proof_07_context.md
+[2026-01-10 14:40:19]   Starting Aristotle...
+[2026-01-10 14:40:19]   ✗ error (sorries: 3 → 4)
+[2026-01-10 14:40:19] 
+Result saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/proof_07_result.json
+[2026-01-10 14:40:19] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_144019.log

@@ -1,0 +1,17 @@
+[2026-01-09 20:37:03] COEC Proof Runner started
+[2026-01-09 20:37:04] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_203703.log
+[2026-01-09 20:37:04] 
+============================================================
+[2026-01-09 20:37:04] STAGE 0: Proofs [1]
+[2026-01-09 20:37:04] ============================================================
+[2026-01-09 20:37:04] 
+[01] Well-formedness of 7-tuple ontology
+[2026-01-09 20:37:04]   Running Aristotle on proof_01.lean (sorries: 5)...
+[2026-01-09 20:37:04]   ✗ error (sorries: 5 → 5)
+[2026-01-09 20:37:04]     Aristotle CLI not found
+[2026-01-09 20:37:04] 
+--- Stage 0 Summary ---
+[2026-01-09 20:37:04]   [01] error: Well-formedness of 7-tuple ontology
+[2026-01-09 20:37:04] 
+Results saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/stage_0_results.json
+[2026-01-09 20:37:04] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_203703.log

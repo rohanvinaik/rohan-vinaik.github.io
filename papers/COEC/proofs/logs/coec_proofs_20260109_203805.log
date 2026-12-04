@@ -1,0 +1,17 @@
+[2026-01-09 20:38:05] COEC Proof Runner started
+[2026-01-09 20:38:05] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_203805.log
+[2026-01-09 20:38:05] 
+============================================================
+[2026-01-09 20:38:05] STAGE 0: Proofs [1]
+[2026-01-09 20:38:05] ============================================================
+[2026-01-09 20:38:05] 
+[01] Well-formedness of 7-tuple ontology
+[2026-01-09 20:38:05]   Running Aristotle on proof_01.lean (sorries: 5)...
+[2026-01-09 20:38:07]   ✗ error (sorries: 5 → 5)
+[2026-01-09 20:38:07]     ERROR - API key not set. Please set the ARISTOTLE_API_KEY environment variable or use --api-key.
+[2026-01-09 20:38:07] 
+--- Stage 0 Summary ---
+[2026-01-09 20:38:07]   [01] error: Well-formedness of 7-tuple ontology
+[2026-01-09 20:38:07] 
+Results saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/stage_0_results.json
+[2026-01-09 20:38:07] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_203805.log

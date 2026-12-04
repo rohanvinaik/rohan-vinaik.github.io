@@ -1,0 +1,110 @@
+# Hard Blockers (Auto-Triage)
+
+Generated: 2026-03-03T19:09:58
+
+## Hard / Non-trivial blockers
+- proof_02
+  - error: proof_02.lean:72:10: Invalid field `isCompact_of_isClosed`: The environment does not contain `Function.isCompact_of_isClosed`
+  - error: Lean exited with code 1
+  - error: build failed
+- proof_05
+  - error: proof_05.lean:261:6: Tactic `apply` failed: could not unify the conclusion of `Differentiable.add hE_diff`
+  - error: proof_05.lean:266:15: Function expected at
+  - error: proof_05.lean:266:4: `simp` made no progress
+  - error: proof_05.lean:271:6: Tactic `apply` failed: could not unify the conclusion of `Differentiable.add hE_diff`
+- proof_08
+  - error: proof_08.lean:139:2: Type mismatch
+  - error: Lean exited with code 1
+  - error: build failed
+- proof_10
+  - error: proof_10.lean:247:20: linarith failed to find a contradiction
+  - error: Lean exited with code 1
+  - error: build failed
+- proof_11
+  - error: proof_11.lean:243:4: Tactic `constructor` failed: target is not an inductive datatype
+  - error: Lean exited with code 1
+  - error: build failed
+- proof_12
+  - error: proof_12.lean:74:75: Application type mismatch: The argument
+  - error: proof_12.lean:84:46: Function expected at
+  - error: proof_12.lean:139:28: Function expected at
+  - error: proof_12.lean:156:29: Application type mismatch: The argument
+- proof_13
+  - error: Lean exited with code 1
+  - error: build failed
+- proof_16
+  - error: proof_16.lean:31:15: Type mismatch
+  - error: proof_16.lean:179:42: Application type mismatch: The argument
+  - error: proof_16.lean:191:22: Application type mismatch: The argument
+  - error: proof_16.lean:191:40: Application type mismatch: The argument
+- proof_17
+  - error: proof_17.lean:31:15: Type mismatch
+  - error: proof_17.lean:80:25: linarith failed to find a contradiction
+  - error: proof_17.lean:86:2: Tactic `apply` failed: could not unify the conclusion of `@convex_iInter`
+  - error: proof_17.lean:165:28: Application type mismatch: The argument
+- proof_18
+  - error: proof_18.lean:181:2: Type mismatch
+  - error: Lean exited with code 1
+  - error: build failed
+- proof_19
+  - error: proof_19.lean:208:2: linarith failed to find a contradiction
+  - error: Lean exited with code 1
+  - error: build failed
+- proof_20
+  - error: proof_20.lean:232:2: linarith failed to find a contradiction
+  - error: proof_20.lean:262:2: Type mismatch
+  - error: proof_20.lean:263:51: unsolved goals
+  - error: Lean exited with code 1
+- proof_21
+  - error: proof_21.lean:42:22: unsolved goals
+  - error: proof_21.lean:42:35: unsolved goals
+  - error: proof_21.lean:43:20: unsolved goals
+  - error: proof_21.lean:43:33: unsolved goals
+- proof_22
+  - error: proof_22.lean:141:16: unsolved goals
+  - error: proof_22.lean:142:16: unsolved goals
+  - error: proof_22.lean:144:16: unsolved goals
+  - error: proof_22.lean:145:16: unsolved goals
+- proof_23
+  - error: Lean exited with code 1
+  - error: build failed
+- proof_24
+  - error: proof_24.lean:187:10: typeclass instance problem is stuck, it is often due to metavariables
+  - error: Lean exited with code 1
+  - error: build failed
+- proof_25
+  - error: proof_25.lean:79:46: Type mismatch
+  - error: proof_25.lean:128:26: Type mismatch
+  - error: proof_25.lean:128:58: Type mismatch
+  - error: proof_25.lean:130:26: Type mismatch
+
+## Mechanical / fast-fix leftovers
+- proof_08
+  - error: proof_08.lean:211:10: Unknown identifier `instMeasurableSpaceULift`
+- proof_13
+  - error: proof_13.lean:134:18: Unknown constant `Real.exp_le_one_of_nonpos`
+  - error: proof_13.lean:135:12: No goals to be solved
+  - error: proof_13.lean:160:10: Unknown constant `Real.exp_le_one_of_nonpos`
+  - error: proof_13.lean:161:4: No goals to be solved
+- proof_17
+  - error: proof_17.lean:157:6: failed to synthesize
+  - error: proof_17.lean:164:17: failed to synthesize
+  - error: proof_17.lean:206:2: No goals to be solved
+  - error: proof_17.lean:221:2: No goals to be solved
+- proof_18
+  - error: proof_18.lean:34:4: No goals to be solved
+- proof_20
+  - error: proof_20.lean:264:2: No goals to be solved
+  - error: proof_20.lean:287:2: No goals to be solved
+  - error: proof_20.lean:310:2: No goals to be solved
+- proof_22
+  - error: proof_22.lean:35:3: failed to synthesize
+  - error: proof_22.lean:39:13: failed to synthesize
+  - error: proof_22.lean:40:28: failed to synthesize
+  - error: proof_22.lean:41:28: failed to synthesize
+- proof_23
+  - error: proof_23.lean:187:43: failed to synthesize
+- proof_24
+  - error: proof_24.lean:92:61: unexpected token '+'; expected ')', ',' or ':'
+  - error: proof_24.lean:110:47: unexpected token '+'; expected ')', ',' or ':'
+  - error: proof_24.lean:240:2: No goals to be solved

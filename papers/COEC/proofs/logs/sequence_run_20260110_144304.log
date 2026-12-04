@@ -1,0 +1,126 @@
+[2026-01-10 14:43:04] COEC Proof Runner started
+[2026-01-10 14:43:04] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_144304.log
+[2026-01-10 14:43:04] 
+============================================================
+[2026-01-10 14:43:04] SKIPPING COMPLETED PROOFS: 04
+[2026-01-10 14:43:04] RUNNING PROOF SEQUENCE: 02 → 03 → 05 → 06 → 07 → 08
+[2026-01-10 14:43:04] ============================================================
+
+[2026-01-10 14:43:04] 
+========================================
+[2026-01-10 14:43:04] [02] Fixed-point guarantee for constraint operators
+[2026-01-10 14:43:04] ========================================
+[2026-01-10 14:43:04] Running Aristotle on proof_02.lean
+[2026-01-10 14:43:04]   Sorries before: 4
+[2026-01-10 14:43:04]   Formal context: COEC_Shared.lean
+[2026-01-10 14:43:04]   Context: proof_02_context.md
+[2026-01-10 14:43:04]   Starting Aristotle...
+[2026-01-10 14:43:04]   ✗ error (sorries: 4 → 4)
+[2026-01-10 14:43:04]   Output preview: Traceback (most recent call last):
+  File "/Users/rohanvinaik/miniconda3/bin/aristotle", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/rohanvinaik/miniconda3/lib/python3.11/site-packages/aristotlelib/cli/controller.py", line 42, in main
+    return args.func(args)
+      ...
+[2026-01-10 14:43:04] 
+========================================
+[2026-01-10 14:43:04] [03] Lyapunov convergence for COEC systems
+[2026-01-10 14:43:04] ========================================
+[2026-01-10 14:43:04] Running Aristotle on proof_03.lean
+[2026-01-10 14:43:04]   Sorries before: 4
+[2026-01-10 14:43:04]   Formal context: COEC_Shared.lean
+[2026-01-10 14:43:04]   Context: proof_03_context.md
+[2026-01-10 14:43:04]   Starting Aristotle...
+[2026-01-10 14:43:04]   ✗ error (sorries: 4 → 4)
+[2026-01-10 14:43:04]   Output preview: Traceback (most recent call last):
+  File "/Users/rohanvinaik/miniconda3/bin/aristotle", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/rohanvinaik/miniconda3/lib/python3.11/site-packages/aristotlelib/cli/controller.py", line 42, in main
+    return args.func(args)
+      ...
+[2026-01-10 14:43:04] 
+========================================
+[2026-01-10 14:43:04] [05] Free energy equivalence to Active Inference
+[2026-01-10 14:43:04] ========================================
+[2026-01-10 14:43:04] Running Aristotle on proof_05.lean
+[2026-01-10 14:43:04]   Sorries before: 1
+[2026-01-10 14:43:04]   Formal context: COEC_Shared.lean
+[2026-01-10 14:43:04]   Context: proof_05_context.md
+[2026-01-10 14:43:04]   Starting Aristotle...
+[2026-01-10 14:43:05]   ✗ error (sorries: 1 → 1)
+[2026-01-10 14:43:05]   Output preview: Traceback (most recent call last):
+  File "/Users/rohanvinaik/miniconda3/bin/aristotle", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/rohanvinaik/miniconda3/lib/python3.11/site-packages/aristotlelib/cli/controller.py", line 42, in main
+    return args.func(args)
+      ...
+[2026-01-10 14:43:05] 
+========================================
+[2026-01-10 14:43:05] [06] Turing universality of COEC
+[2026-01-10 14:43:05] ========================================
+[2026-01-10 14:43:05] Running Aristotle on proof_06.lean
+[2026-01-10 14:43:05]   Sorries before: 4
+[2026-01-10 14:43:05]   Formal context: COEC_Shared.lean
+[2026-01-10 14:43:05]   Context: proof_06_context.md
+[2026-01-10 14:43:05]   Starting Aristotle...
+[2026-01-10 14:43:05]   ◐ partial (sorries: 4 → 1)
+[2026-01-10 14:43:05]   Output preview: Traceback (most recent call last):
+  File "/Users/rohanvinaik/miniconda3/bin/aristotle", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/rohanvinaik/miniconda3/lib/python3.11/site-packages/aristotlelib/cli/controller.py", line 42, in main
+    return args.func(args)
+      ...
+[2026-01-10 14:43:05] 
+========================================
+[2026-01-10 14:43:05] [07] Busy Beaver uncomputability bound
+[2026-01-10 14:43:05] ========================================
+[2026-01-10 14:43:05] Running Aristotle on proof_07.lean
+[2026-01-10 14:43:05]   Sorries before: 3
+[2026-01-10 14:43:05]   Formal context: COEC_Shared.lean
+[2026-01-10 14:43:05]   Context: proof_07_context.md
+[2026-01-10 14:43:05]   Starting Aristotle...
+[2026-01-10 14:43:05]   ✗ error (sorries: 3 → 4)
+[2026-01-10 14:43:05]   Output preview: Traceback (most recent call last):
+  File "/Users/rohanvinaik/miniconda3/bin/aristotle", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/rohanvinaik/miniconda3/lib/python3.11/site-packages/aristotlelib/cli/controller.py", line 42, in main
+    return args.func(args)
+      ...
+[2026-01-10 14:43:05] 
+========================================
+[2026-01-10 14:43:05] [08] Catalytic space compression theorem
+[2026-01-10 14:43:05] ========================================
+[2026-01-10 14:43:05] Running Aristotle on proof_08.lean
+[2026-01-10 14:43:05]   Sorries before: 2
+[2026-01-10 14:43:05]   Formal context: COEC_Shared.lean
+[2026-01-10 14:43:05]   Context: proof_08_context.md
+[2026-01-10 14:43:05]   Starting Aristotle...
+[2026-01-10 14:43:05]   ◐ partial (sorries: 2 → 1)
+[2026-01-10 14:43:05]   Output preview: Traceback (most recent call last):
+  File "/Users/rohanvinaik/miniconda3/bin/aristotle", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/rohanvinaik/miniconda3/lib/python3.11/site-packages/aristotlelib/cli/controller.py", line 42, in main
+    return args.func(args)
+      ...
+[2026-01-10 14:43:05] 
+============================================================
+[2026-01-10 14:43:05] SEQUENCE COMPLETE
+[2026-01-10 14:43:05] ============================================================
+[2026-01-10 14:43:05] Proven: 0/7, Partial: 2, Unchanged: 0
+[2026-01-10 14:43:05]   [02] ✗ error: Fixed-point guarantee for constraint ope
+Traceback (most recent call last):
+  File "/Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/run_stage.py", line 540, in <module>
+    main()
+  File "/Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/run_stage.py", line 498, in main
+    results = run_proof_sequence()
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/run_stage.py", line 313, in run_proof_sequence
+    r = results[pid]
+        ~~~~~~~^^^^^
+KeyError: 4

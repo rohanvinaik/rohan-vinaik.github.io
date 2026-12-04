@@ -1,0 +1,15 @@
+[2026-01-10 15:17:55] COEC Proof Runner started
+[2026-01-10 15:17:55] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_151755.log
+[2026-01-10 15:17:55] 
+============================================================
+[2026-01-10 15:17:55] RUNNING SINGLE PROOF: [02] Fixed-point guarantee for constraint operators
+[2026-01-10 15:17:55] ============================================================
+[2026-01-10 15:17:55] Running Aristotle on proof_02.lean
+[2026-01-10 15:17:55]   Sorries before: 4
+[2026-01-10 15:17:55]   Shared defs: COEC_Shared.lean
+[2026-01-10 15:17:55]   Context: proof_02_context.md
+[2026-01-10 15:17:55]   Starting Aristotle...
+[2026-01-10 19:56:19]   ◐ partial (sorries: 4 → 2)
+[2026-01-10 19:56:19] 
+Result saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/proof_02_result.json
+[2026-01-10 19:56:19] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_151755.log

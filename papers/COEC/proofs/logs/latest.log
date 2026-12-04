@@ -1,0 +1,1455 @@
+[2026-01-09 20:30:48] COEC Proof Runner started
+[2026-01-09 20:30:48] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_203048.log
+[2026-01-09 20:30:48] 
+=== COEC Proof Status ===
+
+[2026-01-09 20:30:48] Stage 0:
+[2026-01-09 20:30:48]   [01] ✓ PROVEN: Well-formedness of 7-tuple ontology
+[2026-01-09 20:30:48] 
+[2026-01-09 20:30:48] Stage 1:
+[2026-01-09 20:30:48]   [02] PENDING (3 sorries): Fixed-point guarantee for constraint operator
+[2026-01-09 20:30:48]   [04] ◐ PARTIAL (4→1): Information gain non-negativity under constra
+[2026-01-09 20:30:48] 
+[2026-01-09 20:30:48] Stage 2:
+[2026-01-09 20:30:48]   [03] ◐ PARTIAL (5→1): Lyapunov convergence for COEC systems
+[2026-01-09 20:30:48]   [05] ◐ PARTIAL (6→1): Free energy equivalence to Active Inference
+[2026-01-09 20:30:48] 
+[2026-01-09 20:30:48] Stage 3:
+[2026-01-09 20:30:48]   [06] ◐ PARTIAL (3→2): Turing universality of COEC
+[2026-01-09 20:30:48]   [07] ◐ PARTIAL (4→1): Busy Beaver uncomputability bound
+[2026-01-09 20:30:48]   [08] ◐ PARTIAL (5→1): Catalytic space compression theorem
+[2026-01-09 20:30:48] 
+[2026-01-09 20:30:48] Stage 4:
+[2026-01-09 20:30:48]   [09] PENDING (0 sorries): Sheaf cohomology gluing for global consistenc
+[2026-01-09 20:30:48]   [10] PENDING (6 sorries): Persistent homology stability
+[2026-01-09 20:30:48]   [11] PENDING (5 sorries): Johnson-Lindenstrauss hypervector bounds
+[2026-01-09 20:30:48]   [14] PENDING (5 sorries): Polyak-Lojasiewicz convergence rate
+[2026-01-09 20:30:48]   [15] PENDING (5 sorries): Categorical product preserves complexity
+[2026-01-09 20:30:48] 
+[2026-01-09 20:30:48] Stage 5:
+[2026-01-09 20:30:48]   [12] PENDING (0 sorries): Proof-of-Constraint ledger security
+[2026-01-09 20:30:48]   [13] PENDING (1 sorries): Runtime drift audit via concentration
+[2026-01-09 20:30:48] 
+[2026-01-09 20:30:48] Stage 6:
+[2026-01-09 20:30:48]   [16] PENDING (2 sorries): COEC to SAT polynomial reduction
+[2026-01-09 20:30:48]   [17] PENDING (0 sorries): Convex COEC tractability
+[2026-01-09 20:30:48] 
+[2026-01-09 20:30:48] Stage 7:
+[2026-01-09 20:30:48]   [18] PENDING (3 sorries): Quantum COEC Grover speedup
+[2026-01-09 20:30:48]   [19] PENDING (9 sorries): Landauer bound for COEC transitions
+[2026-01-09 20:30:48] 
+[2026-01-09 20:30:48] Stage 8:
+[2026-01-09 20:30:48]   [21] PENDING (12 sorries): Homotopy lifting for constraint robustness
+[2026-01-09 20:30:48]   [22] PENDING (8 sorries): Hypervector error-correcting capacity
+[2026-01-09 20:30:48]   [23] PENDING (6 sorries): Distributed COEC fixed-point consensus
+[2026-01-09 20:30:48] 
+[2026-01-09 20:30:48] Stage 9:
+[2026-01-09 20:30:48]   [20] PENDING (8 sorries): Sheafified Active Inference equivalence
+[2026-01-09 20:30:48]   [24] PENDING (7 sorries): Probabilistic completeness of COEC search
+[2026-01-09 20:30:48]   [25] PENDING (6 sorries): Index theorem for COEC manifolds
+[2026-01-09 20:30:48] 
+[2026-01-09 20:32:52] COEC Proof Runner started
+[2026-01-09 20:32:52] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_203252.log
+[2026-01-09 20:32:52] 
+============================================================
+[2026-01-09 20:32:52] STAGE 0: Proofs [1]
+[2026-01-09 20:32:52] ============================================================
+[2026-01-09 20:32:52] 
+[01] Well-formedness of 7-tuple ontology
+[2026-01-09 20:32:52]   Running Aristotle on proof_01.lean (sorries: 5)...
+[2026-01-09 20:32:53]   ✓ proven (sorries: 5 → 0)
+[2026-01-09 20:32:53] 
+--- Stage 0 Summary ---
+[2026-01-09 20:32:53]   [01] proven: Well-formedness of 7-tuple ontology
+[2026-01-09 20:32:53] 
+Results saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/stage_0_results.json
+[2026-01-09 20:32:53] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_203252.log
+[2026-01-09 20:33:52] COEC Proof Runner started
+[2026-01-09 20:33:52] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_203352.log
+[2026-01-09 20:33:52] 
+============================================================
+[2026-01-09 20:33:52] STAGE 0: Proofs [1]
+[2026-01-09 20:33:52] ============================================================
+[2026-01-09 20:33:52] 
+[01] Well-formedness of 7-tuple ontology
+[2026-01-09 20:33:52]   Running Aristotle on proof_01.lean (sorries: 5)...
+[2026-01-09 20:33:53]   ✗ error (sorries: 5 → 5)
+[2026-01-09 20:33:53]     INFO - Validating input...
+[2026-01-09 20:33:53]     INFO - Input Validated.
+[2026-01-09 20:33:53]     INFO - Creating project...
+[2026-01-09 20:33:53]     Traceback (most recent call last):
+[2026-01-09 20:33:53]       File "/Users/rohanvinaik/miniconda3/lib/python3.11/site-packages/aristotlelib/api_request.py", line 114, in _make_request
+[2026-01-09 20:33:53] 
+--- Stage 0 Summary ---
+[2026-01-09 20:33:53]   [01] error: Well-formedness of 7-tuple ontology
+[2026-01-09 20:33:53] 
+Results saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/stage_0_results.json
+[2026-01-09 20:33:53] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_203352.log
+[2026-01-09 20:37:03] COEC Proof Runner started
+[2026-01-09 20:37:04] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_203703.log
+[2026-01-09 20:37:04] 
+============================================================
+[2026-01-09 20:37:04] STAGE 0: Proofs [1]
+[2026-01-09 20:37:04] ============================================================
+[2026-01-09 20:37:04] 
+[01] Well-formedness of 7-tuple ontology
+[2026-01-09 20:37:04]   Running Aristotle on proof_01.lean (sorries: 5)...
+[2026-01-09 20:37:04]   ✗ error (sorries: 5 → 5)
+[2026-01-09 20:37:04]     Aristotle CLI not found
+[2026-01-09 20:37:04] 
+--- Stage 0 Summary ---
+[2026-01-09 20:37:04]   [01] error: Well-formedness of 7-tuple ontology
+[2026-01-09 20:37:04] 
+Results saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/stage_0_results.json
+[2026-01-09 20:37:04] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_203703.log
+[2026-01-09 20:38:05] COEC Proof Runner started
+[2026-01-09 20:38:05] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_203805.log
+[2026-01-09 20:38:05] 
+============================================================
+[2026-01-09 20:38:05] STAGE 0: Proofs [1]
+[2026-01-09 20:38:05] ============================================================
+[2026-01-09 20:38:05] 
+[01] Well-formedness of 7-tuple ontology
+[2026-01-09 20:38:05]   Running Aristotle on proof_01.lean (sorries: 5)...
+[2026-01-09 20:38:07]   ✗ error (sorries: 5 → 5)
+[2026-01-09 20:38:07]     ERROR - API key not set. Please set the ARISTOTLE_API_KEY environment variable or use --api-key.
+[2026-01-09 20:38:07] 
+--- Stage 0 Summary ---
+[2026-01-09 20:38:07]   [01] error: Well-formedness of 7-tuple ontology
+[2026-01-09 20:38:07] 
+Results saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/stage_0_results.json
+[2026-01-09 20:38:07] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_203805.log
+[2026-01-09 20:39:18] COEC Proof Runner started
+[2026-01-09 20:39:18] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_203918.log
+[2026-01-09 20:39:18] 
+============================================================
+[2026-01-09 20:39:18] STAGE 0: Proofs [1]
+[2026-01-09 20:39:18] ============================================================
+[2026-01-09 20:39:18] 
+[01] Well-formedness of 7-tuple ontology
+[2026-01-09 20:39:18]   Running Aristotle on proof_01.lean (sorries: 5)...
+[2026-01-09 20:46:56]   ○ unchanged (sorries: 5 → 5)
+[2026-01-09 20:46:56] 
+--- Stage 0 Summary ---
+[2026-01-09 20:46:56]   [01] unchanged: Well-formedness of 7-tuple ontology
+[2026-01-09 20:46:56] 
+Results saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/stage_0_results.json
+[2026-01-09 20:46:56] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_203918.log
+[2026-01-09 20:47:56] COEC Proof Runner started
+[2026-01-09 20:47:56] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_204756.log
+[2026-01-09 20:47:56] 
+============================================================
+[2026-01-09 20:47:56] STAGE 0: Proofs [1]
+[2026-01-09 20:47:56] ============================================================
+[2026-01-09 20:47:56] 
+[01] Well-formedness of 7-tuple ontology
+[2026-01-09 20:47:56]   Running Aristotle on proof_01.lean (sorries: 3)...
+[2026-01-09 20:49:59]   ○ unchanged (sorries: 3 → 3)
+[2026-01-09 20:49:59] 
+--- Stage 0 Summary ---
+[2026-01-09 20:49:59]   [01] unchanged: Well-formedness of 7-tuple ontology
+[2026-01-09 20:49:59] 
+Results saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/stage_0_results.json
+[2026-01-09 20:49:59] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_204756.log
+[2026-01-09 21:29:28] COEC Proof Runner started
+[2026-01-09 21:29:28] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_212928.log
+[2026-01-09 21:29:28] 
+============================================================
+[2026-01-09 21:29:28] STAGE 0: Proofs [1]
+[2026-01-09 21:29:28] ============================================================
+[2026-01-09 21:29:28] 
+[01] Well-formedness of 7-tuple ontology
+[2026-01-09 21:29:28]   Running Aristotle on proof_01.lean (sorries: 1)...
+[2026-01-09 21:36:37]   ✓ proven (sorries: 1 → 0)
+[2026-01-09 21:36:37] 
+--- Stage 0 Summary ---
+[2026-01-09 21:36:37]   [01] proven: Well-formedness of 7-tuple ontology
+[2026-01-09 21:36:37] 
+Results saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/stage_0_results.json
+[2026-01-09 21:36:37] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_212928.log
+[2026-01-09 21:37:37] COEC Proof Runner started
+[2026-01-09 21:37:37] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_213737.log
+[2026-01-09 21:37:37] 
+============================================================
+[2026-01-09 21:37:37] STAGE 1: Proofs [2, 4]
+[2026-01-09 21:37:37] ============================================================
+[2026-01-09 21:37:37] 
+[02] Fixed-point guarantee for constraint operators
+[2026-01-09 21:37:37]   Running Aristotle on proof_02.lean (sorries: 3)...
+[2026-01-09 22:37:48]   ○ unchanged (sorries: 3 → 3)
+[2026-01-09 22:37:48] 
+[04] Information gain non-negativity under constraints
+[2026-01-09 22:37:48]   Running Aristotle on proof_04.lean (sorries: 4)...
+[2026-01-09 22:42:03] COEC Proof Runner started
+[2026-01-09 22:42:03] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_224203.log
+[2026-01-09 22:42:03] 
+=== COEC Proof Status ===
+
+[2026-01-09 22:42:03] Stage 0:
+[2026-01-09 22:42:03]   [01] ✓ PROVEN: Well-formedness of 7-tuple ontology
+[2026-01-09 22:42:03] 
+[2026-01-09 22:42:03] Stage 1:
+[2026-01-09 22:42:03]   [02] PENDING (3 sorries): Fixed-point guarantee for constraint ope [deps: [1]]
+[2026-01-09 22:42:03]   [04] PENDING (4 sorries): Information gain non-negativity under co [deps: [1]]
+[2026-01-09 22:42:03] 
+[2026-01-09 22:42:03] Stage 2:
+[2026-01-09 22:42:03]   [03] PENDING (5 sorries): Lyapunov convergence for COEC systems [deps: [1]]
+[2026-01-09 22:42:03]   [05] PENDING (6 sorries): Free energy equivalence to Active Infere [deps: [1, 3]]
+[2026-01-09 22:42:03] 
+[2026-01-09 22:42:03] Stage 3:
+[2026-01-09 22:42:03]   [06] PENDING (3 sorries): Turing universality of COEC [deps: [1, 2]]
+[2026-01-09 22:42:03]   [07] PENDING (4 sorries): Busy Beaver uncomputability bound [deps: [6]]
+[2026-01-09 22:42:03]   [08] PENDING (5 sorries): Catalytic space compression theorem [deps: [6]]
+[2026-01-09 22:42:03] 
+[2026-01-09 22:42:03] Stage 4:
+[2026-01-09 22:42:03]   [09] PENDING (0 sorries): Sheaf cohomology gluing for global consi [deps: [1, 2]]
+[2026-01-09 22:42:03]   [10] PENDING (6 sorries): Persistent homology stability [deps: [1]]
+[2026-01-09 22:42:03]   [11] PENDING (5 sorries): Johnson-Lindenstrauss hypervector bounds [deps: [1]]
+[2026-01-09 22:42:03]   [14] PENDING (5 sorries): Polyak-Lojasiewicz convergence rate [deps: [3]]
+[2026-01-09 22:42:03]   [15] PENDING (5 sorries): Categorical product preserves complexity [deps: [6]]
+[2026-01-09 22:42:03] 
+[2026-01-09 22:42:03] Stage 5:
+[2026-01-09 22:42:03]   [12] PENDING (0 sorries): Proof-of-Constraint ledger security [deps: [2, 9]]
+[2026-01-09 22:42:03]   [13] PENDING (1 sorries): Runtime drift audit via concentration [deps: [1, 4]]
+[2026-01-09 22:42:03] 
+[2026-01-09 22:42:03] Stage 6:
+[2026-01-09 22:42:03]   [16] PENDING (2 sorries): COEC to SAT polynomial reduction [deps: [6]]
+[2026-01-09 22:42:03]   [17] PENDING (0 sorries): Convex COEC tractability [deps: [2, 3]]
+[2026-01-09 22:42:03] 
+[2026-01-09 22:42:03] Stage 7:
+[2026-01-09 22:42:03]   [18] PENDING (3 sorries): Quantum COEC Grover speedup [deps: [6]]
+[2026-01-09 22:42:03]   [19] PENDING (9 sorries): Landauer bound for COEC transitions [deps: [4, 6]]
+[2026-01-09 22:42:03] 
+[2026-01-09 22:42:03] Stage 8:
+[2026-01-09 22:42:03]   [21] PENDING (12 sorries): Homotopy lifting for constraint robustne [deps: [9, 10]]
+[2026-01-09 22:42:03]   [22] PENDING (8 sorries): Hypervector error-correcting capacity [deps: [11]]
+[2026-01-09 22:42:03]   [23] PENDING (6 sorries): Distributed COEC fixed-point consensus [deps: [2, 9]]
+[2026-01-09 22:42:03] 
+[2026-01-09 22:42:03] Stage 9:
+[2026-01-09 22:42:03]   [20] PENDING (8 sorries): Sheafified Active Inference equivalence [deps: [5, 9]]
+[2026-01-09 22:42:03]   [24] PENDING (7 sorries): Probabilistic completeness of COEC searc [deps: [2, 4, 6]]
+[2026-01-09 22:42:03]   [25] PENDING (6 sorries): Index theorem for COEC manifolds [deps: [3, 9, 10]]
+[2026-01-09 22:42:03] 
+[2026-01-09 22:43:48]   ○ unchanged (sorries: 4 → 4)
+[2026-01-09 22:43:48] 
+--- Stage 1 Summary ---
+[2026-01-09 22:43:48]   [02] unchanged: Fixed-point guarantee for constraint ope
+[2026-01-09 22:43:48]   [04] unchanged: Information gain non-negativity under co
+[2026-01-09 22:43:48] 
+Results saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/stage_1_results.json
+[2026-01-09 22:43:48] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_213737.log
+[2026-01-09 22:43:59] COEC Proof Runner started
+[2026-01-09 22:43:59] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_224359.log
+[2026-01-09 22:43:59] 
+============================================================
+[2026-01-09 22:43:59] STAGE 0: Proofs [1]
+[2026-01-09 22:43:59] ============================================================
+[2026-01-09 22:43:59] Available as context: ['proof_01_aristotle']
+[2026-01-09 22:43:59] 
+[01] Well-formedness of 7-tuple ontology
+[2026-01-09 22:43:59]   Running Aristotle on proof_01.lean (sorries: 1)...
+[2026-01-09 22:43:59]     Context: coec-proofs-roadmap.md, coec-mathematical-foundations.md
+[2026-01-09 22:50:37]   ✓ proven (sorries: 1 → 0)
+[2026-01-09 22:50:37] 
+--- Stage 0 Summary ---
+[2026-01-09 22:50:37]   Proven: 1, Partial: 0, Total: 1
+[2026-01-09 22:50:37]   [01] proven: Well-formedness of 7-tuple ontology
+[2026-01-09 22:50:37] 
+Results saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/stage_0_results.json
+[2026-01-09 22:50:37] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_224359.log
+[2026-01-09 22:50:55] COEC Proof Runner started
+[2026-01-09 22:50:55] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_225055.log
+[2026-01-09 22:50:55] 
+============================================================
+[2026-01-09 22:50:55] STAGE 1: Proofs [2, 4]
+[2026-01-09 22:50:55] ============================================================
+[2026-01-09 22:50:55] Available as context: ['proof_01_aristotle']
+[2026-01-09 22:50:55] 
+[02] Fixed-point guarantee for constraint operators
+[2026-01-09 22:50:55]      Dependencies: [1]
+[2026-01-09 22:50:55]   Running Aristotle on proof_02.lean (sorries: 3)...
+[2026-01-09 22:50:55]     Context: coec-proofs-roadmap.md, coec-mathematical-foundations.md, proof_01_aristotle.lean
+[2026-01-10 01:42:39]   ○ unchanged (sorries: 3 → 3)
+[2026-01-10 01:42:39] 
+[04] Information gain non-negativity under constraints
+[2026-01-10 01:42:39]      Dependencies: [1]
+[2026-01-10 01:42:39]   Running Aristotle on proof_04.lean (sorries: 4)...
+[2026-01-10 01:42:39]     Context: coec-proofs-roadmap.md, coec-mathematical-foundations.md, proof_01_aristotle.lean
+[2026-01-10 01:42:49] COEC Proof Runner started
+[2026-01-10 01:42:49] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_014249.log
+[2026-01-10 01:42:49] 
+============================================================
+[2026-01-10 01:42:49] RUNNING PROOF SEQUENCE: 02 → 04 → 03 → 05 → 06 → 07 → 08
+[2026-01-10 01:42:49] ============================================================
+
+[2026-01-10 01:42:49] 
+========================================
+[2026-01-10 01:42:49] [02] Fixed-point guarantee for constraint operators
+[2026-01-10 01:42:49] ========================================
+[2026-01-10 01:42:49] Running Aristotle on proof_02.lean
+[2026-01-10 01:42:49]   Sorries before: 3
+[2026-01-10 01:42:49]   Context: proof_02_context.md
+[2026-01-10 01:42:49]   Starting Aristotle...
+[2026-01-10 01:50:10] COEC Proof Runner started
+[2026-01-10 01:50:10] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_015010.log
+[2026-01-10 01:50:10] 
+============================================================
+[2026-01-10 01:50:10] RUNNING PROOF SEQUENCE: 02 → 04 → 03 → 05 → 06 → 07 → 08
+[2026-01-10 01:50:10] ============================================================
+
+[2026-01-10 01:50:10] 
+========================================
+[2026-01-10 01:50:10] [02] Fixed-point guarantee for constraint operators
+[2026-01-10 01:50:10] ========================================
+[2026-01-10 01:50:10] Running Aristotle on proof_02.lean
+[2026-01-10 01:50:10]   Sorries before: 3
+[2026-01-10 01:50:10]   Context: proof_02_context.md
+[2026-01-10 01:50:10]   Starting Aristotle...
+[2026-01-10 03:53:03] COEC Proof Runner started
+[2026-01-10 03:53:03] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_035303.log
+[2026-01-10 03:53:03] 
+============================================================
+[2026-01-10 03:53:03] RUNNING PROOF SEQUENCE: 02 → 04 → 03 → 05 → 06 → 07 → 08
+[2026-01-10 03:53:03] ============================================================
+
+[2026-01-10 03:53:03] 
+========================================
+[2026-01-10 03:53:03] [02] Fixed-point guarantee for constraint operators
+[2026-01-10 03:53:03] ========================================
+[2026-01-10 03:53:03] Running Aristotle on proof_02.lean
+[2026-01-10 03:53:03]   Sorries before: 3
+[2026-01-10 03:53:03]   Context: proof_02_context.md
+[2026-01-10 03:53:03]   Starting Aristotle...
+[2026-01-10 08:23:16]   ◐ partial (sorries: 3 → 1)
+[2026-01-10 08:23:16]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 940d3e1b-41e8-4a78-8637-bd3875c75d69
+INFO - Adding context files to project...
+INFO - 1 of 1 context files uploaded
+INFO - Added 1 context files to project
+INFO - Project 940d3e1b-41e8-4a78-8637-bd38...
+[2026-01-10 08:23:16] 
+========================================
+[2026-01-10 08:23:16] [04] Information gain non-negativity under constraints
+[2026-01-10 08:23:16] ========================================
+[2026-01-10 08:23:16] Running Aristotle on proof_04.lean
+[2026-01-10 08:23:16]   Sorries before: 4
+[2026-01-10 08:23:16]   Context: proof_04_context.md
+[2026-01-10 08:23:16]   Starting Aristotle...
+[2026-01-10 08:57:46]   ✓ proven (sorries: 4 → 0)
+[2026-01-10 08:57:46] 
+========================================
+[2026-01-10 08:57:46] [03] Lyapunov convergence for COEC systems
+[2026-01-10 08:57:46] ========================================
+[2026-01-10 08:57:46] Running Aristotle on proof_03.lean
+[2026-01-10 08:57:46]   Sorries before: 5
+[2026-01-10 08:57:46]   Context: proof_03_context.md
+[2026-01-10 08:57:46]   Starting Aristotle...
+[2026-01-10 09:23:10]   ◐ partial (sorries: 5 → 3)
+[2026-01-10 09:23:10]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 16740e59-92b3-4a9b-ab52-c8e1fe2d6c75
+INFO - Adding context files to project...
+INFO - 1 of 1 context files uploaded
+INFO - Added 1 context files to project
+INFO - Project 16740e59-92b3-4a9b-ab52-c8e1...
+[2026-01-10 09:23:10] 
+========================================
+[2026-01-10 09:23:10] [05] Free energy equivalence to Active Inference
+[2026-01-10 09:23:10] ========================================
+[2026-01-10 09:23:10] Running Aristotle on proof_05.lean
+[2026-01-10 09:23:10]   Sorries before: 6
+[2026-01-10 09:23:10]   Context: proof_05_context.md
+[2026-01-10 09:23:10]   Starting Aristotle...
+[2026-01-10 09:38:55]   ◐ partial (sorries: 6 → 2)
+[2026-01-10 09:38:55]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project df4fd5fd-64b8-4d08-9c9d-bef165a61a9d
+INFO - Adding context files to project...
+INFO - 1 of 1 context files uploaded
+INFO - Added 1 context files to project
+INFO - Project df4fd5fd-64b8-4d08-9c9d-bef1...
+[2026-01-10 09:38:55] 
+========================================
+[2026-01-10 09:38:55] [06] Turing universality of COEC
+[2026-01-10 09:38:55] ========================================
+[2026-01-10 09:38:55] Running Aristotle on proof_06.lean
+[2026-01-10 09:38:55]   Sorries before: 3
+[2026-01-10 09:38:55]   Context: proof_06_context.md
+[2026-01-10 09:38:55]   Starting Aristotle...
+[2026-01-10 09:57:12]   ◐ partial (sorries: 3 → 1)
+[2026-01-10 09:57:12]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 3a38ba34-293f-41ff-a313-f299fe49b400
+INFO - Adding context files to project...
+INFO - 1 of 1 context files uploaded
+INFO - Added 1 context files to project
+INFO - Project 3a38ba34-293f-41ff-a313-f299...
+[2026-01-10 09:57:12] 
+========================================
+[2026-01-10 09:57:12] [07] Busy Beaver uncomputability bound
+[2026-01-10 09:57:12] ========================================
+[2026-01-10 09:57:12] Running Aristotle on proof_07.lean
+[2026-01-10 09:57:12]   Sorries before: 4
+[2026-01-10 09:57:12]   Context: proof_07_context.md
+[2026-01-10 09:57:12]   Starting Aristotle...
+[2026-01-10 09:59:17]   ○ unchanged (sorries: 4 → 4)
+[2026-01-10 09:59:17]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 7f2a5a5e-44c5-433d-ad9e-00312b9b5c0b
+INFO - Adding context files to project...
+INFO - 1 of 1 context files uploaded
+INFO - Added 1 context files to project
+INFO - Project 7f2a5a5e-44c5-433d-ad9e-0031...
+[2026-01-10 09:59:17] 
+========================================
+[2026-01-10 09:59:17] [08] Catalytic space compression theorem
+[2026-01-10 09:59:17] ========================================
+[2026-01-10 09:59:17] Running Aristotle on proof_08.lean
+[2026-01-10 09:59:17]   Sorries before: 5
+[2026-01-10 09:59:17]   Context: proof_08_context.md
+[2026-01-10 09:59:17]   Starting Aristotle...
+[2026-01-10 10:29:43]   ◐ partial (sorries: 5 → 1)
+[2026-01-10 10:29:43]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 7a00577a-b778-477e-9dae-665af7c7904c
+INFO - Adding context files to project...
+INFO - 1 of 1 context files uploaded
+INFO - Added 1 context files to project
+INFO - Project 7a00577a-b778-477e-9dae-665a...
+[2026-01-10 10:29:43] 
+============================================================
+[2026-01-10 10:29:43] SEQUENCE COMPLETE
+[2026-01-10 10:29:43] ============================================================
+[2026-01-10 10:29:43] Proven: 1/7, Partial: 5, Unchanged: 1
+[2026-01-10 10:29:43]   [02] ◐ partial: Fixed-point guarantee for constraint ope
+[2026-01-10 10:29:43]   [04] ✓ proven: Information gain non-negativity under co
+[2026-01-10 10:29:43]   [03] ◐ partial: Lyapunov convergence for COEC systems
+[2026-01-10 10:29:43]   [05] ◐ partial: Free energy equivalence to Active Infere
+[2026-01-10 10:29:43]   [06] ◐ partial: Turing universality of COEC
+[2026-01-10 10:29:43]   [07] ○ unchanged: Busy Beaver uncomputability bound
+[2026-01-10 10:29:43]   [08] ◐ partial: Catalytic space compression theorem
+[2026-01-10 10:29:43] 
+Results saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/sequence_results.json
+[2026-01-10 10:29:43] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_035303.log
+[2026-01-10 10:53:56] COEC Proof Runner started
+[2026-01-10 10:53:56] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_105356.log
+[2026-01-10 10:53:56] 
+=== COEC Proof Status ===
+
+[2026-01-10 10:53:56] Stage 0:
+[2026-01-10 10:53:56]   [01] ✓ PROVEN: Well-formedness of 7-tuple ontology
+[2026-01-10 10:53:56] 
+[2026-01-10 10:53:56] Stage 1:
+[2026-01-10 10:53:56]   [02] ◐ PARTIAL (4→1): Fixed-point guarantee for constraint ope [deps: [1]]
+[2026-01-10 10:53:56]   [04] ✓ PROVEN: Information gain non-negativity under co [deps: [1]]
+[2026-01-10 10:53:56] 
+[2026-01-10 10:53:56] Stage 2:
+[2026-01-10 10:53:56]   [03] ◐ PARTIAL (4→3): Lyapunov convergence for COEC systems [deps: [1]]
+[2026-01-10 10:53:56]   [05] ○ ATTEMPTED (1→2): Free energy equivalence to Active Infere [deps: [1, 3]]
+[2026-01-10 10:53:56] 
+[2026-01-10 10:53:56] Stage 3:
+[2026-01-10 10:53:56]   [06] ◐ PARTIAL (4→1): Turing universality of COEC [deps: [1, 2]]
+[2026-01-10 10:53:56]   [07] ○ ATTEMPTED (3→4): Busy Beaver uncomputability bound [deps: [6]]
+[2026-01-10 10:53:56]   [08] ◐ PARTIAL (2→1): Catalytic space compression theorem [deps: [6]]
+[2026-01-10 10:53:56] 
+[2026-01-10 10:53:56] Stage 4:
+[2026-01-10 10:53:56]   [09] PENDING (0 sorries): Sheaf cohomology gluing for global consi [deps: [1, 2]]
+[2026-01-10 10:53:56]   [10] PENDING (6 sorries): Persistent homology stability [deps: [1]]
+[2026-01-10 10:53:56]   [11] PENDING (5 sorries): Johnson-Lindenstrauss hypervector bounds [deps: [1]]
+[2026-01-10 10:53:56]   [14] PENDING (5 sorries): Polyak-Lojasiewicz convergence rate [deps: [3]]
+[2026-01-10 10:53:56]   [15] PENDING (5 sorries): Categorical product preserves complexity [deps: [6]]
+[2026-01-10 10:53:56] 
+[2026-01-10 10:53:56] Stage 5:
+[2026-01-10 10:53:56]   [12] PENDING (0 sorries): Proof-of-Constraint ledger security [deps: [2, 9]]
+[2026-01-10 10:53:56]   [13] PENDING (1 sorries): Runtime drift audit via concentration [deps: [1, 4]]
+[2026-01-10 10:53:56] 
+[2026-01-10 10:53:56] Stage 6:
+[2026-01-10 10:53:56]   [16] PENDING (2 sorries): COEC to SAT polynomial reduction [deps: [6]]
+[2026-01-10 10:53:56]   [17] PENDING (0 sorries): Convex COEC tractability [deps: [2, 3]]
+[2026-01-10 10:53:56] 
+[2026-01-10 10:53:56] Stage 7:
+[2026-01-10 10:53:56]   [18] PENDING (3 sorries): Quantum COEC Grover speedup [deps: [6]]
+[2026-01-10 10:53:56]   [19] PENDING (9 sorries): Landauer bound for COEC transitions [deps: [4, 6]]
+[2026-01-10 10:53:56] 
+[2026-01-10 10:53:56] Stage 8:
+[2026-01-10 10:53:56]   [21] PENDING (12 sorries): Homotopy lifting for constraint robustne [deps: [9, 10]]
+[2026-01-10 10:53:56]   [22] PENDING (8 sorries): Hypervector error-correcting capacity [deps: [11]]
+[2026-01-10 10:53:56]   [23] PENDING (6 sorries): Distributed COEC fixed-point consensus [deps: [2, 9]]
+[2026-01-10 10:53:56] 
+[2026-01-10 10:53:56] Stage 9:
+[2026-01-10 10:53:56]   [20] PENDING (8 sorries): Sheafified Active Inference equivalence [deps: [5, 9]]
+[2026-01-10 10:53:56]   [24] PENDING (7 sorries): Probabilistic completeness of COEC searc [deps: [2, 4, 6]]
+[2026-01-10 10:53:56]   [25] PENDING (6 sorries): Index theorem for COEC manifolds [deps: [3, 9, 10]]
+[2026-01-10 10:53:56] 
+[2026-01-10 10:54:20] COEC Proof Runner started
+[2026-01-10 10:54:20] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_105420.log
+[2026-01-10 10:54:20] 
+============================================================
+[2026-01-10 10:54:20] SKIPPING COMPLETED PROOFS: 04
+[2026-01-10 10:54:20] RUNNING PROOF SEQUENCE: 02 → 03 → 05 → 06 → 07 → 08
+[2026-01-10 10:54:20] ============================================================
+
+[2026-01-10 10:54:20] 
+========================================
+[2026-01-10 10:54:20] [02] Fixed-point guarantee for constraint operators
+[2026-01-10 10:54:20] ========================================
+[2026-01-10 10:54:20] Running Aristotle on proof_02.lean
+[2026-01-10 10:54:20]   Sorries before: 4
+[2026-01-10 10:54:20]   Shared defs: COEC_Shared.lean
+[2026-01-10 10:54:20]   Context: proof_02_context.md
+[2026-01-10 10:54:20]   Starting Aristotle...
+[2026-01-10 10:58:26]   ○ unchanged (sorries: 4 → 4)
+[2026-01-10 10:58:26]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project e4e4d282-4729-4253-9122-afc444821c79
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project e4e4d282-4729-4253-9122-afc4...
+[2026-01-10 10:58:26] 
+========================================
+[2026-01-10 10:58:26] [03] Lyapunov convergence for COEC systems
+[2026-01-10 10:58:26] ========================================
+[2026-01-10 10:58:26] Running Aristotle on proof_03.lean
+[2026-01-10 10:58:26]   Sorries before: 4
+[2026-01-10 10:58:26]   Shared defs: COEC_Shared.lean
+[2026-01-10 10:58:26]   Context: proof_03_context.md
+[2026-01-10 10:58:26]   Starting Aristotle...
+[2026-01-10 11:00:35] COEC Proof Runner started
+[2026-01-10 11:00:35] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_110035.log
+[2026-01-10 11:00:35] 
+============================================================
+[2026-01-10 11:00:35] SKIPPING COMPLETED PROOFS: 04
+[2026-01-10 11:00:35] RUNNING PROOF SEQUENCE: 02 → 03 → 05 → 06 → 07 → 08
+[2026-01-10 11:00:35] ============================================================
+
+[2026-01-10 11:00:35] 
+========================================
+[2026-01-10 11:00:35] [02] Fixed-point guarantee for constraint operators
+[2026-01-10 11:00:35] ========================================
+[2026-01-10 11:00:35] Running Aristotle on proof_02.lean
+[2026-01-10 11:00:35]   Sorries before: 4
+[2026-01-10 11:00:35]   Shared defs: COEC_Shared.lean
+[2026-01-10 11:00:35]   Context: proof_02_context.md
+[2026-01-10 11:00:35]   Starting Aristotle...
+[2026-01-10 14:25:13]   ○ unchanged (sorries: 4 → 4)
+[2026-01-10 14:25:13]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 4e8c0a84-1536-434d-bd0b-fafd5bd55c9d
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 4e8c0a84-1536-434d-bd0b-fafd...
+[2026-01-10 14:25:13] 
+========================================
+[2026-01-10 14:25:13] [03] Lyapunov convergence for COEC systems
+[2026-01-10 14:25:13] ========================================
+[2026-01-10 14:25:13] Running Aristotle on proof_03.lean
+[2026-01-10 14:25:13]   Sorries before: 4
+[2026-01-10 14:25:13]   Shared defs: COEC_Shared.lean
+[2026-01-10 14:25:13]   Context: proof_03_context.md
+[2026-01-10 14:25:13]   Starting Aristotle...
+[2026-01-10 14:32:24]   ○ unchanged (sorries: 4 → 4)
+[2026-01-10 14:32:24]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project bb484d70-1303-4887-a495-4dd1488b232e
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project bb484d70-1303-4887-a495-4dd1...
+[2026-01-10 14:32:24] 
+========================================
+[2026-01-10 14:32:24] [05] Free energy equivalence to Active Inference
+[2026-01-10 14:32:24] ========================================
+[2026-01-10 14:32:24] Running Aristotle on proof_05.lean
+[2026-01-10 14:32:24]   Sorries before: 1
+[2026-01-10 14:32:24]   Shared defs: COEC_Shared.lean
+[2026-01-10 14:32:24]   Context: proof_05_context.md
+[2026-01-10 14:32:24]   Starting Aristotle...
+[2026-01-10 14:34:29]   ○ unchanged (sorries: 1 → 1)
+[2026-01-10 14:34:29]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project ec53a49f-6b57-49f8-acc9-6924db9a82e5
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project ec53a49f-6b57-49f8-acc9-6924...
+[2026-01-10 14:34:29] 
+========================================
+[2026-01-10 14:34:29] [06] Turing universality of COEC
+[2026-01-10 14:34:29] ========================================
+[2026-01-10 14:34:29] Running Aristotle on proof_06.lean
+[2026-01-10 14:34:29]   Sorries before: 4
+[2026-01-10 14:34:29]   Shared defs: COEC_Shared.lean
+[2026-01-10 14:34:29]   Context: proof_06_context.md
+[2026-01-10 14:34:29]   Starting Aristotle...
+[2026-01-10 14:35:02]   ◐ partial (sorries: 4 → 1)
+[2026-01-10 14:35:02]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 562be95a-f7dc-4a3e-bba4-e31da9c6611b
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 562be95a-f7dc-4a3e-bba4-e31d...
+[2026-01-10 14:35:02] 
+========================================
+[2026-01-10 14:35:02] [07] Busy Beaver uncomputability bound
+[2026-01-10 14:35:02] ========================================
+[2026-01-10 14:35:02] Running Aristotle on proof_07.lean
+[2026-01-10 14:35:02]   Sorries before: 3
+[2026-01-10 14:35:02]   Shared defs: COEC_Shared.lean
+[2026-01-10 14:35:02]   Context: proof_07_context.md
+[2026-01-10 14:35:02]   Starting Aristotle...
+[2026-01-10 14:35:14]   ○ unchanged (sorries: 3 → 4)
+[2026-01-10 14:35:14]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 708c5f89-4676-44e7-b0f0-fc8a56506b71
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 708c5f89-4676-44e7-b0f0-fc8a...
+[2026-01-10 14:35:14] 
+========================================
+[2026-01-10 14:35:14] [08] Catalytic space compression theorem
+[2026-01-10 14:35:14] ========================================
+[2026-01-10 14:35:14] Running Aristotle on proof_08.lean
+[2026-01-10 14:35:14]   Sorries before: 2
+[2026-01-10 14:35:14]   Shared defs: COEC_Shared.lean
+[2026-01-10 14:35:14]   Context: proof_08_context.md
+[2026-01-10 14:35:14]   Starting Aristotle...
+[2026-01-10 14:37:54] COEC Proof Runner started
+[2026-01-10 14:37:54] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_143754.log
+[2026-01-10 14:37:54] 
+=== COEC Proof Status ===
+
+[2026-01-10 14:37:54] Stage 0:
+[2026-01-10 14:37:54]   [01] ✓ PROVEN: Well-formedness of 7-tuple ontology
+[2026-01-10 14:37:54] 
+[2026-01-10 14:37:54] Stage 1:
+[2026-01-10 14:37:54]   [02] ○ ATTEMPTED (4→4): Fixed-point guarantee for constraint ope [deps: [1]]
+[2026-01-10 14:37:54]   [04] ✓ PROVEN: Information gain non-negativity under co [deps: [1]]
+[2026-01-10 14:37:54] 
+[2026-01-10 14:37:54] Stage 2:
+[2026-01-10 14:37:54]   [03] ○ ATTEMPTED (4→4): Lyapunov convergence for COEC systems [deps: [1]]
+[2026-01-10 14:37:54]   [05] ○ ATTEMPTED (1→1): Free energy equivalence to Active Infere [deps: [1, 3]]
+[2026-01-10 14:37:54] 
+[2026-01-10 14:37:54] Stage 3:
+[2026-01-10 14:37:54]   [06] ◐ PARTIAL (4→1): Turing universality of COEC [deps: [1, 2]]
+[2026-01-10 14:37:54]   [07] ○ ATTEMPTED (3→4): Busy Beaver uncomputability bound [deps: [6]]
+[2026-01-10 14:37:54]   [08] ◐ PARTIAL (2→1): Catalytic space compression theorem [deps: [6]]
+[2026-01-10 14:37:54] 
+[2026-01-10 14:37:54] Stage 4:
+[2026-01-10 14:37:54]   [09] PENDING (0 sorries): Sheaf cohomology gluing for global consi [deps: [1, 2]]
+[2026-01-10 14:37:54]   [10] PENDING (6 sorries): Persistent homology stability [deps: [1]]
+[2026-01-10 14:37:54]   [11] PENDING (5 sorries): Johnson-Lindenstrauss hypervector bounds [deps: [1]]
+[2026-01-10 14:37:54]   [14] PENDING (5 sorries): Polyak-Lojasiewicz convergence rate [deps: [3]]
+[2026-01-10 14:37:54]   [15] PENDING (5 sorries): Categorical product preserves complexity [deps: [6]]
+[2026-01-10 14:37:54] 
+[2026-01-10 14:37:54] Stage 5:
+[2026-01-10 14:37:54]   [12] PENDING (0 sorries): Proof-of-Constraint ledger security [deps: [2, 9]]
+[2026-01-10 14:37:54]   [13] PENDING (1 sorries): Runtime drift audit via concentration [deps: [1, 4]]
+[2026-01-10 14:37:54] 
+[2026-01-10 14:37:54] Stage 6:
+[2026-01-10 14:37:54]   [16] PENDING (2 sorries): COEC to SAT polynomial reduction [deps: [6]]
+[2026-01-10 14:37:54]   [17] PENDING (0 sorries): Convex COEC tractability [deps: [2, 3]]
+[2026-01-10 14:37:54] 
+[2026-01-10 14:37:54] Stage 7:
+[2026-01-10 14:37:54]   [18] PENDING (3 sorries): Quantum COEC Grover speedup [deps: [6]]
+[2026-01-10 14:37:54]   [19] PENDING (9 sorries): Landauer bound for COEC transitions [deps: [4, 6]]
+[2026-01-10 14:37:54] 
+[2026-01-10 14:37:54] Stage 8:
+[2026-01-10 14:37:54]   [21] PENDING (12 sorries): Homotopy lifting for constraint robustne [deps: [9, 10]]
+[2026-01-10 14:37:54]   [22] PENDING (8 sorries): Hypervector error-correcting capacity [deps: [11]]
+[2026-01-10 14:37:54]   [23] PENDING (6 sorries): Distributed COEC fixed-point consensus [deps: [2, 9]]
+[2026-01-10 14:37:54] 
+[2026-01-10 14:37:54] Stage 9:
+[2026-01-10 14:37:54]   [20] PENDING (8 sorries): Sheafified Active Inference equivalence [deps: [5, 9]]
+[2026-01-10 14:37:54]   [24] PENDING (7 sorries): Probabilistic completeness of COEC searc [deps: [2, 4, 6]]
+[2026-01-10 14:37:54]   [25] PENDING (6 sorries): Index theorem for COEC manifolds [deps: [3, 9, 10]]
+[2026-01-10 14:37:54] 
+[2026-01-10 14:40:19] COEC Proof Runner started
+[2026-01-10 14:40:19] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_144019.log
+[2026-01-10 14:40:19] 
+============================================================
+[2026-01-10 14:40:19] RUNNING SINGLE PROOF: [07] Busy Beaver uncomputability bound
+[2026-01-10 14:40:19] ============================================================
+[2026-01-10 14:40:19] Running Aristotle on proof_07.lean
+[2026-01-10 14:40:19]   Sorries before: 3
+[2026-01-10 14:40:19]   Formal context: COEC_Shared.lean
+[2026-01-10 14:40:19]   Context: proof_07_context.md
+[2026-01-10 14:40:19]   Starting Aristotle...
+[2026-01-10 14:40:19]   ✗ error (sorries: 3 → 4)
+[2026-01-10 14:40:19] 
+Result saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/proof_07_result.json
+[2026-01-10 14:40:19] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_144019.log
+[2026-01-10 14:43:04] COEC Proof Runner started
+[2026-01-10 14:43:04] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_144304.log
+[2026-01-10 14:43:04] 
+============================================================
+[2026-01-10 14:43:04] SKIPPING COMPLETED PROOFS: 04
+[2026-01-10 14:43:04] RUNNING PROOF SEQUENCE: 02 → 03 → 05 → 06 → 07 → 08
+[2026-01-10 14:43:04] ============================================================
+
+[2026-01-10 14:43:04] 
+========================================
+[2026-01-10 14:43:04] [02] Fixed-point guarantee for constraint operators
+[2026-01-10 14:43:04] ========================================
+[2026-01-10 14:43:04] Running Aristotle on proof_02.lean
+[2026-01-10 14:43:04]   Sorries before: 4
+[2026-01-10 14:43:04]   Formal context: COEC_Shared.lean
+[2026-01-10 14:43:04]   Context: proof_02_context.md
+[2026-01-10 14:43:04]   Starting Aristotle...
+[2026-01-10 14:43:04]   ✗ error (sorries: 4 → 4)
+[2026-01-10 14:43:04]   Output preview: Traceback (most recent call last):
+  File "/Users/rohanvinaik/miniconda3/bin/aristotle", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/rohanvinaik/miniconda3/lib/python3.11/site-packages/aristotlelib/cli/controller.py", line 42, in main
+    return args.func(args)
+      ...
+[2026-01-10 14:43:04] 
+========================================
+[2026-01-10 14:43:04] [03] Lyapunov convergence for COEC systems
+[2026-01-10 14:43:04] ========================================
+[2026-01-10 14:43:04] Running Aristotle on proof_03.lean
+[2026-01-10 14:43:04]   Sorries before: 4
+[2026-01-10 14:43:04]   Formal context: COEC_Shared.lean
+[2026-01-10 14:43:04]   Context: proof_03_context.md
+[2026-01-10 14:43:04]   Starting Aristotle...
+[2026-01-10 14:43:04]   ✗ error (sorries: 4 → 4)
+[2026-01-10 14:43:04]   Output preview: Traceback (most recent call last):
+  File "/Users/rohanvinaik/miniconda3/bin/aristotle", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/rohanvinaik/miniconda3/lib/python3.11/site-packages/aristotlelib/cli/controller.py", line 42, in main
+    return args.func(args)
+      ...
+[2026-01-10 14:43:04] 
+========================================
+[2026-01-10 14:43:04] [05] Free energy equivalence to Active Inference
+[2026-01-10 14:43:04] ========================================
+[2026-01-10 14:43:04] Running Aristotle on proof_05.lean
+[2026-01-10 14:43:04]   Sorries before: 1
+[2026-01-10 14:43:04]   Formal context: COEC_Shared.lean
+[2026-01-10 14:43:04]   Context: proof_05_context.md
+[2026-01-10 14:43:04]   Starting Aristotle...
+[2026-01-10 14:43:05]   ✗ error (sorries: 1 → 1)
+[2026-01-10 14:43:05]   Output preview: Traceback (most recent call last):
+  File "/Users/rohanvinaik/miniconda3/bin/aristotle", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/rohanvinaik/miniconda3/lib/python3.11/site-packages/aristotlelib/cli/controller.py", line 42, in main
+    return args.func(args)
+      ...
+[2026-01-10 14:43:05] 
+========================================
+[2026-01-10 14:43:05] [06] Turing universality of COEC
+[2026-01-10 14:43:05] ========================================
+[2026-01-10 14:43:05] Running Aristotle on proof_06.lean
+[2026-01-10 14:43:05]   Sorries before: 4
+[2026-01-10 14:43:05]   Formal context: COEC_Shared.lean
+[2026-01-10 14:43:05]   Context: proof_06_context.md
+[2026-01-10 14:43:05]   Starting Aristotle...
+[2026-01-10 14:43:05]   ◐ partial (sorries: 4 → 1)
+[2026-01-10 14:43:05]   Output preview: Traceback (most recent call last):
+  File "/Users/rohanvinaik/miniconda3/bin/aristotle", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/rohanvinaik/miniconda3/lib/python3.11/site-packages/aristotlelib/cli/controller.py", line 42, in main
+    return args.func(args)
+      ...
+[2026-01-10 14:43:05] 
+========================================
+[2026-01-10 14:43:05] [07] Busy Beaver uncomputability bound
+[2026-01-10 14:43:05] ========================================
+[2026-01-10 14:43:05] Running Aristotle on proof_07.lean
+[2026-01-10 14:43:05]   Sorries before: 3
+[2026-01-10 14:43:05]   Formal context: COEC_Shared.lean
+[2026-01-10 14:43:05]   Context: proof_07_context.md
+[2026-01-10 14:43:05]   Starting Aristotle...
+[2026-01-10 14:43:05]   ✗ error (sorries: 3 → 4)
+[2026-01-10 14:43:05]   Output preview: Traceback (most recent call last):
+  File "/Users/rohanvinaik/miniconda3/bin/aristotle", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/rohanvinaik/miniconda3/lib/python3.11/site-packages/aristotlelib/cli/controller.py", line 42, in main
+    return args.func(args)
+      ...
+[2026-01-10 14:43:05] 
+========================================
+[2026-01-10 14:43:05] [08] Catalytic space compression theorem
+[2026-01-10 14:43:05] ========================================
+[2026-01-10 14:43:05] Running Aristotle on proof_08.lean
+[2026-01-10 14:43:05]   Sorries before: 2
+[2026-01-10 14:43:05]   Formal context: COEC_Shared.lean
+[2026-01-10 14:43:05]   Context: proof_08_context.md
+[2026-01-10 14:43:05]   Starting Aristotle...
+[2026-01-10 14:43:05]   ◐ partial (sorries: 2 → 1)
+[2026-01-10 14:43:05]   Output preview: Traceback (most recent call last):
+  File "/Users/rohanvinaik/miniconda3/bin/aristotle", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/rohanvinaik/miniconda3/lib/python3.11/site-packages/aristotlelib/cli/controller.py", line 42, in main
+    return args.func(args)
+      ...
+[2026-01-10 14:43:05] 
+============================================================
+[2026-01-10 14:43:05] SEQUENCE COMPLETE
+[2026-01-10 14:43:05] ============================================================
+[2026-01-10 14:43:05] Proven: 0/7, Partial: 2, Unchanged: 0
+[2026-01-10 14:43:05]   [02] ✗ error: Fixed-point guarantee for constraint ope
+[2026-01-10 15:17:55] COEC Proof Runner started
+[2026-01-10 15:17:55] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_151755.log
+[2026-01-10 15:17:55] 
+============================================================
+[2026-01-10 15:17:55] RUNNING SINGLE PROOF: [02] Fixed-point guarantee for constraint operators
+[2026-01-10 15:17:55] ============================================================
+[2026-01-10 15:17:55] Running Aristotle on proof_02.lean
+[2026-01-10 15:17:55]   Sorries before: 4
+[2026-01-10 15:17:55]   Shared defs: COEC_Shared.lean
+[2026-01-10 15:17:55]   Context: proof_02_context.md
+[2026-01-10 15:17:55]   Starting Aristotle...
+[2026-01-10 15:28:49] COEC Proof Runner started
+[2026-01-10 15:28:49] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_152849.log
+[2026-01-10 15:28:49] 
+=== COEC Proof Status ===
+
+[2026-01-10 15:28:49] Stage 0:
+[2026-01-10 15:28:49]   [01] ✓ PROVEN: Well-formedness of 7-tuple ontology
+[2026-01-10 15:28:49] 
+[2026-01-10 15:28:49] Stage 1:
+[2026-01-10 15:28:49]   [02] ○ ATTEMPTED (4→4): Fixed-point guarantee for constraint ope [deps: [1]]
+[2026-01-10 15:28:49]   [04] ✓ PROVEN: Information gain non-negativity under co [deps: [1]]
+[2026-01-10 15:28:49] 
+[2026-01-10 15:28:49] Stage 2:
+[2026-01-10 15:28:49]   [03] ○ ATTEMPTED (4→4): Lyapunov convergence for COEC systems [deps: [1]]
+[2026-01-10 15:28:49]   [05] ✓ PROVEN: Free energy equivalence to Active Infere [deps: [1, 3]]
+[2026-01-10 15:28:49] 
+[2026-01-10 15:28:49] Stage 3:
+[2026-01-10 15:28:49]   [06] ◐ PARTIAL (4→1): Turing universality of COEC [deps: [1, 2]]
+[2026-01-10 15:28:49]   [07] ○ ATTEMPTED (3→4): Busy Beaver uncomputability bound [deps: [6]]
+[2026-01-10 15:28:49]   [08] ◐ PARTIAL (2→1): Catalytic space compression theorem [deps: [6]]
+[2026-01-10 15:28:49] 
+[2026-01-10 15:28:49] Stage 4:
+[2026-01-10 15:28:49]   [09] PENDING (0 sorries): Sheaf cohomology gluing for global consi [deps: [1, 2]]
+[2026-01-10 15:28:49]   [10] PENDING (6 sorries): Persistent homology stability [deps: [1]]
+[2026-01-10 15:28:49]   [11] PENDING (5 sorries): Johnson-Lindenstrauss hypervector bounds [deps: [1]]
+[2026-01-10 15:28:49]   [14] PENDING (5 sorries): Polyak-Lojasiewicz convergence rate [deps: [3]]
+[2026-01-10 15:28:49]   [15] PENDING (5 sorries): Categorical product preserves complexity [deps: [6]]
+[2026-01-10 15:28:49] 
+[2026-01-10 15:28:49] Stage 5:
+[2026-01-10 15:28:49]   [12] PENDING (0 sorries): Proof-of-Constraint ledger security [deps: [2, 9]]
+[2026-01-10 15:28:49]   [13] PENDING (1 sorries): Runtime drift audit via concentration [deps: [1, 4]]
+[2026-01-10 15:28:49] 
+[2026-01-10 15:28:49] Stage 6:
+[2026-01-10 15:28:49]   [16] PENDING (2 sorries): COEC to SAT polynomial reduction [deps: [6]]
+[2026-01-10 15:28:49]   [17] PENDING (0 sorries): Convex COEC tractability [deps: [2, 3]]
+[2026-01-10 15:28:49] 
+[2026-01-10 15:28:49] Stage 7:
+[2026-01-10 15:28:49]   [18] PENDING (3 sorries): Quantum COEC Grover speedup [deps: [6]]
+[2026-01-10 15:28:49]   [19] PENDING (9 sorries): Landauer bound for COEC transitions [deps: [4, 6]]
+[2026-01-10 15:28:49] 
+[2026-01-10 15:28:49] Stage 8:
+[2026-01-10 15:28:49]   [21] PENDING (12 sorries): Homotopy lifting for constraint robustne [deps: [9, 10]]
+[2026-01-10 15:28:49]   [22] PENDING (8 sorries): Hypervector error-correcting capacity [deps: [11]]
+[2026-01-10 15:28:49]   [23] PENDING (6 sorries): Distributed COEC fixed-point consensus [deps: [2, 9]]
+[2026-01-10 15:28:49] 
+[2026-01-10 15:28:49] Stage 9:
+[2026-01-10 15:28:49]   [20] PENDING (8 sorries): Sheafified Active Inference equivalence [deps: [5, 9]]
+[2026-01-10 15:28:49]   [24] PENDING (7 sorries): Probabilistic completeness of COEC searc [deps: [2, 4, 6]]
+[2026-01-10 15:28:49]   [25] PENDING (6 sorries): Index theorem for COEC manifolds [deps: [3, 9, 10]]
+[2026-01-10 15:28:49] 
+[2026-01-10 19:56:19]   ◐ partial (sorries: 4 → 2)
+[2026-01-10 19:56:19] 
+Result saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/proof_02_result.json
+[2026-01-10 19:56:19] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_151755.log
+[2026-01-10 19:58:52] COEC Proof Runner started
+[2026-01-10 19:58:52] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_195852.log
+[2026-01-10 19:58:52] 
+============================================================
+[2026-01-10 19:58:52] SKIPPING COMPLETED PROOFS: 04, 05
+[2026-01-10 19:58:52] RUNNING PROOF SEQUENCE: 02 → 03 → 06 → 07 → 08
+[2026-01-10 19:58:52] ============================================================
+
+[2026-01-10 19:58:52] 
+========================================
+[2026-01-10 19:58:52] [02] Fixed-point guarantee for constraint operators
+[2026-01-10 19:58:52] ========================================
+[2026-01-10 19:58:52] Running Aristotle on proof_02.lean
+[2026-01-10 19:58:52]   Sorries before: 4
+[2026-01-10 19:58:52]   Shared defs: COEC_Shared.lean
+[2026-01-10 19:58:52]   Context: proof_02_context.md
+[2026-01-10 19:58:52]   Starting Aristotle...
+[2026-01-11 00:12:43]   ◐ partial (sorries: 4 → 3)
+[2026-01-11 00:12:43]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 93f3a92a-2bd5-4b17-8eeb-b28188425848
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 93f3a92a-2bd5-4b17-8eeb-b281...
+[2026-01-11 00:12:43] 
+========================================
+[2026-01-11 00:12:43] [03] Lyapunov convergence for COEC systems
+[2026-01-11 00:12:43] ========================================
+[2026-01-11 00:12:43] Running Aristotle on proof_03.lean
+[2026-01-11 00:12:43]   Sorries before: 4
+[2026-01-11 00:12:43]   Shared defs: COEC_Shared.lean
+[2026-01-11 00:12:43]   Context: proof_03_context.md
+[2026-01-11 00:12:43]   Starting Aristotle...
+[2026-01-11 00:17:50]   ○ unchanged (sorries: 4 → 4)
+[2026-01-11 00:17:50]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project cc3b0460-7f47-42d5-9206-d102fe815c8a
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project cc3b0460-7f47-42d5-9206-d102...
+[2026-01-11 00:17:50] 
+========================================
+[2026-01-11 00:17:50] [06] Turing universality of COEC
+[2026-01-11 00:17:50] ========================================
+[2026-01-11 00:17:50] Running Aristotle on proof_06.lean
+[2026-01-11 00:17:50]   Sorries before: 4
+[2026-01-11 00:17:50]   Shared defs: COEC_Shared.lean
+[2026-01-11 00:17:50]   Context: proof_06_context.md
+[2026-01-11 00:17:50]   Starting Aristotle...
+[2026-01-11 00:19:55]   ○ unchanged (sorries: 4 → 4)
+[2026-01-11 00:19:55]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project d51fedeb-7667-461f-a164-86e0a04628c5
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project d51fedeb-7667-461f-a164-86e0...
+[2026-01-11 00:19:55] 
+========================================
+[2026-01-11 00:19:55] [07] Busy Beaver uncomputability bound
+[2026-01-11 00:19:55] ========================================
+[2026-01-11 00:19:55] Running Aristotle on proof_07.lean
+[2026-01-11 00:19:55]   Sorries before: 3
+[2026-01-11 00:19:55]   Shared defs: COEC_Shared.lean
+[2026-01-11 00:19:55]   Context: proof_07_context.md
+[2026-01-11 00:19:55]   Starting Aristotle...
+[2026-01-11 00:21:59]   ○ unchanged (sorries: 3 → 3)
+[2026-01-11 00:21:59]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 5297f565-d08d-4fe0-883f-aa1983e61bf0
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 5297f565-d08d-4fe0-883f-aa19...
+[2026-01-11 00:21:59] 
+========================================
+[2026-01-11 00:21:59] [08] Catalytic space compression theorem
+[2026-01-11 00:21:59] ========================================
+[2026-01-11 00:21:59] Running Aristotle on proof_08.lean
+[2026-01-11 00:21:59]   Sorries before: 2
+[2026-01-11 00:21:59]   Shared defs: COEC_Shared.lean
+[2026-01-11 00:21:59]   Context: proof_08_context.md
+[2026-01-11 00:21:59]   Starting Aristotle...
+[2026-01-11 00:23:33]   ○ unchanged (sorries: 2 → 2)
+[2026-01-11 00:23:33]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 42b37b48-9b46-426c-9dc5-c4cf00f7bc5a
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 42b37b48-9b46-426c-9dc5-c4cf...
+[2026-01-11 00:23:33] 
+============================================================
+[2026-01-11 00:23:33] SEQUENCE COMPLETE
+[2026-01-11 00:23:33] ============================================================
+[2026-01-11 00:23:33] Proven: 0/7, Partial: 1, Unchanged: 4
+[2026-01-11 00:23:33]   [02] ◐ partial: Fixed-point guarantee for constraint ope
+[2026-01-11 00:32:47] COEC Proof Runner started
+[2026-01-11 00:32:47] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260111_003247.log
+[2026-01-11 00:32:47] 
+=== COEC Proof Status ===
+
+[2026-01-11 00:32:47] Stage 0:
+[2026-01-11 00:32:47]   [01] ✓ PROVEN: Well-formedness of 7-tuple ontology
+[2026-01-11 00:32:47] 
+[2026-01-11 00:32:47] Stage 1:
+[2026-01-11 00:32:47]   [02] ◐ PARTIAL (4→3): Fixed-point guarantee for constraint ope [deps: [1]]
+[2026-01-11 00:32:47]   [04] ✓ PROVEN: Information gain non-negativity under co [deps: [1]]
+[2026-01-11 00:32:47] 
+[2026-01-11 00:32:47] Stage 2:
+[2026-01-11 00:32:47]   [03] ○ ATTEMPTED (4→4): Lyapunov convergence for COEC systems [deps: [1]]
+[2026-01-11 00:32:47]   [05] ✓ PROVEN: Free energy equivalence to Active Infere [deps: [1, 3]]
+[2026-01-11 00:32:47] 
+[2026-01-11 00:32:47] Stage 3:
+[2026-01-11 00:32:47]   [06] ○ ATTEMPTED (4→4): Turing universality of COEC [deps: [1, 2]]
+[2026-01-11 00:32:47]   [07] ○ ATTEMPTED (3→3): Busy Beaver uncomputability bound [deps: [6]]
+[2026-01-11 00:32:47]   [08] ○ ATTEMPTED (2→2): Catalytic space compression theorem [deps: [6]]
+[2026-01-11 00:32:47] 
+[2026-01-11 00:32:47] Stage 4:
+[2026-01-11 00:32:47]   [09] PENDING (0 sorries): Sheaf cohomology gluing for global consi [deps: [1, 2]]
+[2026-01-11 00:32:47]   [10] PENDING (6 sorries): Persistent homology stability [deps: [1]]
+[2026-01-11 00:32:47]   [11] PENDING (5 sorries): Johnson-Lindenstrauss hypervector bounds [deps: [1]]
+[2026-01-11 00:32:47]   [14] PENDING (5 sorries): Polyak-Lojasiewicz convergence rate [deps: [3]]
+[2026-01-11 00:32:47]   [15] PENDING (5 sorries): Categorical product preserves complexity [deps: [6]]
+[2026-01-11 00:32:47] 
+[2026-01-11 00:32:47] Stage 5:
+[2026-01-11 00:32:47]   [12] PENDING (0 sorries): Proof-of-Constraint ledger security [deps: [2, 9]]
+[2026-01-11 00:32:47]   [13] PENDING (1 sorries): Runtime drift audit via concentration [deps: [1, 4]]
+[2026-01-11 00:32:47] 
+[2026-01-11 00:32:47] Stage 6:
+[2026-01-11 00:32:47]   [16] PENDING (2 sorries): COEC to SAT polynomial reduction [deps: [6]]
+[2026-01-11 00:32:47]   [17] PENDING (0 sorries): Convex COEC tractability [deps: [2, 3]]
+[2026-01-11 00:32:47] 
+[2026-01-11 00:32:47] Stage 7:
+[2026-01-11 00:32:47]   [18] PENDING (3 sorries): Quantum COEC Grover speedup [deps: [6]]
+[2026-01-11 00:32:47]   [19] PENDING (9 sorries): Landauer bound for COEC transitions [deps: [4, 6]]
+[2026-01-11 00:32:47] 
+[2026-01-11 00:32:47] Stage 8:
+[2026-01-11 00:32:47]   [21] PENDING (12 sorries): Homotopy lifting for constraint robustne [deps: [9, 10]]
+[2026-01-11 00:32:47]   [22] PENDING (8 sorries): Hypervector error-correcting capacity [deps: [11]]
+[2026-01-11 00:32:47]   [23] PENDING (6 sorries): Distributed COEC fixed-point consensus [deps: [2, 9]]
+[2026-01-11 00:32:47] 
+[2026-01-11 00:32:47] Stage 9:
+[2026-01-11 00:32:47]   [20] PENDING (8 sorries): Sheafified Active Inference equivalence [deps: [5, 9]]
+[2026-01-11 00:32:47]   [24] PENDING (7 sorries): Probabilistic completeness of COEC searc [deps: [2, 4, 6]]
+[2026-01-11 00:32:47]   [25] PENDING (6 sorries): Index theorem for COEC manifolds [deps: [3, 9, 10]]
+[2026-01-11 00:32:47] 
+[2026-01-11 00:33:52] COEC Proof Runner started
+[2026-01-11 00:33:52] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260111_003352.log
+[2026-01-11 00:33:52] 
+============================================================
+[2026-01-11 00:33:52] RUNNING PROOF SEQUENCE: 03 → 06 → 07 → 08
+[2026-01-11 00:33:52] ============================================================
+
+[2026-01-11 00:33:52] 
+========================================
+[2026-01-11 00:33:52] [03] Lyapunov convergence for COEC systems
+[2026-01-11 00:33:52] ========================================
+[2026-01-11 00:33:52] Running Aristotle on proof_03.lean
+[2026-01-11 00:33:52]   Sorries before: 4
+[2026-01-11 00:33:52]   Shared defs: COEC_Shared.lean
+[2026-01-11 00:33:52]   Context: proof_03_context.md
+[2026-01-11 00:33:52]   Starting Aristotle...
+[2026-01-11 06:10:50]   ◐ partial (sorries: 4 → 2)
+[2026-01-11 06:10:50]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 03cbb134-17d0-4ed1-a167-e25b249cddbf
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 03cbb134-17d0-4ed1-a167-e25b...
+[2026-01-11 06:10:50] 
+========================================
+[2026-01-11 06:10:50] [06] Turing universality of COEC
+[2026-01-11 06:10:50] ========================================
+[2026-01-11 06:10:50] Running Aristotle on proof_06.lean
+[2026-01-11 06:10:50]   Sorries before: 4
+[2026-01-11 06:10:50]   Shared defs: COEC_Shared.lean
+[2026-01-11 06:10:50]   Context: proof_06_context.md
+[2026-01-11 06:10:50]   Starting Aristotle...
+[2026-01-11 06:20:00]   ○ unchanged (sorries: 4 → 4)
+[2026-01-11 06:20:00]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 368ab5d5-70da-43f9-a7eb-02aca8d0ba15
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 368ab5d5-70da-43f9-a7eb-02ac...
+[2026-01-11 06:20:00] 
+========================================
+[2026-01-11 06:20:00] [07] Busy Beaver uncomputability bound
+[2026-01-11 06:20:00] ========================================
+[2026-01-11 06:20:00] Running Aristotle on proof_07.lean
+[2026-01-11 06:20:00]   Sorries before: 3
+[2026-01-11 06:20:00]   Shared defs: COEC_Shared.lean
+[2026-01-11 06:20:00]   Context: proof_07_context.md
+[2026-01-11 06:20:00]   Starting Aristotle...
+[2026-01-11 06:22:35]   ○ unchanged (sorries: 3 → 3)
+[2026-01-11 06:22:35]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 078dd59b-ade4-420f-81ed-ab83795b624b
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 078dd59b-ade4-420f-81ed-ab83...
+[2026-01-11 06:22:35] 
+========================================
+[2026-01-11 06:22:35] [08] Catalytic space compression theorem
+[2026-01-11 06:22:35] ========================================
+[2026-01-11 06:22:35] Running Aristotle on proof_08.lean
+[2026-01-11 06:22:35]   Sorries before: 2
+[2026-01-11 06:22:35]   Shared defs: COEC_Shared.lean
+[2026-01-11 06:22:35]   Context: proof_08_context.md
+[2026-01-11 06:22:35]   Starting Aristotle...
+[2026-01-11 06:40:22]   ○ unchanged (sorries: 2 → 3)
+[2026-01-11 06:40:22]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project bf28ad3a-bcab-4a94-bfa7-3284bc27e0c5
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project bf28ad3a-bcab-4a94-bfa7-3284...
+[2026-01-11 06:40:22] 
+============================================================
+[2026-01-11 06:40:22] SEQUENCE COMPLETE
+[2026-01-11 06:40:22] ============================================================
+[2026-01-11 06:40:22] Proven: 0/4, Partial: 1, Unchanged: 3
+[2026-01-11 06:40:22]   [03] ◐ partial: Lyapunov convergence for COEC systems
+[2026-01-11 06:40:22]   [06] ○ unchanged: Turing universality of COEC
+[2026-01-11 06:40:22]   [07] ○ unchanged: Busy Beaver uncomputability bound
+[2026-01-11 06:40:22]   [08] ○ unchanged: Catalytic space compression theorem
+[2026-01-11 06:40:22] 
+Results saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/sequence_results.json
+[2026-01-11 06:40:22] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260111_003352.log
+[2026-01-11 10:50:03] COEC Proof Runner started
+[2026-01-11 10:50:03] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260111_105003.log
+[2026-01-11 10:50:03] 
+=== COEC Proof Status ===
+
+[2026-01-11 10:50:03] Stage 0:
+[2026-01-11 10:50:03]   [01] ✓ PROVEN: Well-formedness of 7-tuple ontology
+[2026-01-11 10:50:03] 
+[2026-01-11 10:50:03] Stage 1:
+[2026-01-11 10:50:03]   [02] ◐ PARTIAL (4→3): Fixed-point guarantee for constraint ope [deps: [1]]
+[2026-01-11 10:50:03]   [04] ✓ PROVEN: Information gain non-negativity under co [deps: [1]]
+[2026-01-11 10:50:03] 
+[2026-01-11 10:50:03] Stage 2:
+[2026-01-11 10:50:03]   [03] ◐ PARTIAL (4→2): Lyapunov convergence for COEC systems [deps: [1]]
+[2026-01-11 10:50:03]   [05] ✓ PROVEN: Free energy equivalence to Active Infere [deps: [1, 3]]
+[2026-01-11 10:50:03] 
+[2026-01-11 10:50:03] Stage 3:
+[2026-01-11 10:50:03]   [06] ○ ATTEMPTED (4→4): Turing universality of COEC [deps: [1, 2]]
+[2026-01-11 10:50:03]   [07] ○ ATTEMPTED (3→3): Busy Beaver uncomputability bound [deps: [6]]
+[2026-01-11 10:50:03]   [08] ○ ATTEMPTED (2→3): Catalytic space compression theorem [deps: [6]]
+[2026-01-11 10:50:03] 
+[2026-01-11 10:50:03] Stage 4:
+[2026-01-11 10:50:03]   [09] PENDING (0 sorries): Sheaf cohomology gluing for global consi [deps: [1, 2]]
+[2026-01-11 10:50:03]   [10] PENDING (6 sorries): Persistent homology stability [deps: [1]]
+[2026-01-11 10:50:03]   [11] PENDING (5 sorries): Johnson-Lindenstrauss hypervector bounds [deps: [1]]
+[2026-01-11 10:50:03]   [14] PENDING (5 sorries): Polyak-Lojasiewicz convergence rate [deps: [3]]
+[2026-01-11 10:50:03]   [15] PENDING (5 sorries): Categorical product preserves complexity [deps: [6]]
+[2026-01-11 10:50:03] 
+[2026-01-11 10:50:03] Stage 5:
+[2026-01-11 10:50:03]   [12] PENDING (0 sorries): Proof-of-Constraint ledger security [deps: [2, 9]]
+[2026-01-11 10:50:03]   [13] PENDING (1 sorries): Runtime drift audit via concentration [deps: [1, 4]]
+[2026-01-11 10:50:03] 
+[2026-01-11 10:50:03] Stage 6:
+[2026-01-11 10:50:03]   [16] PENDING (2 sorries): COEC to SAT polynomial reduction [deps: [6]]
+[2026-01-11 10:50:03]   [17] PENDING (0 sorries): Convex COEC tractability [deps: [2, 3]]
+[2026-01-11 10:50:03] 
+[2026-01-11 10:50:03] Stage 7:
+[2026-01-11 10:50:03]   [18] PENDING (3 sorries): Quantum COEC Grover speedup [deps: [6]]
+[2026-01-11 10:50:03]   [19] PENDING (9 sorries): Landauer bound for COEC transitions [deps: [4, 6]]
+[2026-01-11 10:50:03] 
+[2026-01-11 10:50:03] Stage 8:
+[2026-01-11 10:50:03]   [21] PENDING (12 sorries): Homotopy lifting for constraint robustne [deps: [9, 10]]
+[2026-01-11 10:50:03]   [22] PENDING (8 sorries): Hypervector error-correcting capacity [deps: [11]]
+[2026-01-11 10:50:03]   [23] PENDING (6 sorries): Distributed COEC fixed-point consensus [deps: [2, 9]]
+[2026-01-11 10:50:03] 
+[2026-01-11 10:50:03] Stage 9:
+[2026-01-11 10:50:03]   [20] PENDING (8 sorries): Sheafified Active Inference equivalence [deps: [5, 9]]
+[2026-01-11 10:50:03]   [24] PENDING (7 sorries): Probabilistic completeness of COEC searc [deps: [2, 4, 6]]
+[2026-01-11 10:50:03]   [25] PENDING (6 sorries): Index theorem for COEC manifolds [deps: [3, 9, 10]]
+[2026-01-11 10:50:03] 
+[2026-01-11 10:53:21] COEC Proof Runner started
+[2026-01-11 10:53:21] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260111_105321.log
+[2026-01-11 10:53:21] 
+=== COEC Proof Status ===
+
+[2026-01-11 10:53:21] Stage 0:
+[2026-01-11 10:53:21]   [01] ✓ PROVEN: Well-formedness of 7-tuple ontology
+[2026-01-11 10:53:21] 
+[2026-01-11 10:53:21] Stage 1:
+[2026-01-11 10:53:21]   [02] ◐ PARTIAL (4→3): Fixed-point guarantee for constraint ope [deps: [1]]
+[2026-01-11 10:53:21]   [04] ✓ PROVEN: Information gain non-negativity under co [deps: [1]]
+[2026-01-11 10:53:21] 
+[2026-01-11 10:53:21] Stage 2:
+[2026-01-11 10:53:21]   [03] ◐ PARTIAL (4→2): Lyapunov convergence for COEC systems [deps: [1]]
+[2026-01-11 10:53:21]   [05] ✓ PROVEN: Free energy equivalence to Active Infere [deps: [1, 3]]
+[2026-01-11 10:53:21] 
+[2026-01-11 10:53:21] Stage 3:
+[2026-01-11 10:53:21]   [06] ◐ PARTIAL (6→4): Turing universality of COEC [deps: [1, 2]]
+[2026-01-11 10:53:21]   [07] ◐ PARTIAL (7→3): Busy Beaver uncomputability bound [deps: [6]]
+[2026-01-11 10:53:21]   [08] ○ ATTEMPTED (2→3): Catalytic space compression theorem [deps: [6]]
+[2026-01-11 10:53:21] 
+[2026-01-11 10:53:21] Stage 4:
+[2026-01-11 10:53:21]   [09] PENDING (0 sorries): Sheaf cohomology gluing for global consi [deps: [1, 2]]
+[2026-01-11 10:53:21]   [10] PENDING (6 sorries): Persistent homology stability [deps: [1]]
+[2026-01-11 10:53:21]   [11] PENDING (5 sorries): Johnson-Lindenstrauss hypervector bounds [deps: [1]]
+[2026-01-11 10:53:21]   [14] PENDING (5 sorries): Polyak-Lojasiewicz convergence rate [deps: [3]]
+[2026-01-11 10:53:21]   [15] PENDING (5 sorries): Categorical product preserves complexity [deps: [6]]
+[2026-01-11 10:53:21] 
+[2026-01-11 10:53:21] Stage 5:
+[2026-01-11 10:53:21]   [12] PENDING (0 sorries): Proof-of-Constraint ledger security [deps: [2, 9]]
+[2026-01-11 10:53:21]   [13] PENDING (1 sorries): Runtime drift audit via concentration [deps: [1, 4]]
+[2026-01-11 10:53:21] 
+[2026-01-11 10:53:21] Stage 6:
+[2026-01-11 10:53:21]   [16] PENDING (2 sorries): COEC to SAT polynomial reduction [deps: [6]]
+[2026-01-11 10:53:21]   [17] PENDING (0 sorries): Convex COEC tractability [deps: [2, 3]]
+[2026-01-11 10:53:21] 
+[2026-01-11 10:53:21] Stage 7:
+[2026-01-11 10:53:21]   [18] PENDING (3 sorries): Quantum COEC Grover speedup [deps: [6]]
+[2026-01-11 10:53:21]   [19] PENDING (9 sorries): Landauer bound for COEC transitions [deps: [4, 6]]
+[2026-01-11 10:53:21] 
+[2026-01-11 10:53:21] Stage 8:
+[2026-01-11 10:53:21]   [21] PENDING (12 sorries): Homotopy lifting for constraint robustne [deps: [9, 10]]
+[2026-01-11 10:53:21]   [22] PENDING (8 sorries): Hypervector error-correcting capacity [deps: [11]]
+[2026-01-11 10:53:21]   [23] PENDING (6 sorries): Distributed COEC fixed-point consensus [deps: [2, 9]]
+[2026-01-11 10:53:21] 
+[2026-01-11 10:53:21] Stage 9:
+[2026-01-11 10:53:21]   [20] PENDING (8 sorries): Sheafified Active Inference equivalence [deps: [5, 9]]
+[2026-01-11 10:53:21]   [24] PENDING (7 sorries): Probabilistic completeness of COEC searc [deps: [2, 4, 6]]
+[2026-01-11 10:53:21]   [25] PENDING (6 sorries): Index theorem for COEC manifolds [deps: [3, 9, 10]]
+[2026-01-11 10:53:21] 
+[2026-01-11 10:53:40] COEC Proof Runner started
+[2026-01-11 10:53:40] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260111_105340.log
+[2026-01-11 10:53:40] 
+============================================================
+[2026-01-11 10:53:40] RUNNING PROOF SEQUENCE: 02 → 03 → 06 → 07
+[2026-01-11 10:53:40] ============================================================
+
+[2026-01-11 10:53:40] 
+========================================
+[2026-01-11 10:53:40] [02] Fixed-point guarantee for constraint operators
+[2026-01-11 10:53:40] ========================================
+[2026-01-11 10:53:40] Running Aristotle on proof_02.lean
+[2026-01-11 10:53:40]   Sorries before: 4
+[2026-01-11 10:53:40]   Shared defs: COEC_Shared.lean
+[2026-01-11 10:53:40]   Context: proof_02_context.md
+[2026-01-11 10:53:40]   Starting Aristotle...
+[2026-01-11 14:29:20]   ◐ partial (sorries: 4 → 2)
+[2026-01-11 14:29:20]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 0050d7df-f581-4788-abbe-36f42ea4c5f9
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 0050d7df-f581-4788-abbe-36f4...
+[2026-01-11 14:29:20] 
+========================================
+[2026-01-11 14:29:20] [03] Lyapunov convergence for COEC systems
+[2026-01-11 14:29:20] ========================================
+[2026-01-11 14:29:20] Running Aristotle on proof_03.lean
+[2026-01-11 14:29:20]   Sorries before: 4
+[2026-01-11 14:29:20]   Shared defs: COEC_Shared.lean
+[2026-01-11 14:29:20]   Context: proof_03_context.md
+[2026-01-11 14:29:20]   Starting Aristotle...
+[2026-01-11 18:22:50]   ◐ partial (sorries: 4 → 2)
+[2026-01-11 18:22:50]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project ad53d4ce-bf54-4df9-b899-66ea5a8fdd39
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project ad53d4ce-bf54-4df9-b899-66ea...
+[2026-01-11 18:22:50] 
+========================================
+[2026-01-11 18:22:50] [06] Turing universality of COEC
+[2026-01-11 18:22:50] ========================================
+[2026-01-11 18:22:50] Running Aristotle on proof_06.lean
+[2026-01-11 18:22:50]   Sorries before: 6
+[2026-01-11 18:22:50]   Shared defs: COEC_Shared.lean
+[2026-01-11 18:22:50]   Context: proof_06_context.md
+[2026-01-11 18:22:50]   Starting Aristotle...
+[2026-01-11 19:49:52]   ◐ partial (sorries: 6 → 5)
+[2026-01-11 19:49:52]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 5a938f7e-6782-442c-91dc-35a3f3fe6e2e
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 5a938f7e-6782-442c-91dc-35a3...
+[2026-01-11 19:49:52] 
+========================================
+[2026-01-11 19:49:52] [07] Busy Beaver uncomputability bound
+[2026-01-11 19:49:52] ========================================
+[2026-01-11 19:49:52] Running Aristotle on proof_07.lean
+[2026-01-11 19:49:52]   Sorries before: 7
+[2026-01-11 19:49:52]   Shared defs: COEC_Shared.lean
+[2026-01-11 19:49:52]   Context: proof_07_context.md
+[2026-01-11 19:49:52]   Starting Aristotle...
+[2026-01-11 20:20:47]   ○ unchanged (sorries: 7 → 7)
+[2026-01-11 20:20:47]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project e4d85f10-3887-4b30-a9e6-4b606f442fc4
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project e4d85f10-3887-4b30-a9e6-4b60...
+[2026-01-11 20:20:47] 
+============================================================
+[2026-01-11 20:20:47] SEQUENCE COMPLETE
+[2026-01-11 20:20:47] ============================================================
+[2026-01-11 20:20:47] Proven: 0/4, Partial: 3, Unchanged: 1
+[2026-01-11 20:20:47]   [02] ◐ partial: Fixed-point guarantee for constraint ope
+[2026-01-11 20:20:47]   [03] ◐ partial: Lyapunov convergence for COEC systems
+[2026-01-11 20:20:47]   [06] ◐ partial: Turing universality of COEC
+[2026-01-11 20:20:47]   [07] ○ unchanged: Busy Beaver uncomputability bound
+[2026-01-11 20:20:47] 
+Results saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/sequence_results.json
+[2026-01-11 20:20:47] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260111_105340.log
+[2026-01-11 20:27:19] COEC Proof Runner started
+[2026-01-11 20:27:19] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260111_202719.log
+[2026-01-11 20:27:19] 
+=== COEC Proof Status ===
+
+[2026-01-11 20:27:19] Stage 0:
+[2026-01-11 20:27:19]   [01] ✓ PROVEN: Well-formedness of 7-tuple ontology
+[2026-01-11 20:27:19] 
+[2026-01-11 20:27:19] Stage 1:
+[2026-01-11 20:27:19]   [02] ◐ PARTIAL (4→2): Fixed-point guarantee for constraint ope [deps: [1]]
+[2026-01-11 20:27:19]   [04] ✓ PROVEN: Information gain non-negativity under co [deps: [1]]
+[2026-01-11 20:27:19] 
+[2026-01-11 20:27:19] Stage 2:
+[2026-01-11 20:27:19]   [03] ◐ PARTIAL (4→2): Lyapunov convergence for COEC systems [deps: [1]]
+[2026-01-11 20:27:19]   [05] ✓ PROVEN: Free energy equivalence to Active Infere [deps: [1, 3]]
+[2026-01-11 20:27:19] 
+[2026-01-11 20:27:19] Stage 3:
+[2026-01-11 20:27:19]   [06] ◐ PARTIAL (6→5): Turing universality of COEC [deps: [1, 2]]
+[2026-01-11 20:27:19]   [07] ○ ATTEMPTED (7→7): Busy Beaver uncomputability bound [deps: [6]]
+[2026-01-11 20:27:19]   [08] ○ ATTEMPTED (2→3): Catalytic space compression theorem [deps: [6]]
+[2026-01-11 20:27:19] 
+[2026-01-11 20:27:19] Stage 4:
+[2026-01-11 20:27:19]   [09] PENDING (0 sorries): Sheaf cohomology gluing for global consi [deps: [1, 2]]
+[2026-01-11 20:27:19]   [10] PENDING (6 sorries): Persistent homology stability [deps: [1]]
+[2026-01-11 20:27:19]   [11] PENDING (5 sorries): Johnson-Lindenstrauss hypervector bounds [deps: [1]]
+[2026-01-11 20:27:19]   [14] PENDING (5 sorries): Polyak-Lojasiewicz convergence rate [deps: [3]]
+[2026-01-11 20:27:19]   [15] PENDING (5 sorries): Categorical product preserves complexity [deps: [6]]
+[2026-01-11 20:27:19] 
+[2026-01-11 20:27:19] Stage 5:
+[2026-01-11 20:27:19]   [12] PENDING (0 sorries): Proof-of-Constraint ledger security [deps: [2, 9]]
+[2026-01-11 20:27:19]   [13] PENDING (1 sorries): Runtime drift audit via concentration [deps: [1, 4]]
+[2026-01-11 20:27:19] 
+[2026-01-11 20:27:19] Stage 6:
+[2026-01-11 20:27:19]   [16] PENDING (2 sorries): COEC to SAT polynomial reduction [deps: [6]]
+[2026-01-11 20:27:19]   [17] PENDING (0 sorries): Convex COEC tractability [deps: [2, 3]]
+[2026-01-11 20:27:19] 
+[2026-01-11 20:27:19] Stage 7:
+[2026-01-11 20:27:19]   [18] PENDING (3 sorries): Quantum COEC Grover speedup [deps: [6]]
+[2026-01-11 20:27:19]   [19] PENDING (9 sorries): Landauer bound for COEC transitions [deps: [4, 6]]
+[2026-01-11 20:27:19] 
+[2026-01-11 20:27:19] Stage 8:
+[2026-01-11 20:27:19]   [21] PENDING (12 sorries): Homotopy lifting for constraint robustne [deps: [9, 10]]
+[2026-01-11 20:27:19]   [22] PENDING (8 sorries): Hypervector error-correcting capacity [deps: [11]]
+[2026-01-11 20:27:19]   [23] PENDING (6 sorries): Distributed COEC fixed-point consensus [deps: [2, 9]]
+[2026-01-11 20:27:19] 
+[2026-01-11 20:27:19] Stage 9:
+[2026-01-11 20:27:19]   [20] PENDING (8 sorries): Sheafified Active Inference equivalence [deps: [5, 9]]
+[2026-01-11 20:27:19]   [24] PENDING (7 sorries): Probabilistic completeness of COEC searc [deps: [2, 4, 6]]
+[2026-01-11 20:27:19]   [25] PENDING (6 sorries): Index theorem for COEC manifolds [deps: [3, 9, 10]]
+[2026-01-11 20:27:19] 
+[2026-01-11 20:45:11] COEC Proof Runner started
+[2026-01-11 20:45:11] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260111_204511.log
+[2026-01-11 20:45:11] 
+============================================================
+[2026-01-11 20:45:11] RUNNING PROOF SEQUENCE: 02 → 03 → 06 → 07
+[2026-01-11 20:45:11] ============================================================
+
+[2026-01-11 20:45:11] 
+========================================
+[2026-01-11 20:45:11] [02] Fixed-point guarantee for constraint operators
+[2026-01-11 20:45:11] ========================================
+[2026-01-11 20:45:11] Running Aristotle on proof_02.lean
+[2026-01-11 20:45:11]   Sorries before: 4
+[2026-01-11 20:45:11]   Shared defs: COEC_Shared.lean
+[2026-01-11 20:45:11]   Context: proof_02_context.md
+[2026-01-11 20:45:11]   Starting Aristotle...
+[2026-01-12 00:23:02]   ◐ partial (sorries: 4 → 3)
+[2026-01-12 00:23:02]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project fb17bc0f-9a60-4398-ba73-fe457904cdf9
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project fb17bc0f-9a60-4398-ba73-fe45...
+[2026-01-12 00:23:02] 
+========================================
+[2026-01-12 00:23:02] [03] Lyapunov convergence for COEC systems
+[2026-01-12 00:23:02] ========================================
+[2026-01-12 00:23:02] Running Aristotle on proof_03.lean
+[2026-01-12 00:23:02]   Sorries before: 4
+[2026-01-12 00:23:02]   Shared defs: COEC_Shared.lean
+[2026-01-12 00:23:02]   Context: proof_03_context.md
+[2026-01-12 00:23:02]   Starting Aristotle...
+[2026-01-12 06:40:24]   ◐ partial (sorries: 4 → 2)
+[2026-01-12 06:40:24]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 774856ba-67cb-476e-b39d-e195ccae9faf
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 774856ba-67cb-476e-b39d-e195...
+[2026-01-12 06:40:24] 
+========================================
+[2026-01-12 06:40:24] [06] Turing universality of COEC
+[2026-01-12 06:40:24] ========================================
+[2026-01-12 06:40:24] Running Aristotle on proof_06.lean
+[2026-01-12 06:40:24]   Sorries before: 6
+[2026-01-12 06:40:24]   Shared defs: COEC_Shared.lean
+[2026-01-12 06:40:24]   Context: proof_06_context.md
+[2026-01-12 06:40:24]   Starting Aristotle...
+[2026-01-12 07:34:54]   ◐ partial (sorries: 6 → 5)
+[2026-01-12 07:34:54]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 64efc014-ada5-4fed-80c4-c89b1d7c120c
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 64efc014-ada5-4fed-80c4-c89b...
+[2026-01-12 07:34:54] 
+========================================
+[2026-01-12 07:34:54] [07] Busy Beaver uncomputability bound
+[2026-01-12 07:34:54] ========================================
+[2026-01-12 07:34:54] Running Aristotle on proof_07.lean
+[2026-01-12 07:34:54]   Sorries before: 5
+[2026-01-12 07:34:54]   Shared defs: COEC_Shared.lean
+[2026-01-12 07:34:54]   Context: proof_07_context.md
+[2026-01-12 07:34:54]   Starting Aristotle...
+[2026-01-12 16:36:38]   ◐ partial (sorries: 5 → 4)
+[2026-01-12 16:36:38]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 5d682c64-886d-46b0-b761-bf198fb816a3
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 5d682c64-886d-46b0-b761-bf19...
+[2026-01-12 16:36:38] 
+============================================================
+[2026-01-12 16:36:38] SEQUENCE COMPLETE
+[2026-01-12 16:36:38] ============================================================
+[2026-01-12 16:36:38] Proven: 0/4, Partial: 4, Unchanged: 0
+[2026-01-12 16:36:38]   [02] ◐ partial: Fixed-point guarantee for constraint ope
+[2026-01-12 16:36:38]   [03] ◐ partial: Lyapunov convergence for COEC systems
+[2026-01-12 16:36:38]   [06] ◐ partial: Turing universality of COEC
+[2026-01-12 16:36:38]   [07] ◐ partial: Busy Beaver uncomputability bound
+[2026-01-12 16:36:38] 
+Results saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/sequence_results.json
+[2026-01-12 16:36:38] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260111_204511.log

@@ -1,0 +1,13 @@
+name = "Semantic_Specification_Learning_proofs"
+version = "0.1.0"
+
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.28.0"
+
+[[lean_lib]]
+name = "Proofs"
+globs = ["certified_arrival", "certified_nonmembership", "coverage_submodular", "enumeration_sound_complete", "falsifiability_pivot", "field_identifies", "greedy_coverage_bound", "gse_enumeration_complete", "ibc_info_identifies_iff_separates", "kl_eq_fisher_quadform", "marginal_antitone", "membership_cannot_localize", "neighborhood_finite", "noiseless_identified_iff_full_rank", "resolution_bulk_bounded", "resolution_greedy_decay", "resolve_iff_surprise", "resolvedDOF_mono", "self_confirming_cannot_certify", "shtarkov_regret_lb", "sigma_sem_paraphrase_invariant", "socratic_descent_converges", "socratic_separation", "ssl_not_ibc_separation", "surprise_triple_identity", "survivingDOF_antitone", "target_independence", "target_is_null", "threshold_can_localize"]

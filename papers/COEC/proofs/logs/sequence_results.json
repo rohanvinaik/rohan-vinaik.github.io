@@ -1,0 +1,26 @@
+{
+  "2": {
+    "status": "partial",
+    "name": "Fixed-point guarantee for constraint operators",
+    "sorries_before": 4,
+    "sorries_after": 3
+  },
+  "3": {
+    "status": "partial",
+    "name": "Lyapunov convergence for COEC systems",
+    "sorries_before": 4,
+    "sorries_after": 2
+  },
+  "6": {
+    "status": "partial",
+    "name": "Turing universality of COEC",
+    "sorries_before": 6,
+    "sorries_after": 5
+  },
+  "7": {
+    "status": "partial",
+    "name": "Busy Beaver uncomputability bound",
+    "sorries_before": 5,
+    "sorries_after": 4
+  }
+}

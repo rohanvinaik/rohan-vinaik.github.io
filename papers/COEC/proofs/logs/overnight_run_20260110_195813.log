@@ -1,0 +1,13 @@
+tee: : No such file or directory
+[Sat Jan 10 19:58:16 EST 2026] Starting proof sequence...
+bash: line 4: cd: null directory
+tee: : No such file or directory
+bash: line 5: run_stage.py: command not found
+tee: : No such file or directory
+
+tee: : No such file or directory
+==============================================
+tee: : No such file or directory
+[Sat Jan 10 19:58:16 EST 2026] Proof sequence completed with exit code: 127
+tee: : No such file or directory
+==============================================

@@ -1,0 +1,35 @@
+[2026-01-10 10:54:20] COEC Proof Runner started
+[2026-01-10 10:54:20] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_105420.log
+[2026-01-10 10:54:20] 
+============================================================
+[2026-01-10 10:54:20] SKIPPING COMPLETED PROOFS: 04
+[2026-01-10 10:54:20] RUNNING PROOF SEQUENCE: 02 → 03 → 05 → 06 → 07 → 08
+[2026-01-10 10:54:20] ============================================================
+
+[2026-01-10 10:54:20] 
+========================================
+[2026-01-10 10:54:20] [02] Fixed-point guarantee for constraint operators
+[2026-01-10 10:54:20] ========================================
+[2026-01-10 10:54:20] Running Aristotle on proof_02.lean
+[2026-01-10 10:54:20]   Sorries before: 4
+[2026-01-10 10:54:20]   Shared defs: COEC_Shared.lean
+[2026-01-10 10:54:20]   Context: proof_02_context.md
+[2026-01-10 10:54:20]   Starting Aristotle...
+[2026-01-10 10:58:26]   ○ unchanged (sorries: 4 → 4)
+[2026-01-10 10:58:26]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project e4e4d282-4729-4253-9122-afc444821c79
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project e4e4d282-4729-4253-9122-afc4...
+[2026-01-10 10:58:26] 
+========================================
+[2026-01-10 10:58:26] [03] Lyapunov convergence for COEC systems
+[2026-01-10 10:58:26] ========================================
+[2026-01-10 10:58:26] Running Aristotle on proof_03.lean
+[2026-01-10 10:58:26]   Sorries before: 4
+[2026-01-10 10:58:26]   Shared defs: COEC_Shared.lean
+[2026-01-10 10:58:26]   Context: proof_03_context.md
+[2026-01-10 10:58:26]   Starting Aristotle...

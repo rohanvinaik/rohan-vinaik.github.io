@@ -1,0 +1,2 @@
+# Summary of changes
+Filled the `sorry` in `residual_harmonic_one.lean` with `simp [harmonicNumber, Finset.sum_range_one]`, which proves `harmonicNumber_one : harmonicNumber 1 = 1`. The proof works by unfolding the `harmonicNumber` definition and simplifying the sum over `Finset.range 1` (a single term `1/(0+1) = 1`).

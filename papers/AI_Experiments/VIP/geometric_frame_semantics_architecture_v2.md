@@ -1,0 +1,1 @@
+../../Core Documents/GSE/geometric_frame_semantics_architecture_v2.md

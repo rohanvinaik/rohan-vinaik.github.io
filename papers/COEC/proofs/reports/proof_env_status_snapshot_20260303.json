@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "file": "proof_01.lean",
+    "env_check_ok": false,
+    "sorry_count": 1,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_01.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 2,
+    "file": "proof_02.lean",
+    "env_check_ok": false,
+    "sorry_count": 4,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_02.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 3,
+    "file": "proof_03.lean",
+    "env_check_ok": false,
+    "sorry_count": 4,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_03.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 4,
+    "file": "proof_04.lean",
+    "env_check_ok": false,
+    "sorry_count": 4,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_04.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 5,
+    "file": "proof_05.lean",
+    "env_check_ok": false,
+    "sorry_count": 0,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_05.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 6,
+    "file": "proof_06.lean",
+    "env_check_ok": false,
+    "sorry_count": 6,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_06.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 7,
+    "file": "proof_07.lean",
+    "env_check_ok": false,
+    "sorry_count": 5,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_07.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 8,
+    "file": "proof_08.lean",
+    "env_check_ok": false,
+    "sorry_count": 2,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_08.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 9,
+    "file": "proof_09.lean",
+    "env_check_ok": false,
+    "sorry_count": 0,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_09.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 10,
+    "file": "proof_10.lean",
+    "env_check_ok": false,
+    "sorry_count": 6,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_10.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 11,
+    "file": "proof_11.lean",
+    "env_check_ok": false,
+    "sorry_count": 5,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_11.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 12,
+    "file": "proof_12.lean",
+    "env_check_ok": false,
+    "sorry_count": 0,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_12.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 13,
+    "file": "proof_13.lean",
+    "env_check_ok": false,
+    "sorry_count": 1,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_13.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 14,
+    "file": "proof_14.lean",
+    "env_check_ok": false,
+    "sorry_count": 5,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_14.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 15,
+    "file": "proof_15.lean",
+    "env_check_ok": false,
+    "sorry_count": 5,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_15.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 16,
+    "file": "proof_16.lean",
+    "env_check_ok": false,
+    "sorry_count": 2,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_16.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 17,
+    "file": "proof_17.lean",
+    "env_check_ok": false,
+    "sorry_count": 0,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_17.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 18,
+    "file": "proof_18.lean",
+    "env_check_ok": false,
+    "sorry_count": 3,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_18.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 19,
+    "file": "proof_19.lean",
+    "env_check_ok": false,
+    "sorry_count": 9,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_19.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 20,
+    "file": "proof_20.lean",
+    "env_check_ok": false,
+    "sorry_count": 8,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_20.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 21,
+    "file": "proof_21.lean",
+    "env_check_ok": false,
+    "sorry_count": 12,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_21.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 22,
+    "file": "proof_22.lean",
+    "env_check_ok": false,
+    "sorry_count": 8,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_22.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 23,
+    "file": "proof_23.lean",
+    "env_check_ok": false,
+    "sorry_count": 6,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_23.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 24,
+    "file": "proof_24.lean",
+    "env_check_ok": false,
+    "sorry_count": 7,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_24.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  },
+  {
+    "id": 25,
+    "file": "proof_25.lean",
+    "env_check_ok": false,
+    "sorry_count": 6,
+    "error_excerpt": "/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_25.lean:1:0: error: failed to read file '/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/COEC/proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean', incompatible header",
+    "warning_excerpt": ""
+  }
+]

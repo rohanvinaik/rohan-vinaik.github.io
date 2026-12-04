@@ -1,0 +1,39 @@
+{
+  "timestamp": "2025-12-26 14:27:23",
+  "test_tasks": [
+    "0a938d79",
+    "1cf80156",
+    "25ff71a9",
+    "28bf18c6",
+    "3c9b0459"
+  ],
+  "phases": {
+    "naive_bootstrap": {
+      "attempted": 5,
+      "solved": 0,
+      "solve_rate": 0.0,
+      "avg_time": 0.3228781700134277,
+      "discoveries": 0
+    },
+    "learning_networks": {
+      "sequence_partitions": 0,
+      "sequence_observations": 0.0,
+      "registry_primitives": 58,
+      "registry_successful": 0
+    },
+    "competition_mode": {
+      "attempted": 5,
+      "solved": 0,
+      "solve_rate": 0.0,
+      "avg_time": 0.33670845031738283
+    }
+  },
+  "overall": {
+    "pipeline_functional": false,
+    "notes": [
+      "No tasks solved in naive bootstrap",
+      "Learning network validation failed",
+      "No tasks solved in competition mode"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+[2026-01-09 20:30:48] COEC Proof Runner started
+[2026-01-09 20:30:48] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_203048.log
+[2026-01-09 20:30:48] 
+=== COEC Proof Status ===
+
+[2026-01-09 20:30:48] Stage 0:
+[2026-01-09 20:30:48]   [01] ✓ PROVEN: Well-formedness of 7-tuple ontology
+[2026-01-09 20:30:48] 
+[2026-01-09 20:30:48] Stage 1:
+[2026-01-09 20:30:48]   [02] PENDING (3 sorries): Fixed-point guarantee for constraint operator
+[2026-01-09 20:30:48]   [04] ◐ PARTIAL (4→1): Information gain non-negativity under constra
+[2026-01-09 20:30:48] 
+[2026-01-09 20:30:48] Stage 2:
+[2026-01-09 20:30:48]   [03] ◐ PARTIAL (5→1): Lyapunov convergence for COEC systems
+[2026-01-09 20:30:48]   [05] ◐ PARTIAL (6→1): Free energy equivalence to Active Inference
+[2026-01-09 20:30:48] 
+[2026-01-09 20:30:48] Stage 3:
+[2026-01-09 20:30:48]   [06] ◐ PARTIAL (3→2): Turing universality of COEC
+[2026-01-09 20:30:48]   [07] ◐ PARTIAL (4→1): Busy Beaver uncomputability bound
+[2026-01-09 20:30:48]   [08] ◐ PARTIAL (5→1): Catalytic space compression theorem
+[2026-01-09 20:30:48] 
+[2026-01-09 20:30:48] Stage 4:
+[2026-01-09 20:30:48]   [09] PENDING (0 sorries): Sheaf cohomology gluing for global consistenc
+[2026-01-09 20:30:48]   [10] PENDING (6 sorries): Persistent homology stability
+[2026-01-09 20:30:48]   [11] PENDING (5 sorries): Johnson-Lindenstrauss hypervector bounds
+[2026-01-09 20:30:48]   [14] PENDING (5 sorries): Polyak-Lojasiewicz convergence rate
+[2026-01-09 20:30:48]   [15] PENDING (5 sorries): Categorical product preserves complexity
+[2026-01-09 20:30:48] 
+[2026-01-09 20:30:48] Stage 5:
+[2026-01-09 20:30:48]   [12] PENDING (0 sorries): Proof-of-Constraint ledger security
+[2026-01-09 20:30:48]   [13] PENDING (1 sorries): Runtime drift audit via concentration
+[2026-01-09 20:30:48] 
+[2026-01-09 20:30:48] Stage 6:
+[2026-01-09 20:30:48]   [16] PENDING (2 sorries): COEC to SAT polynomial reduction
+[2026-01-09 20:30:48]   [17] PENDING (0 sorries): Convex COEC tractability
+[2026-01-09 20:30:48] 
+[2026-01-09 20:30:48] Stage 7:
+[2026-01-09 20:30:48]   [18] PENDING (3 sorries): Quantum COEC Grover speedup
+[2026-01-09 20:30:48]   [19] PENDING (9 sorries): Landauer bound for COEC transitions
+[2026-01-09 20:30:48] 
+[2026-01-09 20:30:48] Stage 8:
+[2026-01-09 20:30:48]   [21] PENDING (12 sorries): Homotopy lifting for constraint robustness
+[2026-01-09 20:30:48]   [22] PENDING (8 sorries): Hypervector error-correcting capacity
+[2026-01-09 20:30:48]   [23] PENDING (6 sorries): Distributed COEC fixed-point consensus
+[2026-01-09 20:30:48] 
+[2026-01-09 20:30:48] Stage 9:
+[2026-01-09 20:30:48]   [20] PENDING (8 sorries): Sheafified Active Inference equivalence
+[2026-01-09 20:30:48]   [24] PENDING (7 sorries): Probabilistic completeness of COEC search
+[2026-01-09 20:30:48]   [25] PENDING (6 sorries): Index theorem for COEC manifolds
+[2026-01-09 20:30:48] 

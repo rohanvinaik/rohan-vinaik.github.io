@@ -1,0 +1,11 @@
+name = "COECProofs"
+version = "0.1.0"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.28.0"
+
+[[lean_lib]]
+name = "Proofs"
+roots = ["proof_01", "proof_02", "proof_03", "proof_04", "proof_05", "proof_06", "proof_07", "proof_08", "proof_09", "proof_10", "proof_11", "proof_12", "proof_13", "proof_14", "proof_15", "proof_16", "proof_17", "proof_18", "proof_19", "proof_20", "proof_21", "proof_22", "proof_23", "proof_24", "proof_25", "combined.COEC_PhaseA_Core", "combined.COEC_PhaseB_DynamicsInfoOptimization", "combined.COEC_PhaseC_ComputabilityComplexity", "combined.COEC_PhaseD_StructuralTopologyCategory", "combined.COEC_PhaseE_SecurityMonitoring", "combined.COEC_PhaseF_PhysicalInferenceExtensions", "combined.COEC_AllProofs_Sequential"]

@@ -1,2 +1,8 @@
 .DS_Store
 **/.DS_Store
+
+# Tool and build caches, never work: Lean package/build dirs, LintGate and Serena state, entity caches
+**/.lake/
+**/.lintgate/
+.serena/
+**/.entity_cache.npz

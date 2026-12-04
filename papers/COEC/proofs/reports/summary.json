@@ -1,0 +1,24 @@
+{
+  "generated": "2026-01-09T19:31:13.667426",
+  "total_proofs": 25,
+  "executed": 1,
+  "status_counts": {
+    "unverifiable": 1
+  },
+  "proofs": {
+    "1": {
+      "proof_id": 1,
+      "status": "unverifiable",
+      "lean_code": null,
+      "proof": null,
+      "counterexample": null,
+      "reasoning_trace": [
+        "Translation error: Client error '404 Not Found' for url 'https://aristotle.harmonic.fun/api/translate'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ],
+      "latency_ms": 54.46858296636492,
+      "error_message": null,
+      "timestamp": "2026-01-09T19:31:13.666096",
+      "attempts": 3
+    }
+  }
+}

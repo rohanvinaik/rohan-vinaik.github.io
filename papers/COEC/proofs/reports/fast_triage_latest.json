@@ -1,0 +1,246 @@
+{
+  "timestamp": "2026-03-03T19:09:58",
+  "targets": [
+    {
+      "target": "proof_02",
+      "ok": false,
+      "mechanical": [],
+      "hard": [
+        "error: proof_02.lean:72:10: Invalid field `isCompact_of_isClosed`: The environment does not contain `Function.isCompact_of_isClosed`",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "target": "proof_05",
+      "ok": false,
+      "mechanical": [],
+      "hard": [
+        "error: proof_05.lean:261:6: Tactic `apply` failed: could not unify the conclusion of `Differentiable.add hE_diff`",
+        "error: proof_05.lean:266:15: Function expected at",
+        "error: proof_05.lean:266:4: `simp` made no progress",
+        "error: proof_05.lean:271:6: Tactic `apply` failed: could not unify the conclusion of `Differentiable.add hE_diff`",
+        "error: proof_05.lean:277:15: Function expected at",
+        "error: proof_05.lean:277:4: `simp` made no progress",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "target": "proof_08",
+      "ok": false,
+      "mechanical": [
+        "error: proof_08.lean:211:10: Unknown identifier `instMeasurableSpaceULift`"
+      ],
+      "hard": [
+        "error: proof_08.lean:139:2: Type mismatch",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "target": "proof_10",
+      "ok": false,
+      "mechanical": [],
+      "hard": [
+        "error: proof_10.lean:247:20: linarith failed to find a contradiction",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "target": "proof_11",
+      "ok": false,
+      "mechanical": [],
+      "hard": [
+        "error: proof_11.lean:243:4: Tactic `constructor` failed: target is not an inductive datatype",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "target": "proof_12",
+      "ok": false,
+      "mechanical": [],
+      "hard": [
+        "error: proof_12.lean:74:75: Application type mismatch: The argument",
+        "error: proof_12.lean:84:46: Function expected at",
+        "error: proof_12.lean:139:28: Function expected at",
+        "error: proof_12.lean:156:29: Application type mismatch: The argument",
+        "error: proof_12.lean:157:13: Function expected at",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "target": "proof_13",
+      "ok": false,
+      "mechanical": [
+        "error: proof_13.lean:134:18: Unknown constant `Real.exp_le_one_of_nonpos`",
+        "error: proof_13.lean:135:12: No goals to be solved",
+        "error: proof_13.lean:160:10: Unknown constant `Real.exp_le_one_of_nonpos`",
+        "error: proof_13.lean:161:4: No goals to be solved",
+        "error: proof_13.lean:184:16: Unknown constant `Real.exp_le_one_of_nonpos`",
+        "error: proof_13.lean:185:10: No goals to be solved"
+      ],
+      "hard": [
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "target": "proof_16",
+      "ok": false,
+      "mechanical": [],
+      "hard": [
+        "error: proof_16.lean:31:15: Type mismatch",
+        "error: proof_16.lean:179:42: Application type mismatch: The argument",
+        "error: proof_16.lean:191:22: Application type mismatch: The argument",
+        "error: proof_16.lean:191:40: Application type mismatch: The argument",
+        "error: proof_16.lean:228:17: Fields missing: `\u03a9`",
+        "error: proof_16.lean:245:55: Function expected at",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "target": "proof_17",
+      "ok": false,
+      "mechanical": [
+        "error: proof_17.lean:157:6: failed to synthesize",
+        "error: proof_17.lean:164:17: failed to synthesize",
+        "error: proof_17.lean:206:2: No goals to be solved",
+        "error: proof_17.lean:221:2: No goals to be solved",
+        "error: proof_17.lean:235:2: No goals to be solved"
+      ],
+      "hard": [
+        "error: proof_17.lean:31:15: Type mismatch",
+        "error: proof_17.lean:80:25: linarith failed to find a contradiction",
+        "error: proof_17.lean:86:2: Tactic `apply` failed: could not unify the conclusion of `@convex_iInter`",
+        "error: proof_17.lean:165:28: Application type mismatch: The argument",
+        "error: proof_17.lean:166:23: Type mismatch",
+        "error: proof_17.lean:172:4: Tactic `split_ifs` failed: no if-then-else conditions to split",
+        "error: proof_17.lean:183:6: Tactic `split_ifs` failed: no if-then-else conditions to split",
+        "error: proof_17.lean:187:6: `simp` made no progress"
+      ]
+    },
+    {
+      "target": "proof_18",
+      "ok": false,
+      "mechanical": [
+        "error: proof_18.lean:34:4: No goals to be solved"
+      ],
+      "hard": [
+        "error: proof_18.lean:181:2: Type mismatch",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "target": "proof_19",
+      "ok": false,
+      "mechanical": [],
+      "hard": [
+        "error: proof_19.lean:208:2: linarith failed to find a contradiction",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "target": "proof_20",
+      "ok": false,
+      "mechanical": [
+        "error: proof_20.lean:264:2: No goals to be solved",
+        "error: proof_20.lean:287:2: No goals to be solved",
+        "error: proof_20.lean:310:2: No goals to be solved"
+      ],
+      "hard": [
+        "error: proof_20.lean:232:2: linarith failed to find a contradiction",
+        "error: proof_20.lean:262:2: Type mismatch",
+        "error: proof_20.lean:263:51: unsolved goals",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "target": "proof_21",
+      "ok": false,
+      "mechanical": [],
+      "hard": [
+        "error: proof_21.lean:42:22: unsolved goals",
+        "error: proof_21.lean:42:35: unsolved goals",
+        "error: proof_21.lean:43:20: unsolved goals",
+        "error: proof_21.lean:43:33: unsolved goals",
+        "error: proof_21.lean:50:30: unsolved goals",
+        "error: proof_21.lean:50:43: unsolved goals",
+        "error: proof_21.lean:52:29: unsolved goals",
+        "error: proof_21.lean:52:42: unsolved goals"
+      ]
+    },
+    {
+      "target": "proof_22",
+      "ok": false,
+      "mechanical": [
+        "error: proof_22.lean:35:3: failed to synthesize",
+        "error: proof_22.lean:39:13: failed to synthesize",
+        "error: proof_22.lean:40:28: failed to synthesize",
+        "error: proof_22.lean:41:28: failed to synthesize",
+        "error: proof_22.lean:108:2: No goals to be solved",
+        "error: proof_22.lean:260:2: No goals to be solved",
+        "error: proof_22.lean:277:17: failed to synthesize"
+      ],
+      "hard": [
+        "error: proof_22.lean:141:16: unsolved goals",
+        "error: proof_22.lean:142:16: unsolved goals",
+        "error: proof_22.lean:144:16: unsolved goals",
+        "error: proof_22.lean:145:16: unsolved goals",
+        "error: proof_22.lean:293:18: Type mismatch",
+        "error: proof_22.lean:296:2: Tactic `rfl` failed: The left-hand side",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "target": "proof_23",
+      "ok": false,
+      "mechanical": [
+        "error: proof_23.lean:187:43: failed to synthesize"
+      ],
+      "hard": [
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "target": "proof_24",
+      "ok": false,
+      "mechanical": [
+        "error: proof_24.lean:92:61: unexpected token '+'; expected ')', ',' or ':'",
+        "error: proof_24.lean:110:47: unexpected token '+'; expected ')', ',' or ':'",
+        "error: proof_24.lean:240:2: No goals to be solved"
+      ],
+      "hard": [
+        "error: proof_24.lean:187:10: typeclass instance problem is stuck, it is often due to metavariables",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "target": "proof_25",
+      "ok": false,
+      "mechanical": [],
+      "hard": [
+        "error: proof_25.lean:79:46: Type mismatch",
+        "error: proof_25.lean:128:26: Type mismatch",
+        "error: proof_25.lean:128:58: Type mismatch",
+        "error: proof_25.lean:130:26: Type mismatch",
+        "error: proof_25.lean:130:58: Type mismatch",
+        "error: proof_25.lean:220:4: type expected, got",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    }
+  ],
+  "ok": 0,
+  "fail": 17
+}

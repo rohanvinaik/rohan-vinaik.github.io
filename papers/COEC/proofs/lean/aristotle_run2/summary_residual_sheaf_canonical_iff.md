@@ -1,0 +1,2 @@
+# Summary of changes
+Filled the `sorry` in `sheaf_canonical_iff_all_zero` with `simp [sheafCondition, canonicalCompatible]`. As you noted, unfolding both definitions makes the two sides definitionally equal, so `simp` handles it directly. The file builds successfully with no warnings or sorries.

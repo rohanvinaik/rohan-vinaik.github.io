@@ -1,0 +1,91 @@
+[2026-01-11 20:45:11] COEC Proof Runner started
+[2026-01-11 20:45:11] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260111_204511.log
+[2026-01-11 20:45:11] 
+============================================================
+[2026-01-11 20:45:11] RUNNING PROOF SEQUENCE: 02 → 03 → 06 → 07
+[2026-01-11 20:45:11] ============================================================
+
+[2026-01-11 20:45:11] 
+========================================
+[2026-01-11 20:45:11] [02] Fixed-point guarantee for constraint operators
+[2026-01-11 20:45:11] ========================================
+[2026-01-11 20:45:11] Running Aristotle on proof_02.lean
+[2026-01-11 20:45:11]   Sorries before: 4
+[2026-01-11 20:45:11]   Shared defs: COEC_Shared.lean
+[2026-01-11 20:45:11]   Context: proof_02_context.md
+[2026-01-11 20:45:11]   Starting Aristotle...
+[2026-01-12 00:23:02]   ◐ partial (sorries: 4 → 3)
+[2026-01-12 00:23:02]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project fb17bc0f-9a60-4398-ba73-fe457904cdf9
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project fb17bc0f-9a60-4398-ba73-fe45...
+[2026-01-12 00:23:02] 
+========================================
+[2026-01-12 00:23:02] [03] Lyapunov convergence for COEC systems
+[2026-01-12 00:23:02] ========================================
+[2026-01-12 00:23:02] Running Aristotle on proof_03.lean
+[2026-01-12 00:23:02]   Sorries before: 4
+[2026-01-12 00:23:02]   Shared defs: COEC_Shared.lean
+[2026-01-12 00:23:02]   Context: proof_03_context.md
+[2026-01-12 00:23:02]   Starting Aristotle...
+[2026-01-12 06:40:24]   ◐ partial (sorries: 4 → 2)
+[2026-01-12 06:40:24]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 774856ba-67cb-476e-b39d-e195ccae9faf
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 774856ba-67cb-476e-b39d-e195...
+[2026-01-12 06:40:24] 
+========================================
+[2026-01-12 06:40:24] [06] Turing universality of COEC
+[2026-01-12 06:40:24] ========================================
+[2026-01-12 06:40:24] Running Aristotle on proof_06.lean
+[2026-01-12 06:40:24]   Sorries before: 6
+[2026-01-12 06:40:24]   Shared defs: COEC_Shared.lean
+[2026-01-12 06:40:24]   Context: proof_06_context.md
+[2026-01-12 06:40:24]   Starting Aristotle...
+[2026-01-12 07:34:54]   ◐ partial (sorries: 6 → 5)
+[2026-01-12 07:34:54]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 64efc014-ada5-4fed-80c4-c89b1d7c120c
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 64efc014-ada5-4fed-80c4-c89b...
+[2026-01-12 07:34:54] 
+========================================
+[2026-01-12 07:34:54] [07] Busy Beaver uncomputability bound
+[2026-01-12 07:34:54] ========================================
+[2026-01-12 07:34:54] Running Aristotle on proof_07.lean
+[2026-01-12 07:34:54]   Sorries before: 5
+[2026-01-12 07:34:54]   Shared defs: COEC_Shared.lean
+[2026-01-12 07:34:54]   Context: proof_07_context.md
+[2026-01-12 07:34:54]   Starting Aristotle...
+[2026-01-12 16:36:38]   ◐ partial (sorries: 5 → 4)
+[2026-01-12 16:36:38]   Output preview: INFO - Validating input...
+INFO - Input Validated.
+INFO - Creating project...
+INFO - Created project 5d682c64-886d-46b0-b761-bf198fb816a3
+INFO - Adding context files to project...
+INFO - 2 of 2 context files uploaded
+INFO - Added 2 context files to project
+INFO - Project 5d682c64-886d-46b0-b761-bf19...
+[2026-01-12 16:36:38] 
+============================================================
+[2026-01-12 16:36:38] SEQUENCE COMPLETE
+[2026-01-12 16:36:38] ============================================================
+[2026-01-12 16:36:38] Proven: 0/4, Partial: 4, Unchanged: 0
+[2026-01-12 16:36:38]   [02] ◐ partial: Fixed-point guarantee for constraint ope
+[2026-01-12 16:36:38]   [03] ◐ partial: Lyapunov convergence for COEC systems
+[2026-01-12 16:36:38]   [06] ◐ partial: Turing universality of COEC
+[2026-01-12 16:36:38]   [07] ◐ partial: Busy Beaver uncomputability bound
+[2026-01-12 16:36:38] 
+Results saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/sequence_results.json
+[2026-01-12 16:36:38] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260111_204511.log

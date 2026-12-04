@@ -1,0 +1,16 @@
+[2026-01-09 20:47:56] COEC Proof Runner started
+[2026-01-09 20:47:56] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_204756.log
+[2026-01-09 20:47:56] 
+============================================================
+[2026-01-09 20:47:56] STAGE 0: Proofs [1]
+[2026-01-09 20:47:56] ============================================================
+[2026-01-09 20:47:56] 
+[01] Well-formedness of 7-tuple ontology
+[2026-01-09 20:47:56]   Running Aristotle on proof_01.lean (sorries: 3)...
+[2026-01-09 20:49:59]   ○ unchanged (sorries: 3 → 3)
+[2026-01-09 20:49:59] 
+--- Stage 0 Summary ---
+[2026-01-09 20:49:59]   [01] unchanged: Well-formedness of 7-tuple ontology
+[2026-01-09 20:49:59] 
+Results saved to: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/stage_0_results.json
+[2026-01-09 20:49:59] Full log: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260109_204756.log

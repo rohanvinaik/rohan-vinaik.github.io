@@ -1,0 +1,366 @@
+{
+  "proof_ok": 8,
+  "proof_fail": 17,
+  "combined_ok": 1,
+  "combined_fail": 6,
+  "proofs": [
+    {
+      "id": 1,
+      "target": "proof_01",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": 2,
+      "target": "proof_02",
+      "ok": false,
+      "errors": [
+        "error: proof_02.lean:72:10: Invalid field `isCompact_of_isClosed`: The environment does not contain `Function.isCompact_of_isClosed`",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "id": 3,
+      "target": "proof_03",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": 4,
+      "target": "proof_04",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": 5,
+      "target": "proof_05",
+      "ok": false,
+      "errors": [
+        "error: proof_05.lean:261:6: Tactic `apply` failed: could not unify the conclusion of `Differentiable.add hE_diff`",
+        "error: proof_05.lean:266:15: Function expected at",
+        "error: proof_05.lean:266:4: `simp` made no progress",
+        "error: proof_05.lean:271:6: Tactic `apply` failed: could not unify the conclusion of `Differentiable.add hE_diff`",
+        "error: proof_05.lean:277:15: Function expected at",
+        "error: proof_05.lean:277:4: `simp` made no progress",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "id": 6,
+      "target": "proof_06",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": 7,
+      "target": "proof_07",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": 8,
+      "target": "proof_08",
+      "ok": false,
+      "errors": [
+        "error: proof_08.lean:139:2: Type mismatch",
+        "error: proof_08.lean:211:10: Unknown identifier `instMeasurableSpaceULift`",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "id": 9,
+      "target": "proof_09",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": 10,
+      "target": "proof_10",
+      "ok": false,
+      "errors": [
+        "error: proof_10.lean:247:20: linarith failed to find a contradiction",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "id": 11,
+      "target": "proof_11",
+      "ok": false,
+      "errors": [
+        "error: proof_11.lean:243:4: Tactic `constructor` failed: target is not an inductive datatype",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "id": 12,
+      "target": "proof_12",
+      "ok": false,
+      "errors": [
+        "error: proof_12.lean:74:75: Application type mismatch: The argument",
+        "error: proof_12.lean:84:46: Function expected at",
+        "error: proof_12.lean:139:28: Function expected at",
+        "error: proof_12.lean:156:29: Application type mismatch: The argument",
+        "error: proof_12.lean:157:13: Function expected at",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "id": 13,
+      "target": "proof_13",
+      "ok": false,
+      "errors": [
+        "error: proof_13.lean:134:18: Unknown constant `Real.exp_le_one_of_nonpos`",
+        "error: proof_13.lean:135:12: No goals to be solved",
+        "error: proof_13.lean:160:10: Unknown constant `Real.exp_le_one_of_nonpos`",
+        "error: proof_13.lean:161:4: No goals to be solved",
+        "error: proof_13.lean:184:16: Unknown constant `Real.exp_le_one_of_nonpos`",
+        "error: proof_13.lean:185:10: No goals to be solved",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "id": 14,
+      "target": "proof_14",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": 15,
+      "target": "proof_15",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "id": 16,
+      "target": "proof_16",
+      "ok": false,
+      "errors": [
+        "error: proof_16.lean:31:15: Type mismatch",
+        "error: proof_16.lean:179:42: Application type mismatch: The argument",
+        "error: proof_16.lean:191:22: Application type mismatch: The argument",
+        "error: proof_16.lean:191:40: Application type mismatch: The argument",
+        "error: proof_16.lean:228:17: Fields missing: `\u03a9`",
+        "error: proof_16.lean:245:55: Function expected at",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "id": 17,
+      "target": "proof_17",
+      "ok": false,
+      "errors": [
+        "error: proof_17.lean:31:15: Type mismatch",
+        "error: proof_17.lean:80:25: linarith failed to find a contradiction",
+        "error: proof_17.lean:86:2: Tactic `apply` failed: could not unify the conclusion of `@convex_iInter`",
+        "error: proof_17.lean:157:6: failed to synthesize",
+        "error: proof_17.lean:165:28: Application type mismatch: The argument",
+        "error: proof_17.lean:164:17: failed to synthesize",
+        "error: proof_17.lean:166:23: Type mismatch",
+        "error: proof_17.lean:172:4: Tactic `split_ifs` failed: no if-then-else conditions to split"
+      ]
+    },
+    {
+      "id": 18,
+      "target": "proof_18",
+      "ok": false,
+      "errors": [
+        "error: proof_18.lean:34:4: No goals to be solved",
+        "error: proof_18.lean:181:2: Type mismatch",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "id": 19,
+      "target": "proof_19",
+      "ok": false,
+      "errors": [
+        "error: proof_19.lean:208:2: linarith failed to find a contradiction",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "id": 20,
+      "target": "proof_20",
+      "ok": false,
+      "errors": [
+        "error: proof_20.lean:232:2: linarith failed to find a contradiction",
+        "error: proof_20.lean:262:2: Type mismatch",
+        "error: proof_20.lean:263:51: unsolved goals",
+        "error: proof_20.lean:264:2: No goals to be solved",
+        "error: proof_20.lean:287:2: No goals to be solved",
+        "error: proof_20.lean:310:2: No goals to be solved",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "id": 21,
+      "target": "proof_21",
+      "ok": false,
+      "errors": [
+        "error: proof_21.lean:42:22: unsolved goals",
+        "error: proof_21.lean:42:35: unsolved goals",
+        "error: proof_21.lean:43:20: unsolved goals",
+        "error: proof_21.lean:43:33: unsolved goals",
+        "error: proof_21.lean:50:30: unsolved goals",
+        "error: proof_21.lean:50:43: unsolved goals",
+        "error: proof_21.lean:52:29: unsolved goals",
+        "error: proof_21.lean:52:42: unsolved goals"
+      ]
+    },
+    {
+      "id": 22,
+      "target": "proof_22",
+      "ok": false,
+      "errors": [
+        "error: proof_22.lean:35:3: failed to synthesize",
+        "error: proof_22.lean:39:13: failed to synthesize",
+        "error: proof_22.lean:40:28: failed to synthesize",
+        "error: proof_22.lean:41:28: failed to synthesize",
+        "error: proof_22.lean:108:2: No goals to be solved",
+        "error: proof_22.lean:141:16: unsolved goals",
+        "error: proof_22.lean:142:16: unsolved goals",
+        "error: proof_22.lean:144:16: unsolved goals"
+      ]
+    },
+    {
+      "id": 23,
+      "target": "proof_23",
+      "ok": false,
+      "errors": [
+        "error: proof_23.lean:187:43: failed to synthesize",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "id": 24,
+      "target": "proof_24",
+      "ok": false,
+      "errors": [
+        "error: proof_24.lean:92:61: unexpected token '+'; expected ')', ',' or ':'",
+        "error: proof_24.lean:110:47: unexpected token '+'; expected ')', ',' or ':'",
+        "error: proof_24.lean:187:10: typeclass instance problem is stuck, it is often due to metavariables",
+        "error: proof_24.lean:240:2: No goals to be solved",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    },
+    {
+      "id": 25,
+      "target": "proof_25",
+      "ok": false,
+      "errors": [
+        "error: proof_25.lean:79:46: Type mismatch",
+        "error: proof_25.lean:128:26: Type mismatch",
+        "error: proof_25.lean:128:58: Type mismatch",
+        "error: proof_25.lean:130:26: Type mismatch",
+        "error: proof_25.lean:130:58: Type mismatch",
+        "error: proof_25.lean:220:4: type expected, got",
+        "error: Lean exited with code 1",
+        "error: build failed"
+      ]
+    }
+  ],
+  "combined": [
+    {
+      "target": "combined.COEC_PhaseA_Core",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "target": "combined.COEC_PhaseB_DynamicsInfoOptimization",
+      "ok": false,
+      "errors": [
+        "error: proof_02.lean:72:10: Invalid field `isCompact_of_isClosed`: The environment does not contain `Function.isCompact_of_isClosed`",
+        "error: Lean exited with code 1",
+        "error: proof_05.lean:261:6: Tactic `apply` failed: could not unify the conclusion of `Differentiable.add hE_diff`",
+        "error: proof_05.lean:266:15: Function expected at",
+        "error: proof_05.lean:266:4: `simp` made no progress",
+        "error: proof_05.lean:271:6: Tactic `apply` failed: could not unify the conclusion of `Differentiable.add hE_diff`",
+        "error: proof_05.lean:277:15: Function expected at",
+        "error: proof_05.lean:277:4: `simp` made no progress"
+      ]
+    },
+    {
+      "target": "combined.COEC_PhaseC_ComputabilityComplexity",
+      "ok": false,
+      "errors": [
+        "error: proof_08.lean:139:2: Type mismatch",
+        "error: proof_08.lean:211:10: Unknown identifier `instMeasurableSpaceULift`",
+        "error: Lean exited with code 1",
+        "error: proof_16.lean:31:15: Type mismatch",
+        "error: proof_16.lean:179:42: Application type mismatch: The argument",
+        "error: proof_16.lean:191:22: Application type mismatch: The argument",
+        "error: proof_16.lean:191:40: Application type mismatch: The argument",
+        "error: proof_16.lean:228:17: Fields missing: `\u03a9`"
+      ]
+    },
+    {
+      "target": "combined.COEC_PhaseD_StructuralTopologyCategory",
+      "ok": false,
+      "errors": [
+        "error: proof_23.lean:187:43: failed to synthesize",
+        "error: Lean exited with code 1",
+        "error: proof_25.lean:79:46: Type mismatch",
+        "error: proof_25.lean:128:26: Type mismatch",
+        "error: proof_25.lean:128:58: Type mismatch",
+        "error: proof_25.lean:130:26: Type mismatch",
+        "error: proof_25.lean:130:58: Type mismatch",
+        "error: proof_25.lean:220:4: type expected, got"
+      ]
+    },
+    {
+      "target": "combined.COEC_PhaseE_SecurityMonitoring",
+      "ok": false,
+      "errors": [
+        "error: proof_12.lean:74:75: Application type mismatch: The argument",
+        "error: proof_12.lean:84:46: Function expected at",
+        "error: proof_12.lean:139:28: Function expected at",
+        "error: proof_12.lean:156:29: Application type mismatch: The argument",
+        "error: proof_12.lean:157:13: Function expected at",
+        "error: Lean exited with code 1",
+        "error: proof_13.lean:134:18: Unknown constant `Real.exp_le_one_of_nonpos`",
+        "error: proof_13.lean:135:12: No goals to be solved"
+      ]
+    },
+    {
+      "target": "combined.COEC_PhaseF_PhysicalInferenceExtensions",
+      "ok": false,
+      "errors": [
+        "error: proof_19.lean:208:2: linarith failed to find a contradiction",
+        "error: Lean exited with code 1",
+        "error: proof_18.lean:34:4: No goals to be solved",
+        "error: proof_18.lean:181:2: Type mismatch",
+        "error: Lean exited with code 1",
+        "error: proof_20.lean:232:2: linarith failed to find a contradiction",
+        "error: proof_20.lean:262:2: Type mismatch",
+        "error: proof_20.lean:263:51: unsolved goals"
+      ]
+    },
+    {
+      "target": "combined.COEC_AllProofs_Sequential",
+      "ok": false,
+      "errors": [
+        "error: proof_23.lean:187:43: failed to synthesize",
+        "error: Lean exited with code 1",
+        "error: proof_13.lean:134:18: Unknown constant `Real.exp_le_one_of_nonpos`",
+        "error: proof_13.lean:135:12: No goals to be solved",
+        "error: proof_13.lean:160:10: Unknown constant `Real.exp_le_one_of_nonpos`",
+        "error: proof_13.lean:161:4: No goals to be solved",
+        "error: proof_13.lean:184:16: Unknown constant `Real.exp_le_one_of_nonpos`",
+        "error: proof_13.lean:185:10: No goals to be solved"
+      ]
+    }
+  ]
+}

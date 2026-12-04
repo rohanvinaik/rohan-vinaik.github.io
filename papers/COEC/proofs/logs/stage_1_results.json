@@ -1,0 +1,16 @@
+{
+  "2": {
+    "status": "unchanged",
+    "name": "Fixed-point guarantee for constraint operators",
+    "sorries_before": 3,
+    "sorries_after": 3,
+    "output_preview": "INFO - Validating input...\nINFO - Input Validated.\nINFO - Creating project...\nINFO - Created project 913f2f26-d39d-40e0-8e8e-7447de30948c\nINFO - Project 913f2f26-d39d-40e0-8e8e-7447de30948c\nfile name: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_02.lean\ndescription: Prove theorems about fixed points of operators.\nstatus: QUEUED\ncreated: 2 secs ago\nlast updated: 0 secs ago\nSleeping for 30 seconds...\nINFO - Project 913f2f26-d39d-40e0-8e8e-7447de30948c\nfile name: /Users/r"
+  },
+  "4": {
+    "status": "unchanged",
+    "name": "Information gain non-negativity under constraints",
+    "sorries_before": 4,
+    "sorries_after": 4,
+    "output_preview": "INFO - Validating input...\nINFO - Input Validated.\nINFO - Creating project...\nINFO - Created project 81d05a32-c162-4333-8fbb-b60a4fa5c5e8\nINFO - Project 81d05a32-c162-4333-8fbb-b60a4fa5c5e8\nfile name: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/lean/proof_04.lean\ndescription: Prove theorems about information gain in probability distributions.\nstatus: QUEUED\ncreated: 1 sec ago\nlast updated: 0 secs ago\nSleeping for 30 seconds...\nINFO - Project 81d05a32-c162-4333-8fbb-b60a4fa5c5e8\n"
+  }
+}

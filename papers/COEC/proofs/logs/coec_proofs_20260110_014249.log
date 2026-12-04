@@ -1,0 +1,15 @@
+[2026-01-10 01:42:49] COEC Proof Runner started
+[2026-01-10 01:42:49] Log file: /Users/rohanvinaik/rohan-vinaik.github.io/papers/COEC/proofs/logs/coec_proofs_20260110_014249.log
+[2026-01-10 01:42:49] 
+============================================================
+[2026-01-10 01:42:49] RUNNING PROOF SEQUENCE: 02 → 04 → 03 → 05 → 06 → 07 → 08
+[2026-01-10 01:42:49] ============================================================
+
+[2026-01-10 01:42:49] 
+========================================
+[2026-01-10 01:42:49] [02] Fixed-point guarantee for constraint operators
+[2026-01-10 01:42:49] ========================================
+[2026-01-10 01:42:49] Running Aristotle on proof_02.lean
+[2026-01-10 01:42:49]   Sorries before: 3
+[2026-01-10 01:42:49]   Context: proof_02_context.md
+[2026-01-10 01:42:49]   Starting Aristotle...

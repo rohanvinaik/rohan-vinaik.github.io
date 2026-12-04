@@ -1,0 +1,130 @@
+{
+  "provenance": {
+    "source": "full-pipeline (learned_second_order_som_v1) mathlib details.jsonl runs",
+    "runs": [
+      "exp_som012_hard_eval_r2",
+      "exp_som016_final_random2000_r1",
+      "exp_som016_final_random2000_r6_repair_v1",
+      "paired_condA_second",
+      "paired_condC_first",
+      "paired_condC_second"
+    ],
+    "minif2f_excluded": true,
+    "selection": "solved (success/honest_success/proved) AND accepted-skeleton >= 4 steps",
+    "n_proofs": 84,
+    "n_accepted_steps": 653
+  },
+  "caveat": "open_goals_before/after is a cumulative counter in these OLD runs and is NOT used as a live goal-stack; reliable observables are tactic-type, closed_goals_count, and search gap. Clean live-stack descent = curated re-run ssl_deep_solved_84 (pending).",
+  "deciles": [
+    {
+      "bin": 0,
+      "pos_lo": 0.0,
+      "pos_hi": 0.1,
+      "n": 59,
+      "close_frac": 0.6101694915254238,
+      "rewrite_frac": 0.06779661016949153,
+      "split_frac": 0.1016949152542373,
+      "other_frac": 0.22033898305084745,
+      "mean_search_gap": 12.576271186440678
+    },
+    {
+      "bin": 1,
+      "pos_lo": 0.1,
+      "pos_hi": 0.2,
+      "n": 71,
+      "close_frac": 0.704225352112676,
+      "rewrite_frac": 0.08450704225352113,
+      "split_frac": 0.14084507042253522,
+      "other_frac": 0.07042253521126761,
+      "mean_search_gap": 9.915492957746478
+    },
+    {
+      "bin": 2,
+      "pos_lo": 0.2,
+      "pos_hi": 0.3,
+      "n": 56,
+      "close_frac": 0.6785714285714286,
+      "rewrite_frac": 0.10714285714285714,
+      "split_frac": 0.08928571428571429,
+      "other_frac": 0.125,
+      "mean_search_gap": 9.571428571428571
+    },
+    {
+      "bin": 3,
+      "pos_lo": 0.3,
+      "pos_hi": 0.4,
+      "n": 80,
+      "close_frac": 0.45,
+      "rewrite_frac": 0.2375,
+      "split_frac": 0.225,
+      "other_frac": 0.0875,
+      "mean_search_gap": 12.7375
+    },
+    {
+      "bin": 4,
+      "pos_lo": 0.4,
+      "pos_hi": 0.5,
+      "n": 44,
+      "close_frac": 0.4090909090909091,
+      "rewrite_frac": 0.2727272727272727,
+      "split_frac": 0.29545454545454547,
+      "other_frac": 0.022727272727272728,
+      "mean_search_gap": 11.0
+    },
+    {
+      "bin": 5,
+      "pos_lo": 0.5,
+      "pos_hi": 0.6,
+      "n": 77,
+      "close_frac": 0.44155844155844154,
+      "rewrite_frac": 0.2077922077922078,
+      "split_frac": 0.2987012987012987,
+      "other_frac": 0.05194805194805195,
+      "mean_search_gap": 12.493506493506494
+    },
+    {
+      "bin": 6,
+      "pos_lo": 0.6,
+      "pos_hi": 0.7,
+      "n": 68,
+      "close_frac": 0.4264705882352941,
+      "rewrite_frac": 0.35294117647058826,
+      "split_frac": 0.17647058823529413,
+      "other_frac": 0.04411764705882353,
+      "mean_search_gap": 13.308823529411764
+    },
+    {
+      "bin": 7,
+      "pos_lo": 0.7,
+      "pos_hi": 0.8,
+      "n": 68,
+      "close_frac": 0.35294117647058826,
+      "rewrite_frac": 0.27941176470588236,
+      "split_frac": 0.16176470588235295,
+      "other_frac": 0.20588235294117646,
+      "mean_search_gap": 19.794117647058822
+    },
+    {
+      "bin": 8,
+      "pos_lo": 0.8,
+      "pos_hi": 0.9,
+      "n": 59,
+      "close_frac": 0.3559322033898305,
+      "rewrite_frac": 0.23728813559322035,
+      "split_frac": 0.2711864406779661,
+      "other_frac": 0.13559322033898305,
+      "mean_search_gap": 24.23728813559322
+    },
+    {
+      "bin": 9,
+      "pos_lo": 0.9,
+      "pos_hi": 1.0,
+      "n": 71,
+      "close_frac": 0.30985915492957744,
+      "rewrite_frac": 0.30985915492957744,
+      "split_frac": 0.1267605633802817,
+      "other_frac": 0.2535211267605634,
+      "mean_search_gap": 28.619718309859156
+    }
+  ]
+}
