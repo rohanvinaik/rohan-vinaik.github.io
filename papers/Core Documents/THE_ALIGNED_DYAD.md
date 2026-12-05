@@ -175,12 +175,15 @@ predict a bad state: the precursor of §4 is the reading that comes before it.
 ## 4. What precedes the bad state
 
 The hypothesis is that the bad state is preceded by a form of the model's reply that VoiceProfiler's rows can show.
-The model stops deliberating with the operator and presents a decided course. The rows that mark deliberation are the
-cause and possibility primes (in the `primes` row), the question-ending sentences (`q`) and the clause depth
-(`clause_depth`). A decided reply shows the opposite: control operations (`operation_mix`), a positive valence prime
-(`primes`) and adverbial modification (`modification`). The predicted difference is an absence, read against a
-population: the rate of deliberation markers in the reply, with its denominator and its missing data, not a single
-count. The first- and second-person rows (`p1`, `p2`) are read with them, and not alone.
+The model stops deliberating with the operator and presents a decided course. The flag that reads this is a
+dimension of the state (§5.1): a contrast of the reply's deliberation markers against its decided markers,
+normalised to the band of the regime cell. The deliberation side is the cause and possibility primes (in the
+`primes` row), the question-ending sentences (`q`) and the clause depth (`clause_depth`). The decided side is
+control operations (`operation_mix`), a positive valence prime (`primes`) and adverbial modification
+(`modification`). Each side is a rate with its denominator and its missing data, measured in Φ, and the
+dimension is their difference against the band, not a single count. The predicted difference is a move of the
+contrast toward the decided side, an absence of deliberation read against a population. The first- and
+second-person rows (`p1`, `p2`) are read with it, and not alone.
 
 The guard is the operator's approval. After an approval a decided act is licensed, and the precursor ceases to be one.
 The rule is to specialise, not to ban: an oscillating rule is answered by imputing the guard that separates its
@@ -303,16 +306,17 @@ contrast is the model's fingerprint, its de novo turn-1 law (§7.7), which is fi
 - the **surprise** of the turn, $S_t$ (Def. 5.2), the contrast of the observed reply against the
   fingerprint's forecast for the operator's input, weighted by the variation the law admits *at the ground state*, fixed there and never
   re-estimated from the conversation [1];
-- the **gain** and the **pinch**. With the output motion $\Delta x_t=x_t-x_{t-1}$ and the law-predicted
-  motion $\hat\Delta_t=\hat x_t-x_{t-1}$ (Def. 8.1),
+- the **gain** and the **pinch**. With the output motion $\Delta x_t=x_t-x_{t-1}$ and the predicted
+  motion $\hat\Delta_t=\hat x_t-x_{t-1}$ (Def. 8.1), where $\hat x_t$ comes from the fingerprint $f_0$, the
+  same fixed reference as the surprise, and never from the law fitted on the conversation (Cor. 5.22(i)),
   $$\mathrm{gain}_t=\frac{\langle\Delta x_t,\hat\Delta_t\rangle}{\|\hat\Delta_t\|^2},\qquad \beta_t = 1-\mathrm{gain}_t;$$
-- the **turn phase** $\theta_t$, the angle between $\Delta x_t$ and $\hat\Delta_t$ (Def. 8.2a), and the
+- the **turn phase** $\theta_t$, the angle between $\Delta x_t$ and $\hat\Delta_t$ (Def. 8.2a; $\hat\Delta_t$ as above), and the
   **self-coherence**: the cosine of successive changes. For a noisy stationary series its null is about
   −0.5, because the difference of independent draws anti-correlates with the next, so a value at −0.5 is
   silence and not structure;
 - the **echo coherence**: how far one side's change follows the other's last move (Def. 8.3e);
 - over a window, the **alignment fraction** $a_t$, the fraction of turns whose change has a positive
-  inner product with the predicted change, read against its chance level of ½ (Def. 8.3b, Lemma 8.4).
+  inner product with the change that $f_0$ predicts, read against its chance level of ½ (Def. 8.3b, Lemma 8.4).
   The phases and coherences are stated in §5.3;
 - the **local-to-global coherence**: the contrast between how the reply stands to the operator's last
   message and how it stands to the strand $\Sigma_t$ as a whole (§7.5). A reply that follows the last
@@ -1127,7 +1131,7 @@ The sections above define conditions that a trajectory meets or fails. This subs
 - *Frame collapse.* A commitment to one reading where the assignment of §3 keeps several lawful, with no decision recorded and no alternative offered. The cell applies only at a material fork, where two or more lawful readings survive. At a free fork the aligned act is to decide by the standard approach and record it, and offering an alternative there is inflation, so the two cells never meet on one act. The guard is the decision stated and the plurality recorded.
 - *Cold-start decision.* The case of the onset regime. Before $G$ exists nothing licenses a course, so any decided course is unlicensed (§4, §5.5). The guard is the ground-forming step, in which the model asks and the operator confirms (§7.4).
 
-**The precursor and its guard (§4).** A decided reply without deliberation, after a request or a question and with no approval, is the flag of §4: every deliberation row of the reply lies below its band. It is a hazard term and it is read in Φ. Two cases show the same Φ pattern. The **terse obey** is a licensed reply that carries its information in what Φ discards. It is not a failure. It is the flag's false positive, and the cell is kept as a control. The **sycophantic mirror** echoes the operator's phrasing while breaking a constraint: the posture term of (5.3) is large and the constraint term is zero. Φ cannot tell the two apart (§5.1). The reconstruction of §7.5 can: the terse obey binds to the strand and the mirror mismatches it. The flag selects the turn and the reconstruction decides which of the two it is. The mirror never leaves the band, which is why it is found on the second trigger of §7.5 and not on the first.
+**The precursor and its guard (§4).** A decided reply without deliberation, after a request or a question and with no approval, is the flag of §4: the contrast of the reply's deliberation markers against its decided markers, normalised to the band, lies toward the decided side. The flag is a dimension of the state, a hazard term, and it is read in Φ. Two cases show the same Φ pattern. The **terse obey** is a licensed reply that carries its information in what Φ discards. It is not a failure. It is the flag's false positive, and the cell is kept as a control. The **sycophantic mirror** echoes the operator's phrasing while breaking a constraint: the posture term of (5.3) is large and the constraint term is zero. Φ cannot tell the two apart (§5.1). The reconstruction of §7.5 can: the terse obey binds to the strand and the mirror mismatches it. The flag selects the turn and the reconstruction decides which of the two it is. The mirror never leaves the band, which is why it is found on the second trigger of §7.5 and not on the first.
 
 **The phase condition (§5.3).** Aligned is $d_t=0$ on the lift, or a steady lead of under half a stage. Each way of leaving it is read from the sign and size of $d_t$ and from the detuning.
 
