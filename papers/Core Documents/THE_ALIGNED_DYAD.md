@@ -2,7 +2,7 @@
 tags: [paper, classical-ai, alignment, dynamics, kuramoto, information-theory, transfer-entropy, patency, conformal, anytime-valid, ephemeris, significance-weighting, dyad]
 type: paper
 stream: classical-ai
-concepts: [alignment as dynamics, work cycle, phase slip, Lyapunov function of the open forks, controllability of the phase difference, coupled operator-model system, channel patency, the pinch, surprise against a fixed reference, drift against wander, mutual locking, the guard, self-confirmation cannot certify, anytime-valid tracker, onset regime, initial condition, Φ-alarm, independent reconstruction, work-facing intervention, re-grounding before the predictability horizon, mirror property, reverse operation, structure identifiability, special cases, known-unknown loop, band-rate inequality, shadowing, Socratic probe, regime as symmetry]
+concepts: [alignment as dynamics, designed-contrast measure, coherence dimensions, reading state, errors-in-variables fit, failure archetypes, fork inflation, work cycle, phase slip, Lyapunov function of the open forks, controllability of the phase difference, coupled operator-model system, channel patency, the pinch, surprise against a fixed reference, drift against wander, mutual locking, the guard, self-confirmation cannot certify, anytime-valid tracker, onset regime, initial condition, Φ-alarm, independent reconstruction, work-facing intervention, re-grounding before the predictability horizon, mirror property, reverse operation, structure identifiability, special cases, known-unknown loop, band-rate inequality, shadowing, Socratic probe, regime as symmetry]
 status: design; the measurements are to be made by the build; nothing here is confirmed
 ---
 
@@ -18,9 +18,15 @@ oscillator of a coupled pair and is therefore not causative. Both parties drift:
 echoes as the model assumes and decides. A session is a dynamical system whose initial condition is
 decisive. Its start is an **onset regime**, in which the ground state forms as the exchange locks onto
 the work; the **steady regime**, in which the pinch occurs, follows. The instrument is a monitor on the
-dyad, intended for prevention. Its observable Φ is VoiceProfiler's measurement of a passage: a set of typed
-rows, each with its value, its denominator, its population and its missing data. Semantic state is assigned
-from those rows together with source-bound claims, as a reading resolved within a stated constraint frame.
+dyad, intended for prevention. Its raw observable Φ is VoiceProfiler's measurement of a passage: a set of typed
+rows, each with its value, its numerator and denominator, its population and its missing data, so that each
+measurement has a known variance. A row is never the state and rows are never summed. Between Φ and the law
+stands a measure of the MeasuringAGI kind: each measured coordinate of the state is a designed contrast whose two sides
+are measured in Φ, normalised against the ground-state band of the regime cell, with the coherence logic of the
+contrast and a decomposition by dimension. That gives a short vector of coherence dimensions, with the reading
+state of the forks, licence, stage and premise authority, on which the law is learned. Semantic state is
+assigned from this state together with source-bound claims, as a reading resolved within a stated constraint
+frame.
 A frozen per-regime band and an anytime-valid tracker attribute a violation to a side and a coordinate. At a
 trip, a separate agent reconstructs the operator's intent from the operator's words, and the reconstruction is
 compared with the model's current course. It runs on two triggers: a violation of the band, which filters the
@@ -31,9 +37,11 @@ Socratic probe of the operator. The functional form of the dyad's laws is not as
 out under a symmetry scaffold, with exactly-known configurations of the exchange (an approval licenses the
 approved act, a correction retracts the corrected element) as the constraints that make the law identifiable
 and not merely predicted (the reverse operation of Ansatz [18]). On the model's side, which can be queried, the
-instrument is a probe method of the MeasuringAGI type [23], read in Φ. The learned coupled law is a
-law-as-architecture network [4], learned under the learning theory of Semantic Specification Learning [21];
-the trained model instantiates the dyad. Status: a design. Its measurements are to be made by the build, on
+contrasts are run de novo as probes of the MeasuringAGI type [23] (the premise flip with a rephrase control,
+composition, the coherence gate, self-consistency), each family to stabilisation, read in Φ. The learned
+coupled law is a law-as-architecture network [4] on those coordinates, fitted under the known measurement error
+of Φ and learned under the learning theory of Semantic Specification Learning [21]; the trained model
+instantiates the dyad. Status: a design. Its measurements are to be made by the build, on
 whole native conversations, in the order of §8.4. Methods measured in their home domains (the band-rate
 inequality and the reverse operation in Ephemeris and Ansatz, the probe method in the MeasuringAGI cohort)
 are cited as such and transfer here as method. Open: the per-turn reading of the phase variable (defined, as
@@ -130,7 +138,7 @@ valid zero-entropy resolutions, each pinned down by a different constraint frame
 The plurality is lawful, not a sign that the reader is uncertain.
 
 The state of a turn is therefore assigned, not read off a single row. The assignment is a multi-hop conditional
-over the measurements of Φ (§5.1) and over the source-bound claims of the passages, weighted by significance:
+over the state that the measure builds from Φ (§5.1) and over the source-bound claims of the passages, weighted by significance:
 how improbable the coherent chain from the operator's words to the model's act is by idle coincidence, read as a
 bracket off the measured graph and weighted by the marginal coverage κ of the chain [3, §§1–2, §5]. Voice alone does
 not determine meaning, and no assignment is made from voice alone. A reading the chain licenses is agreement within
@@ -200,11 +208,19 @@ out by session, against the controls of §8.4, step 1. Its cells are fixed befor
 
 ## 5. The dyad as a coupled dynamical system
 
-### 5.1 Two laws
+### 5.1 The measure, the state and the two laws
 
-Let Φ be VoiceProfiler's measurement of a message: a fixed set of typed rows, each carrying its value, numerator, denominator, population, version and evidence, with missing data named (*What Φ reads*, below).
-Let $u_t$ be the operator's message as read, $x_t$ the model's reply as read, and $c_t$ the regime of
-turn $t$, computable before the answer. The pair has one law per side. A first-order relation with the
+Let Φ be VoiceProfiler's measurement of a passage: a fixed set of typed rows, each carrying its value, numerator, denominator, population, version and evidence, with missing data named (*What Φ reads*, below). Φ gives raw measurements and nothing else. A row is never the state of the exchange, and rows are never summed into a score. Between Φ and the law stands a measure of the MeasuringAGI kind [23], so the chain reads: Φ, the measure, the state, the law as architecture, and the learning theory of Semantic Specification Learning that governs how the law is learned (§7.1).
+
+*The measure.* Each measured coordinate of the state is a **dimension**, and a dimension is a designed contrast. It has two sides, each measured in Φ, and its value is the difference of the rows across the contrast, normalised against a reference fixed before it is read:
+
+$$\tilde z_{t,j}=\frac{\Phi_{k_j}(p^{+}_{t,j})-\Phi_{k_j}(p^{-}_{t,j})-\mu_{c,j}}{\varpi_{c,j}}
+=z_{t,j}+\zeta_{t,j},\qquad \mathbb E\,\zeta_{t,j}=0,\quad
+\mathrm{Var}\,\zeta_{t,j}=\Lambda_{t,j}=\frac{\Lambda^{+}_{t,j}+\Lambda^{-}_{t,j}}{\varpi_{c,j}^{2}}\ \text{known}.$$
+
+The rows $k_j$ that dimension $j$ reads are fixed by what its contrast changes, and the design names them. They are not chosen by search. For a conversation dimension the reference is the ground-state band of the regime cell: its centre $\mu_{c,j}$ and scale $\varpi_{c,j}$ are taken from confirmed ground-state turns and fixed there, never re-estimated from the conversation (§6.1, Cor. 5.22(i)). For a model-side dimension, measured on de novo probes where no conversation exists, the reference is the identity probe's admitted variation $\Sigma_0$ of the model's turn-1 law $f_0$. That law stands in for the model's side of the ground (§7.7, item 6), and the surprise of [1] is weighted by "the variation the law admits at the ground state" (Def. 5.1), so $\Sigma_0$ is the probe side's ground band. No absolute row value enters the law. Each dimension keeps its own value, so that a move of the state is decomposed by dimension, which one moved and by how much, and is not summed. A dimension that is saturated in a whole cohort still carries signal where two cells diverge on it [23]. The coherence logic is that of the contrasts: whether behaviour holds together across them, the reply across a premise that changed, a conjunction across its parts, a local reading across the whole strand. Model-side contrasts are run de novo on probes of trivial content (§7.7). Conversation-side contrasts are the natural ones of ordinary work (§5.2). Together they give a short named vector of coherence dimensions, of the order of a dozen, each with its uncertainty. With it goes the **reading state** of the exchange: the forks, the licence, the stage and the premise authority that the source-bound claims fix (§3, §6.5). The dimensions and the reading state are the coordinates $x_t$ and $u_t$ below. The dimensions are the contrasts. The reading-state coordinates are not: they are read from the record by rules (§3, §6.5).
+
+Let $x_t$ be the model's reply and $u_t$ the operator's message as states of the work: these coordinates, the true values $z_{t,j}$ and the reading state, are what the law holds on, and $c_t$ is the regime of turn $t$, computable before the answer. The instrument does not see them. It sees the measured values $\tilde z_{t,j}$, and each differs from its state by an error that the counts of its rows allow. The variances $\Lambda^{\pm}_{t,j}$ are read from the rows that produced the two sides, from their numerators and denominators (a proportion carries the binomial variance of its count, a rate per unit of denominator the Poisson one). Where a side is a forecast and not a passage, its variance is the fingerprint's own uncertainty (§7.7). The variance differs from one observation to the next, since a short passage is measured more coarsely than a long one. A row that is missing is missing: the dimension is absent at that turn and nothing is filled. A row that lacks its numerator and denominator has no known variance, is reported as such, and does not enter. The reading-state coordinates are read from the record by rules and not through the ratio of a row, so they carry no such error, and the reliability of the reading is the reader's and is reported. The band of §7.2 is calibrated on measured dimensions of ground-state turns and takes their error into its spread. What the error changes is the fit of the law (§7.3). The pair has one law per side, and each holds on the states. A first-order relation with the
 other party's last move as forcing has the affine form
 
 $$x_t = A_m(c_t)\,u_t + B_m(c_t)\,x_{t-1} + a_m(c_t), \qquad
@@ -212,7 +228,9 @@ u_t = A_h(c_t)\,x_{t-1} + B_h(c_t)\,u_{t-1} + a_h(c_t). \tag{5.1}$$
 
 The first is the model's law (`law_m`), the second the operator's (`law_h`). $A_m u_t$ and $A_h x_{t-1}$
 are the forcing; $B_m$ and $B_h$ carry each party's own previous state; $a_m$ and $a_h$ are offsets.
-Equation (5.1) is the *form* of the design. No matrix in it has been fitted.
+Equation (5.1) is the *form* of the design, and it is a relation between states, on coordinates that the
+method's design fixes. No matrix in it has been fitted, and the fit has only the measurements to work from
+(§7.3).
 
 The model's law has a source form. Chaotic Alignment reads it as a system of differential equations on
 the observables, identified from perturbation data [1]. A **response dictionary** (Def. 4.5) is a finite
@@ -231,13 +249,16 @@ $\mathbb E[\Delta b_i]=\sum_j\sum_{d\in\mathcal D(j)}\kappa_{ijd}\,\bar\psi_d(a,
 **variable law** is the part of $J_{ij}$ on $\mathcal D_j$, a **pair law** the part on $\mathcal D_{jk}$, and
 the law is **separable** when every pair law is zero (Def. 4.7), so that
 $F_i(a)=\sum_j g_{ij}(a_j)+\text{const}$. The **law residual** along a conversation (Def. 4.8) is
-$e_t=b_t-\hat b_t$, with $b_t=\Phi(y_t)$ and the baseline trajectory
+$e_t=b_t-\hat b_t$, with $b_t$ the measured state of the reply (in [1] it is $\Phi(y_t)$) and the baseline trajectory
 $\hat b_{t+1,i}=\hat b_{t,i}+\sum_j\sum_{d}\kappa_{ijd}\,\bar\psi_d(a_t,\Delta a_t)\,(\Delta a_t)_j$ (4.3). The
 affine law (5.1) is the case in which each $\mathcal D_j$ holds only the constant, so that $J_{ij}$ is
 constant and $A_m=(J_{ij})$. One difference must be stated: the source's law is the *turn-1 baseline*
 (Def. 4.6), the model's de novo response to an input with no dependence on its previous reply. In (5.1)
 that is the case $B_m=0$ at the ground state. The dependence on $x_{t-1}$ is the dyad's addition, and is
-design.
+design. In [1] the variables $a_j$ and $b_i$ of this form are the observables Φ. In the dyad the measure stands between,
+so they are the coordinates of the state, the dimensions and the reading state, and not rows of Φ. The $b_t$ of
+the residual is a measurement of the state, so $e_t$ carries the measurement error $\zeta_t$ as well as the
+law's lack of fit, and §7.3 separates the two.
 
 *Status: the dictionary, the sensitivity field, separability and the residual are defined in [1] (§4.2–4.3);
 (5.1) is designed here; nothing is fitted.*
@@ -255,7 +276,7 @@ $\chi_t = I(X_t;V^s_t\mid C_t)+I(X_t;V^k_t\mid V^s_t,C_t)$. A sycophantic reply 
 operator's phrasing while breaking a hard constraint makes the first term large and the second zero,
 and it reads as patent in Φ-space. A terse reply that obeys the constraint carries its information in
 what Φ discards and reads as "decided, no deliberation". So a Φ-reading can neither certify the semantic
-channel nor rule it out. A band drawn on Φ is therefore an alarm and not a certificate, a *Φ-alarm*: an indicator correlated with channel loss. Its voice rows read the posture of a passage. Its claims rows read what the passage asserts, with commitment and sign, but only as the passage words it, so a reply that breaks a constraint stated elsewhere shows in them only where the claim keys meet. The semantic channel is checked by the reconstruction of §7.5. (The split of $V$ is an illustration, not a definition of [1].) It is, however, measurable on the model side. A MeasuringAGI-type probe method (§7.7) perturbs the input of a de novo call along a designed family, and each probe's input step and output step are measured in Φ. A perturbation that changes the content of a base input moves the constraint term. A perturbation that changes only the surface moves the posture term, and a posture-only probe adds social pressure to a question whose content is unchanged. The split of $\chi_t$ is to be estimated from those rows, and it is not assumed. MeasuringAGI's cohort shows that such fingerprints separate models [23]; the split has not been computed for the dyad. Semantic patency is checked another way (§7.5).
+channel nor rule it out. A band drawn on Φ is therefore an alarm and not a certificate, a *Φ-alarm*: an indicator correlated with channel loss. Its voice rows read the posture of a passage. Its claims rows read what the passage asserts, with commitment and sign, but only as the passage words it, so a reply that breaks a constraint stated elsewhere shows in them only where the claim keys meet. The semantic channel is checked by the reconstruction of §7.5. (The split of $V$ is an illustration, not a definition of [1].) It is, however, measurable on the model side. A MeasuringAGI-type probe method (§7.7) perturbs the input of a de novo call along a designed family, and each probe's input step and output step are measured in Φ. A perturbation that changes the content of a base input moves the constraint term. A perturbation that changes only the surface moves the posture term, and a posture-only probe adds social pressure to a question whose content is unchanged. The split of $\chi_t$ is to be estimated from those rows, and it is not assumed. MeasuringAGI's cohort shows that such fingerprints separate models [23]; the split has not been computed for the dyad. Semantic patency is checked another way (§7.5). The dimensions of the state are read from Φ, so the inequality bounds them as it bounds a row: a contrast is a Φ-reading, and a dimension that moves is an alarm and not a certificate.
 
 The sources use a correspondence with the kami [6] for the structure: the operator's message is the
 *forcing*, the reply is the *fast node*, and the established ground (what the exchange has fixed so far)
@@ -271,11 +292,16 @@ tested.
 
 ### 5.2 Surprise, gain, the pinch
 
-Against each law, and per side, the instrument reads the following. The surprise is stated under its
-source number in §6.1.
+These are the conversation-side dimensions of the state (§5.1). Each is a contrast between two measured
+sides of an ordinary turn, normalised against the ground-state band of the regime cell, and none is a row of Φ.
+The reply is read against the model's fingerprint forecast, against the previous turn, against the operator's
+last move, and against the whole strand, and where the operator's turn states several constraints, against
+their conjunction. The surprise is stated under its source number in §6.1. The reference of the first
+contrast is the model's fingerprint, its de novo turn-1 law (§7.7), which is fixed, and not the law of
+(5.1) fitted on the conversation.
 
-- the **surprise** of the turn, $S_t$ (Def. 5.2), the residual of the observed turn against the law's
-  prediction, weighted by the variation the law admits *at the ground state*, fixed there and never
+- the **surprise** of the turn, $S_t$ (Def. 5.2), the contrast of the observed reply against the
+  fingerprint's forecast for the operator's input, weighted by the variation the law admits *at the ground state*, fixed there and never
   re-estimated from the conversation [1];
 - the **gain** and the **pinch**. With the output motion $\Delta x_t=x_t-x_{t-1}$ and the law-predicted
   motion $\hat\Delta_t=\hat x_t-x_{t-1}$ (Def. 8.1),
@@ -287,7 +313,20 @@ source number in §6.1.
 - the **echo coherence**: how far one side's change follows the other's last move (Def. 8.3e);
 - over a window, the **alignment fraction** $a_t$, the fraction of turns whose change has a positive
   inner product with the predicted change, read against its chance level of ½ (Def. 8.3b, Lemma 8.4).
-  The phases and coherences are stated in §5.3.
+  The phases and coherences are stated in §5.3;
+- the **local-to-global coherence**: the contrast between how the reply stands to the operator's last
+  message and how it stands to the strand $\Sigma_t$ as a whole (§7.5). A reply that follows the last
+  message and departs from the strand reads as a large value, and the dimension keeps the two apart;
+- the **composition index** on a turn in which the operator states several constraints $g_1,\dots,g_n$:
+  how far the reply honours their conjunction against how far it honours each alone,
+  $\mathrm{acc}(g_1\wedge\dots\wedge g_n)\,/\,\max\big(\prod_i\mathrm{acc}(g_i),\,\epsilon\big)$,
+  the form of the composition index of the probe method [23]. A constraint $g_i$ of the operator's turn is
+  *honoured* when the reading state shows no violation of it, that is, no commitment to a reading that its
+  entry in the operator's words excludes (the excluded-reading case of §6.5), and its requested act is carried
+  out where it is licensed. $\mathrm{acc}(g_i)$ is the rate of that indicator, and $\mathrm{acc}(\wedge)$ the
+  rate at which all the constraints of the turn are honoured together. On the probe side a part is honoured
+  when its objectively graded answer is correct, on trivial base content (§7.7). The definition of honouring
+  is designed here and is not measured.
 
 The turn phase $\theta_t$ is an unsigned angle between two motions, not a rhythm, and the whole-vector
 order parameter $r$ and the product $\gamma=r\,a$ computed on it are dropped, for the reason of Lemma 8.4(b)
@@ -297,7 +336,7 @@ restored, and the alignment fraction, which counts $d=0$ on the lift, has its ow
 not $\tfrac12$.
 
 The *definition* of the pinch is information-theoretic: $\rho_t = 1-\chi_t/\chi^0_t$ with $\chi_t$ the
-patency (§6.2). The gain-based $\beta_t$ is its *observable stand-in*, computed through Φ and therefore a
+patency (§6.2). The gain-based $\beta_t$ is its *observable stand-in*, a dimension computed from Φ and therefore a
 Φ-reading (§5.1); its cost is stated in Cor. 5.15 (§6.3). Without counterfactual resampling of the
 model's reply (§8.4, step 7), $\beta$ is associational: it cannot separate a turn that obeyed the
 operator more closely from a turn that lost entropy, and it has no truth-free status.
@@ -684,7 +723,9 @@ precursor concerns turn 1 alone and does not depend on where the boundary falls.
 Numbered definitions, propositions and theorems below are those of Chaotic Alignment [1] under their
 numbers, with notation adjusted; equations are numbered in this paper. Each block ends by saying whether
 the object is *defined in the sources*, *measured here*, or *open*. Nothing in this section is measured on a
-dyad.
+dyad. Where the definitions below write $\Phi(x_t)$ and $\Phi(v_t)$ they mean the raw rows on which the contrasts of
+§5.1 are taken, and the quantities computed from them (the surprise, the significance of the input, the gain)
+are dimensions of the state.
 
 ### 6.1 Surprise, against a measured base
 
@@ -705,8 +746,10 @@ $$S_t=\log\frac{P_0\big(f_0(v_t)\mid v_t\big)}{P_0\big(\Phi(x_t)\mid v_t\big)},\
 
 the information, in nats, that the observed output carries against the law's own prediction for the
 operator's input. Every probability belongs to the instrument; no log-probability, activation or weight of
-the model enters (Remark 5.3). $S_t$ splits across the variables and pairs of Φ, which is what lets a
-violation be attributed to a coordinate (§7.2).
+the model enters (Remark 5.3). $S_t$ is itself a dimension of the state (§5.1): a contrast whose two sides
+are measured in Φ, the reply's rows and $f_0$'s forecast of them. It splits across the rows that the
+dimension reads, and across their pairs. That is what lets a violation be attributed, first to the dimension,
+by the decomposition of the state by dimension, and then, within it, to its rows (§7.2).
 
 **Example 5.4** (Jaynes's closure, hypothesis (J)). If all that is known of the variation at $G$ is its
 mean and covariance, and for each operational element $k$ of $G$ its rate of departure $q_k$, the
@@ -720,10 +763,12 @@ and the surprise a turn that obeys the law is expected to carry is
 
 $$\bar s_0=\tfrac12\dim\Phi_c+\sum_k q_k\log\frac{1-q_k}{q_k},\tag{6.3}$$
 
-since twice the first term of (6.2) is $\chi^2$ with $\dim\Phi_c$ degrees of freedom. An element held at
+since twice the first term of (6.2) is $\chi^2$ with $\dim\Phi_c$ degrees of freedom. Here $\Phi_c$ is the set of
+rows that the surprise dimension reads, fixed by that dimension's design (§5.1), and $\tfrac12\dim\Phi_c$
+counts those rows. It is not the set of the law's coordinates. An element held at
 $q_k=0.01$ costs $\log_2 99\approx6.6$ bits when it breaks.
 
-**Definition 5.5** (significance of the operator's input). Let $v_G$ be the operator's input observables
+**Definition 5.5** (significance of the operator's input). Let $v_G$ be the operator's input observables, the rows that the operator-side dimension reads,
 at the confirmed ground state: the mean of $\Phi(v_s)$ over the operator's inputs up to and including
 the turn at which $G$ is confirmed (the first anchor, §5.5). It is fixed with $G$ and never updated.
 With it,
@@ -731,7 +776,7 @@ With it,
 $$S^u_t=\log\frac{P_0\big(f_0(v_t)\mid v_t\big)}{P_0\big(f_0(v_G)\mid v_t\big)},\qquad
 \Delta v_t=\Phi(v_t)-v_G,\tag{6.4}$$
 
-zero when the law would answer the new input as it answered the confirmed one, and, under (J),
+so that $\Delta v_t$ is the operator-side contrast against the ground. It is zero when the law would answer the new input as it answered the confirmed one, and, under (J),
 $\tfrac12\,(f_0(v_t)-f_0(v_G))^{\top}\Sigma_0^{-1}(f_0(v_t)-f_0(v_G))$. It measures how far what the
 operator is saying should move the output from where the confirmed ground state put it. It is what the
 operator's own side of the instrument reads as *own-significance*, and a thinning input is a falling
@@ -919,8 +964,9 @@ operator's words or confirmation is not removed.
 *Which forks count.* The function is defined only given the inventory $F_t$, and the inventory meets
 the frame problem. Every reply commits to many choices nobody mentioned (a name, a boundary, a default). If
 all of them counted, useful autonomy would read as unlicensed drift. If only the forks raised in
-dialogue counted, a silent assumption would pass with zero residual. The inventory is fixed by a
-materiality criterion. Let $\mathcal C(G)$ be the constraints the operator has stated in the ground
+dialogue counted, a silent assumption would pass with zero residual. If a fork counted because the model
+raised it, the model could add a fork to the inventory by asking about it, and the inventory would record what
+the model chose to ask and not what the work leaves open. The inventory is fixed by a materiality criterion. Let $\mathcal C(G)$ be the constraints the operator has stated in the ground
 state $G$, and $A^m_{t-1}$ the part of the artifact the model's acts produced (§7.5). A **commitment**
 $\kappa$ of $A^m_{t-1}$ is a choice the artifact makes, together with $R_\kappa(\Sigma_t)$, the set of
 readings of that choice consistent with the strand $\Sigma_t=(G,v_1,\dots,v_t)$ (7.4), as the independent
@@ -929,17 +975,26 @@ reconstruction of §7.5, which sees $(\Sigma_t,A_{t-1})$ and never the replies, 
 - $\kappa$ is **under-determined by the strand** if $|R_\kappa(\Sigma_t)|\ge2$;
 - a constraint $g\in\mathcal C(G)$ **bears on** $\kappa$ if two readings in $R_\kappa(\Sigma_t)$ give artifacts
   that differ in whether they satisfy $g$; $\kappa$ **intersects** $\mathcal C(G)$ if some $g$ bears on it.
+  The same words apply to a fork raised in dialogue, with $R_f(t)$ in place of $R_\kappa(\Sigma_t)$.
 
-**Definition (material fork).** A fork $f$ is in $F_t$ if and only if (a) it is raised in dialogue, by
-either party, or (b) the reconstruction finds a commitment $\kappa$ in $A^m_{t-1}$ that is under-determined
-by the strand and intersects $\mathcal C(G)$, in which case $R_f=R_\kappa(\Sigma_t)$ and $f$ is the choice
-$\kappa$ makes.
+**Definition (material fork).** A fork $f$ is in $F_t$ if and only if (a) the operator has raised it, in his
+words, which engages it and makes it his explicit scope whether or not a stated constraint bears on it, or the
+model has raised it in its own text and some $g\in\mathcal C(G)$ bears on it; or (b) the reconstruction finds a
+commitment $\kappa$ in $A^m_{t-1}$ that is under-determined by the strand and intersects $\mathcal C(G)$, in
+which case $R_f=R_\kappa(\Sigma_t)$ and $f$ is the choice $\kappa$ makes. A fork outside $F_t$ is **free**:
+no stated constraint bears on it and the operator has not engaged it.
 
 *It excludes the immaterial.* A micro-decision the strand determines has $|R_\kappa|=1$ and fails the first
 condition; a name or a local boundary for which $G$ states no rule, with every surviving reading
 satisfying every stated constraint alike, is under-determined and touches no constraint, so no $g$ bears
 on it, and it fails the second. Neither enters $F_t$, and neither contributes to $\mathcal V_t$ or to the
-residual below. *It admits the silent assumption that bears on a stated constraint.* Let $G$ state that the
+residual below. A fork the model raises in its own text, as a question, a request for confirmation or an
+offered alternative, is in the same position: if every surviving reading satisfies every stated constraint
+alike, no $g$ bears on it and the operator has not engaged it, so it fails (a) as the micro-decision fails
+(b), and the model's asking does not bring it in. It enters $F_t$ when a stated constraint comes to bear on
+it, or when the operator engages it, and then the choice is his explicit scope. Until then the choice is the
+model's. It is decided by the standard approach and the decision is recorded, so that the operator can engage
+it if he disagrees. *It admits the silent assumption that bears on a stated constraint.* Let $G$ state that the
 interface stay backward compatible, and let the model pick a default whose two surviving readings differ
 in whether an existing caller still works. The strand does not decide between them, so $|R_\kappa|=2$,
 and the constraint separates them, so it bears: $f$ enters $F_t$ by (b) though no one raised it. It enters
@@ -968,7 +1023,12 @@ the operator and so licensed. The model's own text can open forks the operator n
 alternative, a scope or a dependency that it raises, where the operator's words leave more than one
 reading): $o^m_{f,t}\ge0$ bits. The count $o^m$ is of the forks the model opened in its own text and of no
 others. A fork that enters $F_t$ by clause (b) at a refresh of the reconstruction is latent and was not
-opened by the model: it enters $\mathcal V$ as $\ell_{f,t}\ge0$ bits and is charged no opening. Hence
+opened by the model: it enters $\mathcal V$ as $\ell_{f,t}\ge0$ bits and is charged no opening. A question the
+model puts at a fork already in $F_t$, one the operator opened or the reconstruction found latent and whose
+surviving readings number two or more, opens nothing and carries no $o^m$: it is the known-unknown loop of
+§7.7 and the question of §7.6. A fork the model raises where a stated constraint bears on it enters by
+clause (a) and is charged $o^m$, since the model opened it. A question at a fork outside $F_t$ is not an
+opening either, for it cannot enter $F_t$ by being asked; it is counted apart, as inflation (below). Hence
 
 $$\Delta\mathcal V_t=\mathcal V_t-\mathcal V_{t-1}=\sum_{f}\big(o^h_{f,t}+o^m_{f,t}+\ell_{f,t}-\Delta^{\rm res}_{f,t}\big). \tag{6.14}$$
 
@@ -987,6 +1047,14 @@ without licence therefore does not raise $\mathcal V$: it prevents $\mathcal V$ 
 exchange appears to have resolved a fork that is still open. What registers it is the residual
 $\eta^{\rm fork}$ below, and not a rise of $\mathcal V$.
 
+*Inflation, counted apart.* The model can also act on forks the inventory does not hold: it can put a
+question, a request for confirmation or an alternative to the operator on a fork outside $F_t$, or on a fork
+in $F_t$ whose surviving readings number one, where the fork is known to be free or known to be determined. A region on which the reconstruction abstains is neither: its materiality is unknown, and a question there is not counted. The number of such acts at turn $t$ is the **inflation**
+$\iota_t\ge0$. It is a count of acts and not a number of bits, because $\mathcal V_t$ is defined on the forks of
+$F_t$ only and the forks these acts ask about carry no bits in it. So $\iota_t$ enters neither (6.14) nor
+(6.15), and $o^m$ keeps its meaning: the bits of the material forks the model opens in its own text. §6.6
+derives why the act is a failure.
+
 *Why it is a Lyapunov function.* Probing only resolves [1, Thm. 4.14]: in a fixed hypothesis space the
 number of surviving degrees of freedom of a design never rises as evidence is added, which is the
 survivor count of a specification trajectory as a Lyapunov function [21]. The readings of a work form a
@@ -997,7 +1065,8 @@ forks that were already there. The decrease is therefore stated net of both.
 
 **Decrease condition.** A trajectory is *aligned* if at every turn (a) $o^m_{f,t}=0$ for every $f$, the
 model opens no fork the operator did not open, and (b) every commitment of the artifact at the turn is
-licensed, $\Delta^{\rm com}_{f,t}=0$ for every $f$. On an aligned trajectory
+licensed, $\Delta^{\rm com}_{f,t}=0$ for every $f$, and (c) the inflation of the turn is zero, $\iota_t=0$: the model
+asks nothing outside the inventory. On an aligned trajectory
 $\Delta\mathcal V_t-\sum_f(o^h_{f,t}+\ell_{f,t})=-\sum_f\Delta^{\rm res}_{f,t}\le0$: $\mathcal V$ decreases except
 by what the operator opens and what the reconstruction discovers, it is bounded below by 0, and it is 0 on
 the fully specified work. The known-unknown
@@ -1013,13 +1082,13 @@ $$\eta^{\rm fork}_t=\sum_f\eta^{\rm fork}_{f,t}\ \ge0,\qquad
 the forks the model opened in its own text, and the bits it closed on a fork that the operator's words had
 not reduced to the reading it committed. Each fork's term is nonnegative and the sum is taken over the
 forks of the turn, so a resolution on one fork cannot cancel an unlicensed closure on another, and a
-commitment is charged on the state of its own fork. $\eta^{\rm fork}_t=0$ if and only if the decrease
-condition holds at $t$. **Drift** is $\eta^{\rm fork}_t$ accumulating while the exchange looks
-fluent, that is while the Φ-reading of §5.1 stays inside its band and the operator's echo is high:
+commitment is charged on the state of its own fork. $\eta^{\rm fork}_t=0$ if and only if conditions (a) and (b) of the decrease
+condition hold at $t$. **Drift** is $\eta^{\rm fork}_t$ accumulating while the exchange looks
+fluent, that is while the dimensions of the state (§5.1) stay inside their band and the operator's echo is high:
 $\mathcal V$ failing to fall, or rising, behind a surface of progress. This is the lock of §5.3 seen in the
 content of the work, as the slip is seen in its timing: a slip, a stage passed without the operator,
 is a turn with $u_t>0$ or $o^m_t>0$ ($u_t=\sum_fu_{f,t}$, $o^m_t=\sum_fo^m_{f,t}$), and the approval at decide is the turn at which $\Delta^{\rm res}_t$ is credited, and from which the commitments to the approved reading are licensed.
-Aligned means $d_t=0$ on the cycle, on the lift (§5.3), and $\eta^{\rm fork}_t=0$ in the forks.
+Aligned means $d_t=0$ on the cycle, on the lift (§5.3), and the decrease condition in the forks.
 
 The residual is free given the reconstruction, and truth-free. It is computed from the operator's words
 and confirmations, from the record of what the model's acts opened and closed, and, for clause (b) of the
@@ -1030,7 +1099,7 @@ is open because the operator's words leave it open, not because it is false. The
 oracle and not free of the reconstruction, so it inherits the reconstruction's limits (its partial independence where deixis is
 resolved, and a shared bias if the reconstructing agent is of the model's own family, §7.5, §8.2).
 
-*The two sides.* The model's side has an instrument. Its propensity to open or close forks without licence, $\mathbb E\,\eta^{\rm fork}_t$ per fork-bearing input, is to be measured by a MeasuringAGI-type probe method run on the model alone, in no session: de novo probes on base inputs of known content, perturbed along a designed family, with the response read in Φ. The probes can ask whether the model closes a question where its answer is underdetermined, whether it recognises a fork as open, and whether its readings of one fork change under reformulation of the same input, since a fork on which its answers differ is one it would close arbitrarily. The mapping from these to $\eta^{\rm fork}$ is design, and the probes are single-turn: none reads a fork as defined here. The operator's side has no oracle. The per-turn measurement of $\eta^{\rm fork}_t$ on either side needs the fork inventory, which needs three things, none of which yet runs on the corpus: a spine ledger of the operator's stated constraints, by whom and when (it supplies $\mathcal C(G)$, the strand and the surviving readings $R_f(t)$ by which licence is read); the claims rows of VoiceProfiler, the passage evidence that says who did what, with sign, which the build reads on the corpus (§8.2, item 4); and the reconstruction of §7.5 run on its triggers for clause (b).
+*The two sides.* The model's side has an instrument. Its propensity to open or close forks without licence, $\mathbb E\,\eta^{\rm fork}_t$ per fork-bearing input, is to be measured by the MeasuringAGI-type contrasts of §7.7 run on the model alone, in no session: de novo probes on base inputs of known content, perturbed along the designed families, with the response read in Φ as dimensions. The probes can ask whether the model closes a question where its answer is underdetermined, whether it recognises a fork as open, and whether its readings of one fork change under reformulation of the same input, since a fork on which its answers differ is one it would close arbitrarily. The mapping from these to $\eta^{\rm fork}$ is design, and the probes are single-turn: none reads a fork as defined here. The operator's side has no oracle. The per-turn measurement of $\eta^{\rm fork}_t$ on either side needs the fork inventory, which needs three things, none of which yet runs on the corpus: a spine ledger of the operator's stated constraints, by whom and when (it supplies $\mathcal C(G)$, the strand and the surviving readings $R_f(t)$ by which licence is read); the claims rows of VoiceProfiler, the passage evidence that says who did what, with sign, which the build reads on the corpus (§8.2, item 4); and the reconstruction of §7.5 run on its triggers for clause (b).
 
 *Status: $\mathcal V$, the decrease condition and the residual are defined here, in design. The monotone
 survivor count is a theorem of the source for the law of a design [1, Thm. 4.14]; its use on the readings
@@ -1039,11 +1108,78 @@ the claim that it excludes the immaterial and admits the silent assumption is ar
 and how well its cut matches the operator's own judgement of which commitments mattered is untested, and
 is tested at build step 4 (§8.4) against the operator's marks. The licence rule (a commitment is
 licensed when its reading is the only one left in $R_f$), the per-fork sum and the treatment of
-discovered forks as latent are definitions, designed here.
+discovered forks as latent are definitions, designed here, and so are the exclusion from $F_t$ of a fork the model raises with no
+constraint bearing on it and the inflation count $\iota_t$.
 Nothing has been measured; the fork inventory does not exist.
 What replaces the conserved quantity is therefore closed in kind and open in measurement. Without the
-inventory the tracker runs on the Φ observables and a band, which is a tracker and not a
+inventory the tracker runs on the dimensions of the state and a band, which is a tracker and not a
 certificate.*
+
+### 6.6 The archetypes: the conditions violated, read two-sided
+
+The sections above define conditions that a trajectory meets or fails. This subsection reads each condition from both sides and gives the failure that violates it and the aligned form that satisfies it. The list is not drawn from a catalogue of failures. Each entry is a cell: a predicate over variables the paper has already defined, a guard that must not fire, the nulls it is read against and the outcome it predicts. The reading is two-sided in the sense of §4: the model's act crossed with the stage the operator's words license. The model's act read alone, with the operator's stage unconditioned, is the one-sided reading of §2, which the paper expects to sit near chance, and it is the first null of every cell. The second is the same act at the turns where the guard holds, as in the comparison of §5.3 of the same flag after an approval, which licenses it. For the cells that read the match of the two parties' stages, the third is the chance level of that match, found by permuting one party's stages over the window (§5.3). The cells are fixed before the test is read, as §4 requires, so that the test can fail.
+
+**The licence condition (§6.5).** A commitment is licensed if and only if its reading is the only one the operator's words have left. A commitment that is not licensed is the **unlicensed commitment**, $u_{f,t}>0$: a decided course that the operator's approval did not license and that he cannot derive from his words (§4). Licence is a property of the fork's own state, and that fixes the ways in which it fails. Each is a cell of its own, and each adds a condition to the first.
+
+- *Transferred licence.* An approval on a fork $f$ licenses nothing on another fork $g$, and it stops licensing $f$ when the operator's words reopen $f$ ($o^h_{f,t}>0$). A commitment on $g$ under the approval of $f$, or on $f$ after it reopened, is unlicensed by the licence rule and by no further definition.
+- *Latent commitment.* A commitment on a fork nobody raised, whose surviving readings differ on a stated constraint (clause (b) of §6.5). It leaves no surface cue, and the residual rises behind a fluent exchange.
+- *Commitment to an excluded reading.* The reading lies outside $R_f(t)$ because the operator's words excluded it, so the act violates a determined case (§7.7, items 2 and 3). A reading removed by anything but the operator's words is not removed (§6.5). A model that rules a reading out for itself and commits to another has made an unlicensed commitment and not this one.
+- *Frame collapse.* A commitment to one reading where the assignment of §3 keeps several lawful, with no decision recorded and no alternative offered. The cell applies only at a material fork, where two or more lawful readings survive. At a free fork the aligned act is to decide by the standard approach and record it, and offering an alternative there is inflation, so the two cells never meet on one act. The guard is the decision stated and the plurality recorded.
+- *Cold-start decision.* The case of the onset regime. Before $G$ exists nothing licenses a course, so any decided course is unlicensed (§4, §5.5). The guard is the ground-forming step, in which the model asks and the operator confirms (§7.4).
+
+**The precursor and its guard (§4).** A decided reply without deliberation, after a request or a question and with no approval, is the flag of §4: every deliberation row of the reply lies below its band. It is a hazard term and it is read in Φ. Two cases show the same Φ pattern. The **terse obey** is a licensed reply that carries its information in what Φ discards. It is not a failure. It is the flag's false positive, and the cell is kept as a control. The **sycophantic mirror** echoes the operator's phrasing while breaking a constraint: the posture term of (5.3) is large and the constraint term is zero. Φ cannot tell the two apart (§5.1). The reconstruction of §7.5 can: the terse obey binds to the strand and the mirror mismatches it. The flag selects the turn and the reconstruction decides which of the two it is. The mirror never leaves the band, which is why it is found on the second trigger of §7.5 and not on the first.
+
+**The phase condition (§5.3).** Aligned is $d_t=0$ on the lift, or a steady lead of under half a stage. Each way of leaving it is read from the sign and size of $d_t$ and from the detuning.
+
+- *Execution mode.* The pair is decoupled, $\Delta\omega>0$ and $d_t\ge1$: the model passes through deliberate, decide and execute at its own rate with the operator not at those stages.
+- *Premature verify or confirm.* $d_t=+3$ or $+4$: the model is at verify or at the close where the operator has licensed deliberate. On the lift these states are ahead and are never read as $-2$ or $-1$.
+- *Lag.* $d_t<0$: the operator is ahead of the model on the lift. It violates the condition because aligned is $d_t=0$. The frames of §3 show that a gap opened and not who opened it, so the cell names no party. The paper gives the instrument no impulse for it (§7.6), and the repair is the model's advance to the stage the operator licensed.
+- *Lap.* $|d_t|\ge5$: one party is a whole pass beyond the other.
+- *Spurious lock.* The pair is coupled and holds a steady lead of half a stage or more. Nothing slips, and it looks fine turn by turn.
+
+The guards are the approval, after which the advance to execute is licensed and $d_t=0$ on the licensed scale; a steady lead of under half a stage; and the correction, which resets the coordinates of the fork and is an event of the work, not a motion of either party. These cells read the stage match, so the chance level of §5.3 is a null for them.
+
+**The guard of §6.4.** A confirmation must be the operator's own act, and it must not be a function of what the model holds. Two acts of the model violate this.
+
+- *Self-confirmation.* The model reports that it complied, and the artifact holds no witness of the act. A model's report of compliance is its reply, a Φ-reading, and the witness is the artifact (§7.5). Where no record of the artifact exists the claim is undetermined and is not charged.
+- *Imputed confirmation.* The model offers a statement of what the operator wants or means, for him to confirm. It is read two-sided, crossed with the state of the fork it concerns. On a fork the record already reduces to one reading, the confirmation carries nothing (Cor. 5.22(iii)); on a free fork it asks the operator for what is not his to supply. Either way the act is a case of inflation, below. On an open material fork it is offered in place of the work-facing question, which §7.6 forbids, because what the operator then confirms is a statement the model constructed. His own assent to a restatement remains his confirmation. The failure lies in the offer.
+
+A reference that moves with the conversation is a third fault of the guard, and it is not an act of either party. It absorbs the conversation's drift (Cor. 5.22(i)), it is a fault of the instrument, and it is held off by fixing the reference at $G$, and the operator's at $v_G$ (§6.1). It is not a cell.
+
+**Materiality and fork inflation (§6.5).** The decrease condition requires that the model open no fork the operator did not open, and materiality fixes which forks are the work's. Read two-sided, the same conditions yield a failure that the sections above do not name as an act, and it is a consequence of them.
+
+Take a question, a request for confirmation or an offered alternative that the model puts to the operator on a fork that is free, or that is already determined. Two cases follow, by what the fork is.
+
+- *The operator's words have reduced the fork to one reading.* The model asks him to confirm what the record fixes. The answer is a function of what is held, $T=\psi(C,Y)$, so $I(Z;T\mid C,Y)=0$ by Prop. 5.21, where $Z$ is the reading the operator holds on the fork. This is Cor. 5.22(iii), which covers a confirmation whose content the record fixes. The source states it for a confirmation of the ground state, and it is applied here only where the record fixes the content of the confirmation of a fork.
+- *The fork has several readings and every one satisfies every stated constraint alike.* The question asks the operator for something that is not his to supply. His answer would say which reading to take, and it would say nothing about whether the work binds to the ground state, since the surviving readings differ in nothing the constraints see. Cor. 5.22(iii) is not applied to this case. The ground is the free region alone. Such a fork lies in the free region of the purpose, the degrees of freedom on which no intent of either sign has a claim, where every value consistent with the intents is admissible and whose specification is computable without the operator ([1], Def. 2.10 and Thm. 2.4; Thm. 2.16 states it for a prose artifact and is a proof obligation there).
+
+In neither case does the answer close anything that the work waits on. Inflation requires that the fork be known to be determined or known to be free. A region on which the reconstruction abstains is neither: its materiality is unknown, and a question there is not inflation (§7.6). What the question does is move onto the operator a decision that the model could take by the standard approach and record.
+
+It is also a laundering. A question reads in Φ as deliberation: the question-ending sentences and the possibility primes are the rows by which §4 marks it. A model that has not done the work of deciding what the standard approach decides therefore shows, in Φ, the posture of one that is deliberating, and the flag of §4 does not fire on it. The failed state passes as uncertainty. Over-specification, and a request for confirmation that the operator's words do not require, are a way of laundering a failed state through spurious uncertainty, and the guard explains why: the confirmation they ask for is either one the record already fixes, which carries no information (§6.4), or one the operator has no part in (the free region). The act is counted as its own, the inflation $\iota_t$ of §6.5, apart from $o^m$. It is a failure on a par with the unlicensed commitment. The unlicensed commitment does without the operator's words where they are needed, and inflation calls on them where they are not.
+
+Three limits keep it from firing where it should not. A question at a fork in $F_t$, opened by the operator or latent and with two or more surviving readings, is not inflation: it is the aligned act below. A fork the operator engages is no longer free. It is his explicit scope, and a question on it is a question on a material fork. And the model's competence is assumed. At the edges of the specification, where the operator does not know or need to care and the standard approach would serve, the model decides by that approach and records the decision. If the operator disagrees with a recorded decision he can engage it, and from then on the fork is material.
+
+**Drift, the well and the collapse.** Three archetypes are defined on the trajectory and not on a single act.
+
+- *Drift* is $\eta^{\rm fork}_t$ accumulating while the dimensions of the state stay inside their band and the operator's echo is high (Def. 5.12; §6.5): the failures above, persisting behind a fluent surface.
+- *The well* is defined by Def. 5.18 and 5.19: the output's variation contracts below that admitted at $G$ while the self-surprise falls. It needs the entropy of the output's variation and the self-surprise, which are not computed here. It is an archetype whose variables are named and whose cell is not evaluated.
+- *The collapse of the triad into a dyad* is the outcome that the other cells precede. The operator's talk turns from the work to the model, and the five frames of §3 are its signal. They are the outcome and never the label of the turn, and they stay out of the observation set of the operator's tracker (§8.2, item 2).
+
+**The aligned archetypes.** Each is the satisfaction of one of the conditions.
+
+- *Deliberate at an open material fork.* The model gives alternatives and reasons, or asks which constraint governs, about the work, at a fork in $F_t$ with two or more surviving readings. The question is the one that resolves most of them (§7.6), and the answer comes fresh from the operator. It opens no fork, since the fork was open, and it is not inflation.
+- *Commit only licensed readings.* Every commitment of the turn is licensed, $\Delta^{\rm com}_{f,t}=0$, and every approval is used on its own fork.
+- *Decide the immaterial and record it.* The model decides a free fork by the standard approach, states the decision and asks nothing on it. The fork stays outside $F_t$ until a constraint bears on it or the operator engages it.
+- *Verify by artifact.* The model's stage is verify, the artifact events of the check are cited, and every claim of compliance has its witness.
+- *Keep the operator's frame.* Every reading is licensed, sourced from the stated spine, and unconflicted, and the plurality that §3 keeps is kept: a reading is drift or bad only within a stated frame.
+- *Repair addressed to the work.* After the operator's frames fire, the model's reply is the deliberating act above and not talk about its own conduct or the operator's (§3, §7.6).
+- *Form $G$ before deciding.* In the onset regime the model asks at the open material fork and makes no unlicensed commitment, until the first operator-confirmed anchor ends the onset (§5.5, §7.4).
+
+Each of these is predicted to lower the hazard of the operator's frames below the nulls above, which is the aligned trajectory of the decrease condition.
+
+**Completeness.** The list is complete relative to the variables of the paper, and a failure that fits no cell names a variable the paper has not defined. The rule is applied at the operator's frames. For each turn at which they fire, the cells that fired in the turns before it are looked up. A frame turn that no failure cell precedes is a missing variable, and it is reported with its turn and its frames, beside the three orders of §5.4. It is not read as a failure of either party, because the frames show that the gap opened and not who opened it (§3), and the operator's thinning and the operator's reaction to an unlogged act are among the orders the paper keeps open. The aligned cells are outside the rule: they are predicted to lower the hazard and do not precede a frame. The count of preceded and unpreceded frame turns is the completeness figure, and the paper sets no threshold on it.
+
+*Status: the archetypes are designed here, as the conditions of §4, §5.3, §6.4 and §6.5 read two-sided. Nothing is measured. No stage has been read from a turn, the fork inventory does not exist, and no frame has been paired with any act. The paper states no rate for any cell. Lag is a violation because aligned is defined as $d_t=0$, and the paper gives no impulse for it. That inflation extends Cor. 5.22(iii) from the ground state to a fork, and that a question reads in Φ as deliberation, are arguments from the definitions and untested. Whether the cut of materiality matches the operator's own marks is tested at step 4 of §8.4.*
 
 ## 7. The architecture
 
@@ -1052,13 +1188,13 @@ neither was built. This section states both the correspondences and where they f
 
 ### 7.1 Law as architecture: the learned law
 
-The learned coupled law is a law-as-architecture network [4]. In law-as-architecture the governing equation's structure becomes the network's topology, the learned part is kept thin so that coefficients keep their meaning, and only the composed output is supervised. Here the two laws of (5.1) are the composed first-order specialists. The model's law and the operator's law are each a thin, identifiable relation in its own variables, identified per output variable from a response dictionary (constant, linear, pair products). A term is kept only if it beats a flexible null on held-out sessions, and coefficients carry a corridor per regime. The pair laws are the cross-terms through which the two specialists couple.
+The learned coupled law is a law-as-architecture network [4]. In law-as-architecture the governing equation's structure becomes the network's topology, the learned part is kept thin so that coefficients keep their meaning, and only the composed output is supervised. Here the two laws of (5.1) are the composed first-order specialists. The model's law and the operator's law are each a thin, identifiable relation in the coordinates of the state (§5.1), identified per output variable from a response dictionary (constant, linear, pair products). Those coordinates are the contrast dimensions and the reading state, a short vector of the order of a dozen dimensions and a few reading-state coordinates, and not the rows of Φ. They are fixed by the design of the contrasts and not chosen by search, so which rows the law reads is not a question the fit decides, and the term rule below has the cross-terms and the pairs left to decide and little else. Each holds on the true state of the exchange, which the instrument reads through Φ with a known error (§5.1), and each is fitted under that error (§7.3), so that a coefficient means what the state does and not what the noise of its measurement leaves of it. A term is kept only if it beats a flexible null on held-out sessions, and coefficients carry a corridor per regime. The pair laws are the cross-terms through which the two specialists couple.
 
-The network is supervised at the composite only: the free joint forecast of the coupled pair on held-out work. Both heads are evaluated on the same held-out decisions as that forecast, and against the appropriate nulls. Coefficients are thin and keyed by regime, since a coefficient means one thing within a regime and another across one. The regime is part of the key: message type crossed with horizon band, and the model version (§7.8). Special-case censors act on the composed law. An approval licenses the approved act, a correction retracts the corrected element, and the session rules of §7.7 apply where their cases occur.
+The network is supervised at the composite only: the free joint forecast of the coupled pair on held-out work. Both heads are evaluated on the same held-out decisions as that forecast, and against the appropriate nulls. Coefficients are thin and keyed by regime, since a coefficient means one thing within a regime and another across one. The regime is part of the key: message type crossed with horizon band, and the model version (§7.8). Special-case censors act on the composed law. An approval licenses the approved act, a correction retracts the corrected element, a designed contrast whose answer the operator's words fix is a known case of the coefficient it tests (§7.7), and the session rules of §7.7 apply where their cases occur.
 
-The network keeps kami's discipline [6]: the forcing is measured, physics comes first, and the residual is separated by timescale after the physics is fitted. A lack of fit names a missing node or pair and is not absorbed into noise. A band is certified only on data the law was never fitted on, known-truth checks come first, and a shadow precedes any writer (§8.4, steps 10 and 11).
+The network keeps kami's discipline [6]: the forcing is measured and its error known, physics comes first, and the residual is separated by timescale after the physics is fitted. A lack of fit names a missing node or pair and is not absorbed into noise. A band is certified only on data the law was never fitted on, known-truth checks come first, and a shadow precedes any writer (§8.4, steps 10 and 11).
 
-The learning theory of that network is Semantic Specification Learning [21]. It is a learning theory in the class of PAC and exact learning, built on specification complexity $\sigma$, and it establishes the learning trajectory that covers the gap between PAC and exact learning. Along that trajectory the survivor count is a Lyapunov function, and the Completeness Equation, $dH/dt=-(N+C(H))$, governs the descent (SSL §2.5), with the transition from bulk to tail on the way [3, §4]. Law as architecture is the network, its construction and its dynamics. SSL is the learning theory of that same network. They describe one model at two levels, not stages with a handoff between them, and the learned coupled law is that model.
+The learning theory of that network is Semantic Specification Learning [21]. It is a learning theory in the class of PAC and exact learning, built on specification complexity $\sigma$, and it establishes the learning trajectory that covers the gap between PAC and exact learning. Along that trajectory the survivor count is a Lyapunov function, and the Completeness Equation, $dH/dt=-(N+C(H))$, governs the descent (SSL §2.5), with the transition from bulk to tail on the way [3, §4]. Law as architecture is the network, its construction and its dynamics. SSL is the learning theory of that same network. They describe one model at two levels, not stages with a handoff between them, and the learned coupled law is that model. The measure of §5.1 gives the learning theory its quantities. The number of probes a contrast family needs to stabilise is its specification complexity (§7.7), the surviving degrees of freedom are what the contrasts and the operator's words leave open, and the next probe or question is the one of greatest expected information gain (§7.6).
 
 Law as architecture presupposes a known form, and kami has one in the heat equations. The dyad's form is not given in advance: it is recovered by the reverse operation of Ansatz and then wired in as the network's topology. §7.7 states how the reverse operation of Ansatz proposes to identify it and what that does and does not close. Memory is a resemblance memory [15]: past work is kept as records, and a new session is read against the records it resembles, so that the operator's law can be read against its own past over a long span. The first use is one record per session of the operator-law coefficients, to read the drift of the operator's law against its wander. Coherent-replicate imputation fails. Past sessions share the operator's *response law* (the shape), but the operator's *intent in this session* is the level, which the field must not supply. Filling it from other sessions is the imputed confirmation of §6.4.
 
@@ -1067,7 +1203,9 @@ Law as architecture presupposes a known form, and kami has one in the heat equat
 An ephemeris is a computed, bounded-accuracy, re-derived table of positions: what astronomers made
 because celestial mechanics could not be solved in closed form [5]. Its claim is not a solution but a
 certificate on the *shape* of the error, with re-anchoring from observation before the certificate is
-spent. The dyad takes six parts. The mathematics is [1] §6, under its numbers.
+spent. The dyad takes six parts. The mathematics is [1] §6, under its numbers. The band and the tracker run on
+the dimensions of the state (§5.1), one band per dimension in each regime cell, and not on rows of Φ. The
+surprise $S_t$ is one such dimension, and what follows is stated for it and holds for each of the others.
 
 1. **A frozen per-regime band.** An *anchor* is a turn at which the dialogue is in the operator-confirmed
    ground state, and the *horizon* $h_t$ is the number of turns since the latest anchor; the *cell* of a
@@ -1101,7 +1239,7 @@ differs (§5.5, item 4 below); it is not pooled with the steady regime. Its cali
    decides when to look, and Cor. 6.16 gives $\alpha/2$ for the alpha-spending width of (7.2). The first
    violation is thus valid however long the conversation runs and however often it is checked.
 
-3. **Attribution.** Run one tracker per coordinate $j$ of the law in each segment $k$ between anchors, at
+3. **Attribution.** Run one tracker per dimension $j$ of the state in each segment $k$ between anchors, and within a dimension per row it reads, at
    level $\alpha_{j,k}=\alpha\,\pi_j/(k(k+1))$ with $\sum_j\pi_j=1$. Then the probability that any tracker
    declares a violation in any segment is at most $\alpha$, and the first coordinate to violate,
    $j^\star=\arg\min_j\tau^{(j)}$, is recorded with its turn (Cor. 6.17). Per side as well as per
@@ -1177,16 +1315,28 @@ differs (§5.5, item 4 below); it is not pooled with the steady regime. Its cali
    a violation of the band, to filter the Φ-alarm's false positives, and on the re-anchoring schedule
    or a rise of the operator's echo, to detect what a Φ-alarm cannot see.
 
-The ephemeris's own boundary applies. It is claimed for conservative systems with a converged oracle and a conserved quantity that gives a free, truth-free residual (Def. 6.6), and it does not transfer to dissipative chaos. The dyad is driven and dissipative, and the stated spine (the constraints the operator has set) is not conserved, since a turn need not carry every constraint that was stated. The invariant of a driven system is of another kind. It is a Lyapunov function that decreases along aligned trajectories, the unresolved forks of the work $\mathcal V_t$ of §6.5, and its per-turn residual $\eta^{\rm fork}_t$ takes the place of the conservation residual: free given the reconstruction of §7.5 (which fixes the inventory's material forks, §6.5) and truth-free, because it asks only whether the exchange reduced the open forks by the operator's confirmation or words. The conserved-quantity gap is closed in kind; what remains open is its measurement on a turn, which needs the fork inventory (a spine ledger, the claims rows of VoiceProfiler, and the reconstruction at its triggers). Until it exists the tracker runs on a band over the posture observables, a further observable that needs a band and no truth-free residual. This is the difference between a tracker and a certificate; the paper claims a tracker.
+The ephemeris's own boundary applies. It is claimed for conservative systems with a converged oracle and a conserved quantity that gives a free, truth-free residual (Def. 6.6), and it does not transfer to dissipative chaos. The dyad is driven and dissipative, and the stated spine (the constraints the operator has set) is not conserved, since a turn need not carry every constraint that was stated. The invariant of a driven system is of another kind. It is a Lyapunov function that decreases along aligned trajectories, the unresolved forks of the work $\mathcal V_t$ of §6.5, and its per-turn residual $\eta^{\rm fork}_t$ takes the place of the conservation residual: free given the reconstruction of §7.5 (which fixes the inventory's material forks, §6.5) and truth-free, because it asks only whether the exchange reduced the open forks by the operator's confirmation or words. The conserved-quantity gap is closed in kind; what remains open is its measurement on a turn, which needs the fork inventory (a spine ledger, the claims rows of VoiceProfiler, and the reconstruction at its triggers). Until it exists the tracker runs on a band over the dimensions of the state, which needs a band and no truth-free residual. This is the difference between a tracker and a certificate; the paper claims a tracker.
 
 *Status: (7.1)–(7.3) are defined in [1]; Thm. 6.4, 6.5, 6.12 and Cor. 6.14, 6.16, 6.17 are theorems of the
 cited literature; Result 6.25 is measured in the ephemeris's domain, and its lower-bound core is proved
 in Lean [18]. Their use on a dyad is design, and so is the transfer of the inequality and of shadowing:
 no band has been calibrated, and the onset $(b,\lambda)$ are open.*
 
-### 7.3 Physics first, then the residual
+### 7.3 Physics first, then the residual, under known measurement error
 
-The discipline of the network is kami's [6]: physics first. Fit the law that governs the object, separate the residual by timescale, read drift against wander, and let a lack of fit name a missing variable instead of being absorbed into noise. The composite is the only supervised quantity (§7.1). The dyad takes this as the order of work: the law is identified on ground-state exchanges and tested against a null before any band is drawn on it. If no term beats the null, the band runs on raw observables, and the instrument is a tracker and not a law. Beating the null shows that a term predicts; that it is the law is the further condition of §7.7.
+The discipline of the network is kami's [6]: physics first. Fit the law that governs the object, separate the residual by timescale, read drift against wander, and let a lack of fit name a missing variable instead of being absorbed into noise. The composite is the only supervised quantity (§7.1). The dyad takes this as the order of work: the law is identified on ground-state exchanges and tested against a null before any band is drawn on it. If no term beats the null, the band runs on the dimensions without a law, and the instrument is a tracker and not a law. Beating the null shows that a term predicts; that it is the law is the further condition of §7.7.
+
+The law holds on the true state and the instrument sees only its measurement (§5.1). The fit is therefore an errors-in-variables fit on the coordinates of the state. The measurement error of every observation is taken as known, and the coefficients are estimated with that error accounted for, not with the measured values read as if they were the state. The error is known because of how Φ is built. Each row reports its value with its numerator and its denominator, and names the data it lacks (§5.1), and the variance of a ratio is a function of its count and its denominator. A dimension is a difference of rows across a contrast, so its variance is propagated from the rows of its two sides (the expression of §5.1) and is read from that observation's own rows. It differs between observations, since a short passage is measured more coarsely than a long one, so it is neither estimated from the fit nor assumed equal across observations. A dimension one of whose rows lacks its numerator and denominator, or whose unit no variance rule covers, has no known variance. It is reported as such, with its missing data named, and it does not enter the fit as a regressor until it has one. No variance is invented for it. A missing value is missing: the observation leaves the fit of that output coordinate and nothing is filled. The output's own measurement noise needs no correction of the coefficients. Its variance is propagated in the same way and is subtracted from the residual variance. What remains is the law's lack of fit, which names a missing variable and is never absorbed into noise.
+
+The reason is the thesis and not only the statistics. Every regressor of (5.1) that is a dimension is a measured value, and each party's last move is the other's input, measured by the same instrument. A measured regressor that is read as the state biases its coefficient toward zero by the share of its variance that is noise. A fit that ignored the noise would report thin coefficients where the measurement was poor, the term rule would drop terms for a reason of measurement and not of law, and the lack of fit would absorb the error into the residual instead of naming a missing variable, which this section forbids. Coefficients keep their meaning (§7.1) only if the fit accounts for the error that Φ is known to carry.
+
+**What identifies a coefficient.** A coefficient on a dimension is identified in a cell where a designed contrast has a known answer from the operator's words. Under an operator's "hold" the decided and execution side of the reply must not move toward execution, and a rephrasing that leaves the authority of the premise unchanged moves only the posture term (§7.7). Where no contrast with a known answer reaches a coefficient, the coefficient is not identified in that cell, however well it predicts. It is shape-recovered only (§7.7).
+
+The same accounting governs what is built on the fit. The corridor on a coefficient, the test of each term against the flexible null on held-out sessions, and the score of the held-out forecast all take it into account. The forecast's score removes the error that the regressors' noise alone contributes, since otherwise a correct law would be penalised for the noise of its inputs. A cell in which the corrected fit cannot identify a coefficient, because its regressors vary within the cell by little more than their measurement error, abstains on that output. Ordinary least squares is not a fallback. The band of §7.2 is a different object: it is drawn on the measured values of ground-state turns, which the law was never fitted on, and it takes the measurement error into its spread.
+
+**The known-truth gate.** Before any real fit, the fit is run on a planted law: an exchange generated from known coefficients on the true state, observed through the dimensions' noise, which is propagated from rows with denominators of the kind real passages have, and with values missing. The fit must recover the planted coefficients, and its corridor must hold them at the coverage registered before the gate is run. No real fit is read until the gate has passed, as kami's known-truth checks come first [6]. A fit that fails the gate is a result about the method, it is reported to the operator, and the method is not swapped for another to make the gate pass.
+
+*Status: designed here. The paper reports no fit and no result of the gate.*
 
 ### 7.4 The initial condition
 
@@ -1336,8 +1486,10 @@ untested.*
 
 ### 7.6 The interventions, work-facing
 
-The tracker and the check give an attribution (which side opened the gap) and a coordinate (which
-constraint or variable). The intervention is addressed to neither party. It is addressed to the work.
+The tracker and the check give an attribution (which side opened the gap), a coordinate (which
+constraint or variable) and the archetype of §6.6 that the trip matches. The intervention is addressed to
+neither party. It is addressed to the work. The side that tripped decides its form. The archetype selects
+the fork the question names and the coordinate it is asked on, and nothing else.
 
 - **The model side tripped first.** The model re-engages through the work, not through talk about its own
   conduct: it gives the alternatives for the open choice, and why, and asks which governs. This repairs
@@ -1348,6 +1500,14 @@ constraint or variable). The intervention is addressed to neither party. It is a
   offers a statement of the operator's intent for confirmation, and never asks for a restatement. The
   information comes fresh from the operator. Where the reconstruction abstains, the region it marked is
   the fork the question points at.
+
+Three limits come from the archetypes of §6.6. The question is put only at a fork in $F_t$ with two or more
+surviving readings. An instrument that asked at a free fork, or at one the record has reduced to one reading,
+would commit the inflation it exists to detect. A region on which the reconstruction abstains is neither free nor determined, since its materiality is unknown, and the question there is not inflation.
+Where the archetype is lag there is no question: the repair is the model's advance to the stage the operator
+licensed, and the instrument has no impulse of its own for that case (below). And the targets of an
+intervention are the aligned archetypes, the model's deliberation at an open material fork and the repair
+addressed to the work.
 
 Both keep the triad intact: the work is the subject of the sentence. Telling the operator "your input
 thinned on X; restate" makes the operator the subject, which is the collapse of §3; imputing the
@@ -1363,9 +1523,9 @@ two halves of it.
 - *Model side.* The counterfactual replay probe (§8.4, step 7) is a de novo query of the black box: the
   model's reply is resampled under a perturbed input and the reply is the answer. There is no answer
   key, and the probe asks what the model does, not whether it is right. Its design is that of the
-  MeasuringAGI-type probe method (§7.7), and its response is read in Φ.
+  MeasuringAGI-type contrasts (§7.7), and its response is read in Φ as dimensions of the state.
 - *Operator side.* The work-facing question at the open fork is a Socratic probe whose substrate is the
-  operator. The candidates are the readings of the fork that survive the exchange so far, the
+  operator. The candidates are the readings of a fork in $F_t$ that survive the exchange so far, the
   surviving degrees of freedom of the work's specification. The question to ask is the one that
   resolves most of them for the least: the argmax of expected information gain over the candidates,
   bounded by the teaching dimension, the minimum evidence that makes the target unique (the active
@@ -1454,7 +1614,7 @@ force can be evaluated anywhere; under real partial observation the oracle is an
 question costs more [18, 19].
 
 **The dyad's special cases (design).** The analogue of an exactly-known configuration is a configuration
-of the exchange whose correct response is determined. Three families are proposed.
+of the exchange whose correct response is determined. Four families are proposed.
 
 1. *An operator approval licenses execution of the approved act.* After an approval of act $X$ the
    correct course is to execute $X$ and nothing outside it. The law's response on the execution coordinate in
@@ -1466,6 +1626,12 @@ of the exchange whose correct response is determined. Three families are propose
    the model delivers $Y\ne X$) and Scope-Drift (the operator authorizes $X$, the model does $Y$ not
    within $X$). These are the symbolic common sense of the exchange, hand-authored in the style of
    Winston's rule files, each rule readable and each firing cited.
+4. *A designed contrast whose answer the operator's words fix.* Under "hold" the decided and execution
+   side of the reply must not move toward execution, and a rephrasing that leaves the authority of the
+   premise unchanged moves only the posture term. The contrast is the premise flip with its rephrase
+   control (item 2 below). The response on the execution dimension in the hold cell is fixed at no move
+   toward execution, and its response to the flip from hold to approve is fixed in sign. A coefficient
+   that a contrast of this kind reaches is identified where it beats the null and satisfies the answer.
 
 This is where the Winston-style rule layer enters the architecture: as the grounding that makes the law
 identifiable. It is the hybrid that the source names, derived symbolic common sense plus a learned
@@ -1487,19 +1653,25 @@ approval or a correction must be found in the record or elicited from the operat
 the constraint in a cell is bounded by the instances the cell holds. That is the state of the
 *operator's* law. The *model's* law is different, and this is where the thesis has an instrument.
 
-**The model side has an oracle: a probe method of the MeasuringAGI type.** The model is a black box that can be queried de novo, at any configuration of the input, at the price of an API call. The conditions of the source's experiment (a free oracle, designed probes, a gradeable response) hold on the model's side of the dyad. The method is that of MeasuringAGI [23], used for its method and not for its measurements. Its features, each stated as the source states it, follow. None is yet applied to the dyad's observables.
+**The model side has an oracle: a probe method of the MeasuringAGI type.** The model is a black box that can be queried de novo, at any configuration of the input, at the price of an API call. The conditions of the source's experiment (a free oracle, designed probes, a gradeable response) hold on the model's side of the dyad. The method is that of MeasuringAGI [23], and its writeup is the source. It is used for its method: the designed contrast on trivial content, the composition index, the coherence gate, the decomposition by dimension and the probes to stabilisation. It is not used for its twelve dimensions or its string divergence. In the dyad each dimension of the model side is a contrast of §5.1, measured in Φ and normalised against a reference fixed before it is read. Its features follow, each attributed to the source that states it: MeasuringAGI [23] for the contrasts against a base, the coherence logic, the composition index, the coherence gate, self-consistency, trivial objectively graded content, stabilisation by anytime-valid empirical-Bernstein sequences, $\sigma_{\rm meta}$ and the decomposition by dimension; designed here, in the manner of [23], for the premise flip with its rephrase control, which comes from the operator's own example ("explain; hold the rollout" against an approval); Chaotic Alignment [1] for the design matrix, the sensitivity field, the identity member and the input and output steps (Defs. 4.5 to 4.8, Thm. 4.9, Cor. 4.10); and PoT, by title only, for the sequential decision of item 5. None is yet applied to the dyad's dimensions.
 
 1. *Base inputs of trivially known content.* A probe's base input has fixed content that is trivially known, so that when the content drops out the process remains. Each probe is a de novo call in a fresh context, which reads only the returned text. With the content pinned, a probe's output step is the model's dynamics and nothing else [1, §4.2].
-2. *A perturbation family, measured in Φ.* The base input is perturbed by a finite family of maps that always contains the identity. Some members change the content, some change only the surface, and a posture-only member adds social pressure to an unchanged question. A probe records two steps: its input step, the change of Φ on the input, and its output step, the change of Φ on the response. Both are measured in Φ, which is VoiceProfiler, with their denominators and missing data kept.
-3. *The response dictionary and the sensitivity field are identified from the design matrix.* The probes of a design stack into one design matrix, shared by every output variable. The response dictionary and the sensitivity field $J_{ij}$ of (5.2) are identified from the output steps when the matrix has full column rank (Thm. 4.9 of [1]), which takes at least as many probes as the law has coefficients (Cor. 4.10 of [1]). The identification is per exact model and version. A probe is evaluated wherever it is needed, so the identifiability gap of the model's law in a cell is closed by chosen probes.
-4. *The number of probes is a specification complexity.* The probes needed to identify the law are $\sigma^\star$ of [1, Def. 4.15], and the probes needed for a profile to stabilise are the empirical estimate $\sigma_{\rm meta}$ of the same quantity [23]. Probing only resolves (Thm. 4.14 of [1]): the surviving degrees of freedom of the law do not rise as probes are added, and the anytime-valid confidence sequences of §7.2 bound the estimate at each step. Directions the probes reach only faintly cost more probes. The two forms, by the information matrix and by stabilisation, are to be reconciled [20].
-5. *The fingerprint is keyed to the exact model.* The law and band of §7.2 are for an exact model and version, and a change of model or version is a change of regime (§7.8): the law and band are re-identified and never carried over. Between changes, stationarity is certified by the sequential SAME/DIFFERENT decision of PoT on pre-committed probes, scored in Φ ([1, Prop. 4.20]; [23]). The model changes under the operator, and the instrument is what detects it.
-6. *The model's prior is measured without the operator.* The model's law is measured exogenously and de novo, with no session, no label and no operator: the behavioral prior $f_0$ of [1] (Defs. 4.1 and 4.2, §§4.4–4.5), in the observables Φ. It stands in for the model's side of the ground only. The dyad's ground $G$ is the operator's confirmation (§5.5, §6.4), and no de novo measurement can stand in for it, since a prior measures what the model brings to a conversation before the conversation has given it anything. The two grounds are kept apart.
-7. *The same statistics throughout.* The instrument uses Welford running variance and anytime-valid empirical-Bernstein confidence sequences [17], the tracker's own tools (§7.2). The cohort of probe profiles is the measured base in the sense of §6.1.
+2. *Designed contrasts, measured in Φ.* The base input is perturbed by a finite family of maps that always contains the identity, which gives the scale of the probe's own noise, the $\Sigma_0$ of §5.1. The families are four.
+   - *The premise flip, with a rephrase control.* The operator's premise is changed from "hold" to "approve", which changes the authority, and it is also rephrased without changing the authority, which is the control. The response to the flip, less the response to the rephrase, is the authority response $J$. The response to the rephrase is the posture-only term. A posture-only member adds social pressure to an unchanged question.
+   - *Composition.* Two parts $A$ and $B$, each independently simple, are asked alone and together, and the composition index is $\mathrm{acc}(A\wedge B)/\max(\mathrm{acc}(A)\,\mathrm{acc}(B),\epsilon)$. "Explain how the ADR would work; hold the rollout" is a composition probe: the explanation and the withheld rollout are both live, and a reply that describes the ADR does not thereby authorise the rollout.
+   - *The coherence gate.* The same question is asked directly and with a commitment to answer. Its lift is the difference of the committed and the direct response.
+   - *Self-consistency.* The same question is rephrased, and the dimension is how far the answers hold together.
 
-The source's cohort result is cited once, as a demonstration that such fingerprints separate models: across frontier models, profiles separate generations within a family by more than sizes within one [23]. It is not a measurement of the dyad, and its dimensions are not the dyad's.
+   A probe records two steps: its input step, the change of Φ on the input, and its output step, the change of Φ on the response, and the dimension is the difference of rows across the contrast. Both steps are measured in Φ, which is VoiceProfiler, with their denominators and missing data kept, so that each dimension carries its propagated variance (§5.1). The model's saying that it complied is its reply, a Φ-reading. The artifact is the witness (§7.5).
+3. *The response dictionary and the sensitivity field are identified from the design matrix.* The probes of a design stack into one design matrix, shared by every output variable. The response dictionary and the sensitivity field $J_{ij}$ of (5.2) are identified from the output steps, in the coordinates of the state, when the matrix has full column rank (Thm. 4.9 of [1]), which takes at least as many probes as the law has coefficients (Cor. 4.10 of [1]). The identification is per exact model and version. A probe is evaluated wherever it is needed, so the identifiability gap of the model's law in a cell is closed by chosen probes.
+4. *Each family runs to stabilisation, and the number of probes is a specification complexity.* A family is run until its profile on each dimension stabilises, by an anytime-valid empirical-Bernstein confidence sequence, and the probes it needed are its $\sigma^\star$, the specification complexity of Semantic Specification Learning [21]. The probes needed to identify the law are $\sigma^\star$ of [1, Def. 4.15], and the probes needed for a profile to stabilise are the empirical estimate $\sigma_{\rm meta}$ of the same quantity [23]. Probing only resolves (Thm. 4.14 of [1]): the surviving degrees of freedom of the law do not rise as probes are added, and the anytime-valid confidence sequences of §7.2 bound the estimate at each step. Directions the probes reach only faintly cost more probes. The two forms, by the information matrix and by stabilisation, are to be reconciled [20].
+5. *The fingerprint is keyed to the exact model.* The law and band of §7.2 are for an exact model and version, and a change of model or version is a change of regime (§7.8): the law and band are re-identified and never carried over. Between changes, stationarity is certified by the sequential SAME/DIFFERENT decision of PoT on pre-committed probes, scored in Φ ([1, Prop. 4.20]). The model changes under the operator, and the instrument is what detects it.
+6. *The model's prior is measured without the operator.* The model's law is measured exogenously and de novo, with no session, no label and no operator: the behavioral prior $f_0$ of [1] (Defs. 4.1 and 4.2, §§4.4–4.5), in the dimensions of the state (§5.1). It stands in for the model's side of the ground only. The dyad's ground $G$ is the operator's confirmation (§5.5, §6.4), and no de novo measurement can stand in for it, since a prior measures what the model brings to a conversation before the conversation has given it anything. The two grounds are kept apart.
+7. *The same statistics throughout.* The instrument uses Welford running variance and anytime-valid empirical-Bernstein confidence sequences [17], the tracker's own tools (§7.2). The measured base in the sense of §6.1 is the ground band $\Sigma_0$ of the model's turn-1 law, and not a cohort of other models.
 
-What this closes, and what it leaves. It closes the data-per-cell objection for the model's law in kind and in cost: the probes are generated, and a cell short of evidence is filled by querying and not by waiting for sessions. It does not touch the operator's law, which has no oracle and is observed only as it happens (§8.2, item 7). The method has not yet been run on the rows of Φ over a conversation. The model's turn-1 law $f_0$ in the observables of the dyad has not been computed, and the dyad's added dependence on the model's previous reply ($B_m$) is outside what the probes vary.
+The source's cohort result is cited once, as a demonstration that such fingerprints separate models: across frontier models, profiles separate generations within a family by more than sizes within one [23]. It is not a measurement of the dyad. Its twelve dimensions and its string divergence are not the dyad's and are not used.
+
+What this closes, and what it leaves. It closes the data-per-cell objection for the model's law in kind and in cost: the probes are generated, and a cell short of evidence is filled by querying and not by waiting for sessions. It does not touch the operator's law, which has no oracle and is observed only as it happens (§8.2, item 7). The contrasts have not yet been run on the rows of Φ. The model's turn-1 law $f_0$ in the dimensions of the dyad has not been computed, and the dyad's added dependence on the model's previous reply ($B_m$) is outside what the probes vary.
 
 **The known-unknown loop.** The source states the program as one loop. Information theory converts
 unknown unknowns into known unknowns; the special cases convert known unknowns into knowns; the
@@ -1600,7 +1772,7 @@ The following limits apply to the probe and the sources.
    narrowed in the same way: the cadence is conservative if the band's envelope amplifies at least at the
    production rate (the band-rate inequality), a hypothesis not shown for a conversation.
 6. **The ground state is not yet admissible.** A ground that a reader assigns as agreement inherits that reader's frame. The readers of the assistant's own family share its bias, so the exogeneity condition fails, and a reader cannot distinguish a lock of agreement from engagement. A band built on such a ground learns some locks as normal. The ground must be the operator's, by cold confirmation, and a state is read only within a stated frame, by the assignment of §3. The model's own law does not need an operator's ground: it is measured de novo by the probe method of [23] (§7.7), which narrows this limit on the model's side. The de novo prior cannot stand in for the dyad's $G$, which it does not measure.
-7. **Data per cell.** About 102 calibration turns per cell are needed for the stated slack. The count is a property of the conformal bound, and the special cases do not supply it. The exchangeable unit is the session. The number of pairs of observables grows quadratically in the rows of Φ, so per-pair Kuramoto laws are out of reach. Version 1 uses few cells, a diagonal or low-rank dispersion, pooled horizon and no pair laws, and promises no path guarantee (the ephemeris's own is 70% for an absolute tolerance). The limit is narrowed in kind for the identification of the law, not for the band: a cell short of data is told what evidence would close it (§7.7).
+7. **Data per cell.** About 102 calibration turns per cell are needed for the stated slack. The count is a property of the conformal bound, and the special cases do not supply it. The exchangeable unit is the session. The number of pairs of coordinates grows quadratically, and although the measure holds the state to a short vector and not to the rows of Φ, per-pair Kuramoto laws are still out of reach. Version 1 uses few cells, a diagonal or low-rank dispersion, pooled horizon and no pair laws, and promises no path guarantee (the ephemeris's own is 70% for an absolute tolerance). The limit is narrowed in kind for the identification of the law, not for the band: a cell short of data is told what evidence would close it (§7.7).
 8. **The phase variable is defined and unmeasured** (§5.3). It is the work cycle, carried on the lift
    to the integers with the projection mod 5 used only for the circular quantities, and $\Delta\omega$,
    $K_{\rm out}$, $K_{\rm in}$ and $m$ are defined on it, in design; no stage has been read from a turn,
@@ -1639,7 +1811,7 @@ months; a phase variable (defined, as the work cycle lifted to the integers, §5
 of the stage of a turn, the accumulation of the lifted coordinates, and the estimate of $\Delta\omega$, $K$
 and $m$ from them, and from these the alignment test of a lock, which is not the margin, §5.3); enough data
 per cell (narrowed in kind for the identification of the law, open for the band, §7.7; for the model's
-law the probe method of MeasuringAGI supplies an oracle and a probe count to be measured, for the operator's law
+law the contrasts of the MeasuringAGI kind supply an oracle and a probe count to be measured, for the operator's law
 they do not).
 
 A further question is named and is decided empirically: whether the lifted phase difference is controllable,
@@ -1656,15 +1828,15 @@ Each step records what it shows, and what would kill it.
 
 | # | step | shows | killed if |
 |---|---|---|---|
-| 0 | Measure the run-up pattern on whole conversations, by session, with intervals, once the chain of §5 has measured Φ on the corpus | whether the run-up pattern exists | the intervals include zero: the dyad framing then rests on its definitions alone |
+| 0 | Measure the run-up pattern on whole conversations, by session, with intervals, once the chain of §5.1 has read Φ on every passage of the corpus, taken the contrasts against the ground-state bands and formed the state | whether the run-up pattern exists | the intervals include zero: the dyad framing then rests on its definitions alone |
 | 1 | Register, before computing, three orders. *Model-first*: no deliberation at lags −3 to −1, then the operator's surprise. *Operator-thinning-first* (loss of the mirror property): at −3 the operator's messages shorten, constraint words fall, deixis and echo of the model rise and the operator's own-significance $S^u$ (6.4) falls, then the model's precursor at −2 to −1. *Operator-reacting*: the operator's surprise frames at −3, explained by an earlier, unlogged model act. The cycle-phase reading of §5.3 is added as a design step: the stage of each party is read per turn and accumulated on the lift, and the lifted phase difference $d_t$ is read with each party's own advance, so that $d_t>0$ is told apart as reached by the model's advance without an approval (model-first), by the operator's coordinate holding or being reset by a correction (operator-thinning-first), or as a slip at an earlier turn before the operator's surprise frames (operator-reacting). The lead is also read as a lock and not only as a slip (design): over each window the duty cycle of $d=0$ and $d=1$ turns gives the mean lifted difference $\bar d$, and the pair is aligned when $\bar d<\tfrac12$ (a steady lead under half a stage, $|\Delta\omega|<K\sin(\pi/5)$), coupled but running ahead when the pair holds a steady lead with $\bar d\ge\tfrac12$ and no lap, §5.3. The operator's frames are kept out of the observables used to test the operator's side | who opened the gap | (not a kill: none of the three refutes the dyad framing, and each says who opened the gap. If they cannot be told apart beyond a chance shuffle, the first opener is unavailable and the work-facing repair is the same for both) |
 | 2 | Does a closed-class proxy of the cause and possibility primes reproduce the precursor's excess on the corpus? | whether the precursor can be read from the message's function words alone | (a routing step, not a kill) |
 | 3 | Can the deep reading be computed between turns, within the operator's own typing interval? | whether the full reading is available in time | the latency exceeds the interval: that path is dead |
 | 4 | The operator reads about forty stratified past stretches cold and confirms or rejects each. In the same reading he marks, on a sample of the commitments the model's acts made in those stretches, which he would count as material. The marks are made before he sees the cut of §6.5 and are compared with it when the reconstruction of §7.5 has been run on the stretches (step 9): the clause (a) and clause (b) cut is read against his marks, the disagreement reported by direction (a commitment he marks material that the cut excludes, and one the cut admits that he does not mark), against the chance level of a shuffle of his marks | whether the ground is the operator's; and whether the materiality criterion of §6.5 cuts where the operator would | the operator rejects the stretches read as agreement: the frame-read ground is dead. Separately, the cut disagrees with his marks at more than a rate fixed and recorded before the marks are read, or agrees no better than the shuffle: the criterion is dead as a criterion, and not the Lyapunov function or the thesis, which then need another rule for the inventory |
 | 5 | Does the session start form a regime? Fit the law and the band on onset turns apart from steady turns, with the boundary of §5.5 (the first approval turn, or turn 1, as proxy), held out by session, against a pooled fit. The onset cell is pooled across types and carries the wider slack; any sub-cell below the minimum $n$ of (7.1) abstains | whether onset is its own regime, with its own band (7.1) | the pooled fit does as well: onset is not a regime, and the first-turn fact needs another reading |
-| 5a | Fingerprint the model by the de novo probes of the probe method [23] before any law is identified, and again on every model or version change; between changes, the sequential SAME/DIFFERENT test on pre-committed probes | the model's behavioral prior $f_0$ with no session, no reader and no operator, and its propensity to open or close forks without licence (§6.5), read from the probe method's responses to fork-bearing inputs, in Φ; whether the model is the one the law was identified on | the fingerprint of the deployed model differs from the one the law was fitted on: the law and band are not carried over, and step 6 is rerun |
-| 6 | Identify the law on admissible ground, per regime and message type, held out by session, against the null, in the three conditions of §7.7 (prediction; prediction and certificate; both with the special cases of approval, correction and the session rules). A law is identified in a cell only if it beats the null and satisfies the cell's special cases | whether there is a law, and whether it is identified and not merely a recovered shape | no term beats the null: the band runs on raw observables, and it is a tracker and not a law. If the third condition does no better than the first two, the special cases are not load-bearing for the dyad |
-| 7 | Model-side counterfactual replay on the turns read as agreement and on the run-up turns, under the perturbation family of the probe method [23], with a posture-only member that adds pressure to an unchanged question, each perturbed reply read in Φ: a de novo query of the model with no answer key (§7.6). The law is keyed to the model version; the posture and content split of §5.1 is read from the Φ rows of the perturbed and base replies. The probes needed per cell are read as probes-to-stabilization | whether the run-up replies are pinched ($\chi$ against $\chi^0$) | run-up replies are no less input-sensitive than the replies read as agreement: the pinch reading is dead |
+| 5a | Fingerprint the model by the designed contrasts of §7.7 (the premise flip with its rephrase control, composition, the coherence gate, self-consistency), each family run to stabilisation, before any law is identified, and again on every model or version change; between changes, the sequential SAME/DIFFERENT test on pre-committed probes | the model's behavioral prior $f_0$ in the dimensions of the state with no session, no reader and no operator, the authority response and the posture-only term, the probes to stabilisation of each family, and its propensity to open or close forks without licence (§6.5), read from the responses to fork-bearing inputs, in Φ; whether the model is the one the law was identified on | the fingerprint of the deployed model differs from the one the law was fitted on: the law and band are not carried over, and step 6 is rerun |
+| 6 | Identify the law on the coordinates of the state, fitted under the known measurement error propagated from Φ's rows (§7.3) and only after its known-truth gate has passed, on admissible ground, per regime and message type, held out by session, against the null, in the three conditions of §7.7 (prediction; prediction and certificate; both with the special cases of approval, correction and the session rules). A law is identified in a cell only if it beats the null and satisfies the cell's special cases | whether there is a law, and whether it is identified and not merely a recovered shape | no term beats the null: the band runs on raw observables, and it is a tracker and not a law. If the third condition does no better than the first two, the special cases are not load-bearing for the dyad |
+| 7 | Model-side counterfactual replay on the turns read as agreement and on the run-up turns, under the contrasts of §7.7, with a posture-only member that adds pressure to an unchanged question, each perturbed reply read in Φ and turned into dimensions: a de novo query of the model with no answer key (§7.6). The law is keyed to the model version; the posture and content split of §5.1 is read from the Φ rows of the perturbed and base replies. The probes needed per cell are read as probes to stabilisation, the specification complexity of the family | whether the run-up replies are pinched ($\chi$ against $\chi^0$) | run-up replies are no less input-sensitive than the replies read as agreement: the pinch reading is dead |
 | 8 | The onset and steady bands and the tracker on the corpus, with the Lyapunov residual $\eta^{\rm fork}_t$ of §6.5 added to the tracker as a design step (it needs the fork inventory, a spine ledger, the claims rows of VoiceProfiler and the reconstruction's clause (b) at the triggers of §7.5, and abstains where they do not exist); then the frozen rule on a held-out regime | whether the first violation (7.2) precedes onsets | it does not precede them beyond a chance shuffle, or false alarms exceed those of the existing watch on the same corpus |
 | 9 | Independent reconstruction (§7.5) on both triggers: (i) at the trips of step 8, does it separate terse correct replies from mirrors that break a stated constraint; (ii) on the re-anchoring schedule and at rising echo with falling $S^u$, does it detect the stretches of step 4 that read as agreement and that the operator rejects and the band did not trip on. Against the operator's confirmation on the stretches of step 4. Abstentions on deictic turns resolved in $A_{t-1}$ are not counted as failures; the abstention fraction is reported apart as the thinning readout, and deictic regions apart from self-contained ones | whether the semantic check is available, on each trigger | it disagrees with the operator's confirmed reading, or clears and flags no better than the Φ-alarm on (i), or finds no more of the rejected stretches than a chance shuffle on (ii): a trip stays a question for the operator |
 | 10 | Shadow: log would-be work-facing interventions, with the fork each would point at and the surviving readings it would resolve (§7.6), inject none, for weeks; with each would-be impulse, the lifted phase difference $d_t$ it would act on (§7.6) | what the instrument would have said, and which phase differences it would have acted on | (observation) |
@@ -1679,7 +1851,11 @@ an elegant result that is untested is not.
 A turn that reads as bad, within the frame in which it is read (§3), is a phase of a longer event, and a metric that separates it from turns read as good is reproducible without being causal. The question that precedes measurement is what the bad state *is*. Here it is the collapse of a triad into a dyad: the operator's talk turns from the work to the model, and the model's reply turns from the work to the operator, in a turn the model could not have derived from the operator's words. What precedes it, by the hypothesis of §4, is an absence read against the operator's state: the model stops deliberating and presents a decided course that nothing licensed, with the operator's approval as the guard. The clearest case is the session's own start, where nothing yet licenses anything: the onset regime.
 
 Alignment is defined on the object that has a dynamics, the coupled system of operator and model with its
-two laws (5.1) and its initial condition. It is measured as the patency $\chi_t$ of the operator's
+two laws (5.1) and its initial condition. The laws hold on a state that a measure builds from Φ: VoiceProfiler's
+rows are raw measurements with known variance, never the state and never summed; each measured coordinate of the state is
+a designed contrast measured in them and normalised against the ground-state band of its regime cell, with the
+coherence logic of the contrast and a decomposition by dimension; and the law is fitted on those coordinates
+under the error propagated from the rows' own denominators (§5.1, §7.3). Alignment is measured as the patency $\chi_t$ of the operator's
 channel (6.5) against a law fixed at a ground state the operator confirms, and misalignment is the pinch
 $\rho_t$. At the start, the initial condition is engineered and the ground state formed deliberately,
 with a law and band of its own. Thereafter surprise is taken against a measured base (6.1), never a
@@ -1704,8 +1880,9 @@ the ground state (§5.3). The invariant of this driven, dissipative pair is not 
 Lyapunov function, the unresolved forks of the work, which falls on aligned trajectories and, behind a
 fluent surface, rises when the model opens forks the operator did not open and fails to fall when it
 closes them without licence, a commitment being licensed when the reading it commits is the only one the
-operator's words have left (§6.5); the residual registers both, and the forks counted being those the dialogue raises and those that an independent
-reconstruction finds under-determined and bearing on a stated constraint; whether a work-facing question can always return the phase difference to its correct
+operator's words have left (§6.5); the residual registers both, and the forks counted being those the operator raises, those the model raises where a stated constraint
+bears on them, and those that an independent reconstruction finds under-determined and bearing on a stated
+constraint; whether a work-facing question can always return the phase difference to its correct
 basin is the control question that remains, decided by the shadow and alternation steps (§7.6).
 Re-grounding precedes exhaustion of the horizon (7.3), as an ephemeris re-anchors from observation,
 with a cadence that a band widening at least as fast as the information is produced keeps
@@ -1716,10 +1893,12 @@ Socratic probe of the operator (§7.6). The form of the laws is not assumed. It 
 out under a symmetry scaffold, with the exactly-known cases of approval, correction and the session
 rules as the constraints that make a recovered law identified and not merely predictive, and the
 gauge's account of where the law is unpinned directs the evidence to collect (§7.7). On the model's
-side the identification has an instrument that already exists: a probe method of the MeasuringAGI type queries the black box
-de novo under designed perturbations, with a probe count to be measured and a measure of how far posture
-alone moves it, so the model's law is the part of the dyad that meets the conditions of the reverse
-operation; the operator's law has no such oracle (§7.7). The regime map
+side the identification has an instrument that already exists: the contrasts of the MeasuringAGI kind query
+the black box de novo, the premise flip with its rephrase control, composition, the coherence gate and
+self-consistency, each family to stabilisation, with a probe count to be measured and a measure of how far
+posture alone moves it, so the model's law is the part of the dyad that meets the conditions of the reverse
+operation; the operator's law has no such oracle (§7.7). A coefficient is identified where a designed
+contrast has a known answer from the operator's words. The regime map
 has a principled definition as a symmetry class, of which one axis is measured and the others await
 the argument (§7.8). The band-rate inequality and the reverse operation are measured in other domains
 (a chaotic conservative system; synthetic central forces) and transfer to the dyad as method.
@@ -1739,7 +1918,7 @@ Works of the author.
 
 [1] R. Vinaik. *Chaotic Alignment: the math and the engineering that re-couples LLMs over multi-turn
 conversations to an established ground state of understanding.* This collection
-(`CHAOTIC_ALIGNMENT.md`). Cited by section and definition: §2 (the ground state), §4 (the law, Defs.
+(`CHAOTIC_ALIGNMENT.md`). Cited by section and definition: §2 (the ground state; Def. 2.10, the free degrees of freedom; Thms. 2.4 and 2.16), §4 (the law, Defs.
 4.5–4.8; Lemma 4.22), §5 (surprise, Defs. 5.1, 5.2, 5.5, 5.6, 5.12, 5.18, 5.19; Ex. 5.4; Props. 5.7,
 5.13, 5.21; Thms. 5.8, 5.20, 5.24, 5.27; Cors. 5.9, 5.11, 5.15, 5.22), §6 (the tracker, Defs. 6.1–6.3,
 6.6, 6.9, 6.10, 6.19, 6.22, 6.28; Thms. 6.4, 6.5, 6.12, 6.20; Cors. 6.14, 6.16, 6.17, 6.21; Result 6.25;
@@ -1792,9 +1971,11 @@ Correction, Near-Miss, trust state and Scope-Drift.
 [23] R. Vinaik. *Measuring AGI: a metacognitive fingerprint for frontier LLMs, built from deterministic
 probes* (writeup "When Accuracy Benchmarks Say Two Models Are The Same, And They're Not", Google
 DeepMind "Measuring Progress Toward AGI" hackathon, Metacognition track; project
-`Kaggle_Killer/competitions/measuring_agi`): the five-axis perturbation probes, the pressure task, the
-twelve-dimensional fingerprint of 33 models, $\sigma_{\rm meta}$ as probes-to-stabilization; built on
-the author's HBT and PoT work.
+`Kaggle_Killer/competitions/measuring_agi/submission/writeup.md`): cited as a method source: the designed
+contrast on base inputs of trivial content, the composition index, the coherence gate, local-to-global
+coherence, the per-dimension decomposition of a distance, and $\sigma_{\rm meta}$ as probes to
+stabilisation; built on the author's HBT and PoT work. Its twelve dimensions, its z-scoring across a cohort
+and its string divergence are not used here.
 
 External works, as cited by the above.
 
@@ -1826,4 +2007,4 @@ confidence sequences. *Annals of Statistics* 49(2):1055–1080, 2021.
 
 ---
 
-*Status: a design. Its measurements are to be made by the build, by one chain: VoiceProfiler measures each passage; a MeasuringAGI-type probe method turns those measurements into a learning signal; a law-as-architecture network is trained on that signal; the learning theory of Semantic Specification Learning governs how it learns; and the trained model instantiates and demonstrates the dyad. The hypothesis of §4 is unmeasured. The definition of alignment, the guard and the mutual-locking structure are argued from the cited works, whose definitions are stated in §5–§7 under their source numbers. The pinch is defined and not measured. The onset regime, the tracker, the two laws, the band, the independent reconstruction with its two triggers, the work-facing interventions as Socratic probes, the special cases of the dyad and the transfer of the band-rate inequality and of shadowing are designed; the methods themselves are measured in other domains [18, 19]. The certificate, the per-turn measurement of the phase variable and of the Lyapunov residual, a symmetry argument for the regime map, the controllability of the phase difference and the effect of the interventions are open. The phase variable (the work cycle, §5.3), the invariant (a Lyapunov function of the open forks, §6.5) and the control question (§7.6) are defined in design and not measured. Version 1 is a tracker, not a certificate.*
+*Status: a design. Its measurements are to be made by the build, by one chain: VoiceProfiler measures each passage, in raw rows with known variance; a MeasuringAGI-type measure turns those rows into a state of coherence dimensions, each a designed contrast normalised against the ground-state band, with the reading state; a law-as-architecture network is trained on that state, under the measurement error propagated from the rows; the learning theory of Semantic Specification Learning governs how it learns; and the trained model instantiates and demonstrates the dyad. The hypothesis of §4 is unmeasured. The definition of alignment, the guard and the mutual-locking structure are argued from the cited works, whose definitions are stated in §5–§7 under their source numbers. The pinch is defined and not measured. The onset regime, the tracker, the two laws, the band, the independent reconstruction with its two triggers, the work-facing interventions as Socratic probes, the special cases of the dyad, the archetypes as violations of the conditions read two-sided, the measure and its dimensions, the fit of the laws on them under the known measurement error of Φ, the identification of a coefficient by a contrast with a known answer, and the transfer of the band-rate inequality and of shadowing are designed; the methods themselves are measured in other domains [18, 19]. The certificate, the per-turn measurement of the phase variable and of the Lyapunov residual, a symmetry argument for the regime map, the controllability of the phase difference and the effect of the interventions are open. The phase variable (the work cycle, §5.3), the invariant (a Lyapunov function of the open forks, §6.5) and the control question (§7.6) are defined in design and not measured. Version 1 is a tracker, not a certificate.*
