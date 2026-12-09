@@ -50,9 +50,9 @@ call, made independently of the thing it teaches. The fleet's control system now
 rule: a node's strain as the slowdown of its own work against its unloaded baseline, its memory pressure, and whether
 it is thermally limited. It also keeps a residual that costs nothing to obtain, the work its model predicted would
 remain against the work the nodes report remaining at the next round, an observation the model did not produce. Each
-of these is built and tested in the fleet's specification, and the acceptance checks that would run them on the live
-fleet have, for the most part, not yet been run (§2). The account does not rest on that case being closed. It rests on
-the case showing what the question is about.
+of these is built, as §2.3 sets out, and the live controller has been observed on the real nodes, with parts of the
+live checks not yet observed (§2). The account does not rest on that case being closed. It rests on the case showing
+what the question is about.
 
 Cybernetics is the field that studies regulation. §1 states what it holds and what it leaves open. Two developments
 bear on the question. Ashby's law of requisite variety says how much variety a regulator must have, and Conant and
@@ -92,13 +92,14 @@ We state each principle with the conditions that make it exact, and give it the 
 means a theorem checked in Lean. **Stated** means a definition, an axiom or a result the source gives without proof.
 **Asserted** means a move the source makes and argues and does not prove. **Measured** means a quantity found on data.
 **Conjectured** means a claim the source marks as open. **Designed** means a mechanism the source specifies and has
-not built, **built** means one that runs, and **built and tested** means one that runs under a test suite. Where a
-mechanism is built and tested but its live runs have not been made, we say so. Provenance is marked once, here. His
-own words are quoted. A reading of them that he was shown and approved is called a reading he approved. A formula or a
-threshold proposed by Codex, a language model consulted for readings of the dynamics, or by the lead of the build, the
-agent that wrote the specification with him, is named as theirs, since his words do not state it. The account's own
-readings are introduced by the phrase "the account here reads", and a status label means what it says in its source.
-Figure 1 gives the route.
+not built, **built** means one that runs, and **built and tested** means one that runs under a test suite. Build
+statuses are as of SquishOS commit c8ad1a4c, 2026-12-09, and the build was in progress. Where the progress record says
+that a live run was observed, or was not observed, we say that. Provenance is marked once, here. His own words are
+quoted. A reading of them that he was shown and approved is called a reading he approved. A formula or a threshold
+proposed by Codex, a language model consulted for readings of the dynamics, or by the lead of the build, the agent
+that wrote the specification with him, is named as theirs, since his words do not state it. The account's own readings
+are introduced by the phrase "the account here reads", and a status label means what it says in its source. Figure 1
+gives the route.
 
 ```
  WHAT MUST A REGULATOR KNOW, AND HOW DOES IT KNOW IT KNOWS ENOUGH?
@@ -492,16 +493,29 @@ vanishes when the cost does.
 *Figure 3.* One round of the clearinghouse's loop. The closure uses constraints to remove nodes. The comparison uses
 the carried state to price what remains.
 
-The status of this is as the specification's progress record gives it, and we state it exactly. The state laws, the
-three-part price, the plan comparison and the developmental loop of §4 are **built and tested**. The first controller,
-with its load share, its soft-limit gate and its slot reserve, has been removed from the source (commit 9bcbdede); he
-said "Do it" to that removal once the new controller passed its acceptance, and it was made. Apart from the profiling
-of the five nodes, which was run and in which the sweep for the swap knee did not complete on any node, the live runs
-have not been made. The live controller deciding on a measured headroom and the live developmental loop were not run.
-A real installation has no measured headroom recorded yet, so the controller reads it as unknown and dispatches the
-declared fallback. The certified band of §4 is a specification and is not built. The wear that §2.4 describes is read
-as unknown: for every node but the laptop by the specification's own rule, and for the laptop because the record holds
-no matched pair of settled measurements to read it from.
+The status is as the specification's progress record gives it at SquishOS commit c8ad1a4c, and the build was in
+progress. The state laws, the three-part price and the plan comparison are **built and tested**. The first controller,
+with its load share, its soft-limit gate and its slot reserve, has been removed from the source (commit 9bcbdede,
+though the record's line for task 12.3 still reads pending); he said "Do it" to that removal once the new controller
+passed its acceptance, and it was made. The Captain's headroom is now taken from measured strain against his
+tolerance, and a sentinel probe reads each node's slowdown whatever the source of its load (tasks 12.7 and 12.8,
+built). The controller's round and its failures are recorded (12.9), the round feeds its trace, its policy and its
+reserve (12.10), and the developmental loop runs live in the service once per status round of the acting seat, with
+the headroom's lower end measured (12.11). The deficit's carry across a seat transfer is built (12.15, hash pending),
+and the record says the live copy check is not observed. The certified band is built in `dynamics/bands.py` through
+`squishos.observe` (13.9), with the forecast horizon and the re-decision cadence (13.10), the residual's proxy routing
+(13.11) and the anchor spacing (13.12). The live controller was observed on the real nodes (10.6, hash pending).
+Before a bounded synthetic load, the workstation's headroom was measured as a strain interval. The load took its
+slowdown to between 1.4 and 40 and its headroom to zero. The deficit rose, and it drained to zero within one round of
+the load's end. The record says what was not observed: the stream-only rise of the deficit and the offload by the
+stream-switching law, whose function `switch_verdict` has no caller in the source, and the headroom while an admission
+was held. A seat transfer through the test switch was run twice. The first had a deficit of zero on both sides. The
+second did not carry the deficit, and the task was reopened. The live profiling of the five nodes (10.1) was run, and
+the sweep for the swap knee failed on all five. The later run (10.1b, pending) recorded a knee on the Air only. The
+task for the live observation of the developmental loop, 10.7, is open, and so is task 12.16, which would have the
+stream-switching law route one-off streams. Wear is read as unknown: for every node but the laptop by the
+specification's own rule, and for the laptop because the record holds no matched pair of settled measurements to read
+it from.
 
 ### 2.4 Laws, Not Lookups: Ephemeris and Kami
 
@@ -535,8 +549,11 @@ fitted. The balance laws are wired in, and the one measured part is a table of e
 size, concurrency, residency and regime, held with ranges. Its free residual is the one named in The Question: the
 predicted remaining work against the worker-reported remaining work at the next round. The specification records that
 Codex objected to taking such a residual as a bound on error, since distinct trajectories can share an invariant, and
-it keeps Ephemeris's claim for Ephemeris's own system and does not make it the specification's position. The certified
-band that would set the controller's horizon and its cadence in Ephemeris's manner is specified and not built.
+it keeps Ephemeris's claim for Ephemeris's own system and does not make it the specification's position. A built
+counterpart of Ephemeris's self-control exists in the clearinghouse, without claiming Ephemeris's certificate. The
+certified band is built (13.9). `forecast_horizon` is the longest lead before the first lead whose band width exceeds
+the margin, and `redecide_after_s` is the horizon less the lead reached, never below zero (13.10). The residual's
+proxy routing uses Ephemeris's bar of 0.2 through `observe.proxy_verdict` (13.11).
 
 Kami extends the pattern to the machine itself. His principle, from 2026-11-13, is that "wear is physics, not noise."
 A computer is to be "modeled as a perfect phsycial [sic] representation of the laws of physics and thermodynamics, as
@@ -835,7 +852,7 @@ measurement." Among its other findings were a trap in the specification as writt
 fleet against itself, and a confirmation by per-slot seconds per unit, which fall by construction when a cap is cut.
 Its finding on his own priority was superseded by his ruling: "I'm not special, my work should be treated like any
 other computing task." The fixes to the faults it found are items of the clearinghouse's change on feedback-loop
-faults, built and tested, and none has been run on the live fleet.
+faults, built and tested; this build's progress record names no live run of them.
 
 A controller that includes itself in its estimates, without a place for itself in the model, reads its own effect as a
 fact about the plant. A controller that models the cost of its observing, and that confirms only from signals its
@@ -862,9 +879,11 @@ reliably positive. There is no fixed $\theta$. Where three comparable anchors do
 abstains. The spacing is the shortest that covers the telemetry refresh and the reporting delay and that follows a
 placement change long enough to have affected measured service, with three anchors in one comparable regime. The same
 requirement states a further rule, that the anchors' pairings span two lengths, because a steady drift grows with the
-span and a random wander with its square root, and that rule is specified and not built (its task, 13.12, is open).
-OBJ separates drift from wander by the same arithmetic in its running instance (§1.4). The account here notes the
-correspondence and claims for the specification only what its text says.
+span and a random wander with its square root, and that rule is built (13.12): `anchor_pairing_code` is
+`pairing_two_lengths` when the span to the third anchor is at least twice the span to the second, and
+`read_acceleration` reads the most recent triple whose pairing is `pairing_two_lengths`, so that a trace of one-length
+pairings abstains. OBJ separates drift from wander by the same arithmetic in its running instance (§1.4). The account
+here notes the correspondence and claims for the specification only what its text says.
 
 What the loop changes is a finite menu, one causal part at a time: the breakpoints and prices of the reserve cost, a
 default share, the response tolerance, or a relation that the closure uses. A change is a trial, run on new admissions
@@ -887,7 +906,8 @@ or the no-wake rule is the lead's derivation from it.
 
 Two second loops exist in the clearinghouse, and we name them apart. One revises the caps on a node's slots from
 measured findings, and writes only those caps. The other revises the policy of §2.3 on the acceleration of the
-deficit. Both are built and tested, and the second has not been run on the live fleet.
+deficit. Both are built and tested. The second runs live in the service, once per status round of the acting seat
+(12.11), and the task for its live observation, 10.7, is open.
 
 ### 4.4 The Guard, the Join
 
@@ -926,9 +946,11 @@ The clearinghouse builds the guard in its own forms. A confirmation by measureme
 prediction, and per-slot seconds never confirm a cut, since they fall by construction when a cap is cut and the audit
 named that. The free residual of §2.4, the predicted remaining work against the worker-reported remaining work at the
 next round, is an independent observation by the specification's own words, and "a residual recomputed from the same
-events is only a bookkeeping check." The reserve is never lowered by the loop. A trial is judged by observables fixed
-before it is run. These are built and tested, as every rule cited in this section is, and the live runs have not yet
-been made.
+events is only a bookkeeping check." The clearinghouse also has a built counterpart of Ephemeris's self-control, the
+forecast horizon and the re-decision cadence taken from the certified band (13.10), which does not claim Ephemeris's
+certificate. The reserve is never lowered by the loop. A trial is judged by observables fixed before it is run. These
+are built and tested, as every rule cited in this section is; the live observation of the controller (10.6) is
+described in §2.3.
 
 The guard fixes what may teach. It leaves open which of the admitted observations are worth learning from, and
 significance answers that.
@@ -1079,7 +1101,8 @@ the audit of §4.2. The clearinghouse's `forget` is a different rule from Regene
 not merged. It drops a parameter whose finding has not recurred in a set number of runs, `FORGET_AFTER_RUNS`. It is
 the lead's mapping of the idea and does not check that a closure is preserved, as Regenesis's criterion does. The loop
 narrows a node's size-class cap when batches confirmed above a size and were contradicted below it. It specializes and
-does not ban, and it keeps a plurality of nodes. These are built and tested, and the live runs have not been made.
+does not ban, and it keeps a plurality of nodes. These are built and tested; the progress record names no live run of
+them.
 
 Significance says what to learn from. It does not say what may be concluded, and the next section does.
 
@@ -1137,8 +1160,10 @@ the rule between closure and dynamics in two sentences, Codex's and its own. Clo
 and the dynamical loop forecasts those actions and chooses among them, and "a forecast, however good, never reinstates
 a node the closure removed." The specification does not take TrialLedger's guard, on that finding, and defines
 conflict propagation so that order cannot matter. `close_nodes` and `weakest_status` are built and tested, with all
-720 orderings of six premises giving one answer, and the specification's progress record notes that nothing yet calls
-`close_nodes` on the live path.
+720 orderings of six premises giving one answer, as the record's line for task 3.5 states. The route now puts the role
+on the job, and the decision line carries, for each removed node, its causes with code, kind and evidence, and its
+role and standing (3.2, built). The remainder of 3.2, each admitted node's status, is under a pending commit. At
+commit c8ad1a4c a search of the source finds no caller of `close_nodes`.
 
 The five machines above give a case to count, constructed here and stated at the interpolated level, where strict and
 default premises are closed together. Each premise names one node, so the capability removes two nodes by two
@@ -1539,18 +1564,20 @@ where the evidence will come from, and what the regulator must not accept as evi
 The status of the whole is as the sources give it. SC is proved for finite domains with faithful oracles. SSL's
 apparatus is partly proved, partly measured and partly asserted, and its homology with SC is argued. Significance
 weighting is built and measured per read, and its corpus layer is designed and conjectured. The clearinghouse's
-dynamics, closure and loops are built and tested, and their live runs have not been made. Ephemeris's results are
-measured on the three-body problem alone. The link between specification complexity and the regulator is this
-chapter's thesis, and no paper states it. Four statements are open in the sources. One is that $\sigma$ is robust
-across policies. Another is that it is a formal measure of the gap between statistical and exact learning. A third is
-that the bounded-bridge guarantee holds. The last is that the transport of $\sigma$ from programs to a regulator's
-decisions preserves what SC proves. What the account claims within those limits is a route. A regulator that is a
-model, pinned and with its survivors named, that learns only from what is independent of itself, and that is made of
-decisions each of which can be read, can be built from classical parts and observed from outside. Table 1 maps each
-principle of the chapter to the part of the question it serves, to where the chapter states it and puts it to work,
-and to its status in its source. The Operation column reads: what a regulator knows, the first part of the question;
-knowing enough, the second; learning without self-deception, the third. Concluding is the part of the third that
-coherence answers, since a regulator that learns must also say what may be concluded from what it learned.
+dynamics, closure and loops are built and tested. The live controller was observed on the real nodes (10.6, hash
+pending), with the offload by the stream-switching law not observed and the carry of the deficit across a seat
+transfer failing in the second live transfer. Ephemeris's results are measured on the three-body problem alone. The
+link between specification complexity and the regulator is this chapter's thesis, and no paper states it. Four
+statements are open in the sources. One is that $\sigma$ is robust across policies. Another is that it is a formal
+measure of the gap between statistical and exact learning. A third is that the bounded-bridge guarantee holds. The
+last is that the transport of $\sigma$ from programs to a regulator's decisions preserves what SC proves. What the
+account claims within those limits is a route. A regulator that is a model, pinned and with its survivors named, that
+learns only from what is independent of itself, and that is made of decisions each of which can be read, can be built
+from classical parts and observed from outside. Table 1 maps each principle of the chapter to the part of the question
+it serves, to where the chapter states it and puts it to work, and to its status in its source. The Operation column
+reads: what a regulator knows, the first part of the question; knowing enough, the second; learning without
+self-deception, the third. Concluding is the part of the third that coherence answers, since a regulator that learns
+must also say what may be concluded from what it learned.
 
 | Principle | Operation | Stated in | At work in | Status |
 |---|---|---|---|---|
@@ -1559,9 +1586,9 @@ coherence answers, since a regulator that learns must also say what may be concl
 | A good regulator must be a model of its system; it says nothing of how the model is pinned | What a regulator knows | §1.2 | §3.5, §8.3 | Standard (Conant and Ashby, 1970) |
 | Second order: the observer is inside what it describes; here, the system observing and regulating its own regulation, joined by the guard | Learning without self-deception | §1.3, §4 | §4.2 to §4.4 | Field (von Foerster, 2003); the operator chose "Both, joined" |
 | Constraint is generative; computation is a trajectory of a constrained substrate; elimination is the universal move | What a regulator knows | §2.1 | §2.3, §6.1 | COEC definitions and axioms **stated**; the Soviet-science document **asserted** |
-| Regulation is developmental: acceleration of deviation, not only deviation, changes the structure | Learning without self-deception | §2.2 | §4.3 | Axiom 3 **stated**; developmental reading the operator's; loop **built and tested**, live run not made |
-| The clearinghouse: a reflected integral of the reserve deficit, a three-part finite price, plans compared over a range of scenarios, a declared fallback | What a regulator knows | §2.3 | §4.3, §8.3 | Shape from the operator's words; formulas Codex's and the lead's; **built and tested**; live rows not made |
-| Laws wired in, a thin learned part, a free residual, re-anchoring; wear as a slow state | Knowing enough | §2.4 | §4.4, §8.3 | Ephemeris **measured**, three-body problem only; clearinghouse residual **built and tested**; certified band **specified**; wear **designed** |
+| Regulation is developmental: acceleration of deviation, not only deviation, changes the structure | Learning without self-deception | §2.2 | §4.3 | Axiom 3 **stated**; developmental reading the operator's; loop **built and tested** and run live in the service (12.11); its live observation, task 10.7, open |
+| The clearinghouse: a reflected integral of the reserve deficit, a three-part finite price, plans compared over a range of scenarios, a declared fallback | What a regulator knows | §2.3 | §4.3, §8.3 | Shape from the operator's words; formulas Codex's and the lead's; **built and tested**; live controller observed on the real nodes (10.6, hash pending), the offload by the stream-switching law not observed |
+| Laws wired in, a thin learned part, a free residual, re-anchoring; wear as a slow state | Knowing enough | §2.4 | §4.4, §8.3 | Ephemeris **measured**, three-body problem only; clearinghouse residual **built and tested**; certified band **built** (13.9 to 13.11); wear **designed** |
 | $\sigma(P, \mu)$, the fewest tests that kill every non-equivalent mutant, and its survivors | Knowing enough | §3.1 | §3.4, §8.3 | Definition; properties **proved** for finite domains with faithful oracles; robustness across policies **open** |
 | Five-field identification, bulk and tail, and greedy decay | Knowing enough | §3.3 | §3.5, §4.1 | **Proved**, with the set-cover factor; reading as statistical then exact an **interpretation**; reduction to exact learning **conjectured** |
 | $\sigma$ of a regulator's decision functions measures how far its model is pinned and names what it does not know | Knowing enough | §3.4, §3.5 | §8.3 | This chapter's thesis; no paper states it; Detective's discipline **built** |
