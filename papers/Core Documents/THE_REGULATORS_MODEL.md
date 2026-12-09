@@ -1215,7 +1215,7 @@ chapter says where the evidence will come from, and what the regulator must not 
 | Regulation is developmental: acceleration of deviation, not only deviation, changes the structure | Learning without self-deception | §2.2 | §4.3 | Stated (Axiom 3, read developmentally) |
 | The clearinghouse: a reflected integral of the reserve deficit, a three-part finite price, plans compared over a range of scenarios, a declared fallback | What a regulator knows | §2.3 | §4.3, §8.2 | Stated |
 | Laws wired in, a free residual, re-anchoring; the certificate is marginal and not a guarantee over a path | Knowing enough | §2.4 | §4.4, §8.2 | Stated (Ephemeris) |
-| $\sigma(P, \mu)$, the fewest tests that kill every non-equivalent mutant, and its survivors | Knowing enough | §3.1 | §3.4, §8.2 | Defined; its properties proved for finite domains with faithful oracles; robustness across policies conjectured |
+| $\sigma(P, \mu)$, the fewest tests that kill every non-equivalent mutant, and its survivors | Knowing enough | §3.1 | §3.4, §8.2 | Stated (the definition); its properties proved for finite domains with faithful oracles; robustness across policies conjectured |
 | Five-field identification, bulk and tail, and greedy decay | Knowing enough | §3.3 | §3.5, §4.1 | Proved (SC, with the set-cover factor) |
 | $\sigma$ as a formal measure of the gap between statistical and exact learning | Knowing enough | §3.3 | §3.5 | Stated (SC) |
 | Reduction of $\sigma$ to exact learning | Knowing enough | §3.3 | §3.5 | Conjectured |
@@ -1228,7 +1228,7 @@ chapter says where the evidence will come from, and what the regulator must not 
 | Significance: depth weighted by branching freedom, as a bracket | Learning without self-deception | §5.1 | §5.4 | Stated |
 | $\kappa$ separates compression from coincidence; its properties over a fixed ground structure | Learning without self-deception | §5.2 | §5.4 | Proved |
 | Bridges break submodularity (a constructed counterexample) | Learning without self-deception | §5.3 | §5.4 | Stated |
-| The bounded-bridge bound, with the contraction as a hypothesis | Learning without self-deception | §5.3 | §5.4 | Proved (GSE thesis) |
+| The bounded-bridge bound, with the contraction as a hypothesis | Learning without self-deception | §5.3 | §5.4 | Proved (in Lean) |
 | A given corpus has few enough bridges | Learning without self-deception | §5.3 | §5.4 | Conjectured |
 | Consolidation as $\sigma$ in reverse: the two inherited theorems | Learning without self-deception | §5.3 | §5.4 | Proved (SC, Theorems 2.3 and 3.12) |
 | Safe forgetting, and the termination of consolidation | Learning without self-deception | §5.3 | §5.4 | Stated |
