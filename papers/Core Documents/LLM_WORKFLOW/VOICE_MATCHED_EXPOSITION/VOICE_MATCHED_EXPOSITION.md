@@ -30,6 +30,8 @@ run, kept so the next run can reuse them and not rebuild them.
 | Path | What it is | What it is for |
 |---|---|---|
 | `run-2026-12-09-cybernetics/` | the second run's folder: the lead's writer brief and record, the outline, the readers' findings and dispositions, the voice files | the evidence for the second run's diagnosis (§34); the ground document of a later run is kept in its own such folder (§20) |
+| `run-2026-12-09-regulators-rewrite/` | the third run's folder: the approved ground and the run record | the first rewrite under §21: *The Regulator's Model* |
+| `run-2026-12-09-story-of-stories-rewrite/` | the fourth run's folder: the approved ground and the run record | the second rewrite under §21: *The Story of Stories* |
 | `reference/object-ch1.json` | the voice reference built from chapter 1 of *What an \<object\> is* (`voice.reference/1`, `metrics_version voice.metrics/1`, `reading_schema voice.reading/1`, domain `explanation`, register `formal`, status `partial`, 41 pieces of 500 words, `--raw`, 40 MB) | pass it to `compare --reference object-ch1`; it saves the 35-minute build (§18) |
 | `run/ACTUAL_RUN_RECORD.md` | the writer's record of the first run, from its transcript: commands, order, timings, refusals, waste, what it would do next time | the source of every command and timing in this guide; read it when a step here is unclear |
 | `run/OUTLINE.md` | the outline the writer worked from, with a status on each load-bearing claim | an example of an outline in the form §30 asks for |
@@ -139,7 +141,7 @@ Fix these before anything is read or written. Each has the default this process 
 | **The reference text** | the text whose construction and register the piece mirrors; the only one unless he names another | chapter 1 of *What an \<object\> is*, lines 37-1648 of `what_an_object_is.md` |
 | **The voice sources** | his own located writing that sets how sentences are built, and any coauthored text that sets professional register | his explanatory notes in the voice catalog; Winston and Holmes, *Genesis Manifesto* |
 | **The length** | the scale | roughly the reference's: about 24,500 words against which the result came to about 20,000. His words: "not 5 pages, not 100" |
-| **The venue** | where the piece lives | `papers/Core Documents/main_theory/` of the site repository, one file |
+| **The venue** | where the piece lives | `papers/Core Documents/` of the site repository, one file (the first run wrote into `main_theory/`; Rohan moved the file up on 2026-12-08) |
 | **The question list** | what only he can answer | collected during the run and asked once (Part VI, §28) |
 
 A shorter piece sets the same parameters smaller: one section of a thesis is a reference of one section, a statement of
@@ -914,8 +916,10 @@ to be rewritten, §21 says where the run differs.
 ## Part IX — The worked example
 
 The first run, 2026-12-08, wrote *The Story of Stories: Specification, Surprise and the Path to Exact Learning*
-(`papers/Core Documents/main_theory/STORY_OF_STORIES.md`). Its parameters were the defaults of §5. The chapter carries the drift described under the second run below and is to be
-rewritten under Part I; it is not a construction model (§17). The record of the run:
+(now `papers/Core Documents/STORY_OF_STORIES.md`). Its parameters were the defaults of §5. Its first version
+carried the drift described under the second run below; it was rewritten under §21 on 2026-12-09
+(`run-2026-12-09-story-of-stories-rewrite/`). The first version is not a construction model (§17). The record
+of the run:
 
 | Step | What happened |
 |---|---|
@@ -979,6 +983,9 @@ that now prevents each fault:
 
 The counts are the lead's, from the committed files. The main fix is the first: the page teaches (Part I). The rest keep
 what the page does from being undone.
+
+The chapter was then rewritten under §21 on 2026-12-09, with its ground approved by him; the record is
+`run-2026-12-09-regulators-rewrite/RUN_RECORD.md`.
 
 ---
 
@@ -1070,6 +1077,7 @@ what the page does from being undone.
   instructions on voice in his own words.
 - `~/Projects/SquishOS/ops/agents/reference/codex-consultation.md` and `worker-brief.md`: the second reader and the brief form.
 - `papers/Core Documents/What_an_<object>_is/what_an_object_is.md` (chapter 1, lines 37-1648): the default reference.
-- `papers/Core Documents/STORY_OF_STORIES.md`: the first run's result. It is to be rewritten and is not a model (§17).
+- `papers/Core Documents/STORY_OF_STORIES.md`: the first run's result, rewritten under §21 on 2026-12-09; its first
+  version is not a model (§17).
 - `papers/Core Documents/THE_REGULATORS_MODEL.md` and `run-2026-12-09-cybernetics/` beside this guide: the second run, and the evidence for §34.
 - Winston and Holmes, *The Genesis Manifesto*: the professional register the thesis took as a model.
