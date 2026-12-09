@@ -29,10 +29,10 @@ run, kept so the next run can reuse them and not rebuild them.
 
 | Path | What it is | What it is for |
 |---|---|---|
-| `run-2026-12-09-cybernetics/` | the second run's folder: the lead's writer brief and record, the outline, the readers' findings and dispositions, the voice files | the evidence for the second run's diagnosis (§33); the ground document of a later run is kept in its own such folder (§20) |
+| `run-2026-12-09-cybernetics/` | the second run's folder: the lead's writer brief and record, the outline, the readers' findings and dispositions, the voice files | the evidence for the second run's diagnosis (§34); the ground document of a later run is kept in its own such folder (§20) |
 | `reference/object-ch1.json` | the voice reference built from chapter 1 of *What an \<object\> is* (`voice.reference/1`, `metrics_version voice.metrics/1`, `reading_schema voice.reading/1`, domain `explanation`, register `formal`, status `partial`, 41 pieces of 500 words, `--raw`, 40 MB) | pass it to `compare --reference object-ch1`; it saves the 35-minute build (§18) |
 | `run/ACTUAL_RUN_RECORD.md` | the writer's record of the first run, from its transcript: commands, order, timings, refusals, waste, what it would do next time | the source of every command and timing in this guide; read it when a step here is unclear |
-| `run/OUTLINE.md` | the outline the writer worked from, with a status on each load-bearing claim | an example of an outline in the form §29 asks for |
+| `run/OUTLINE.md` | the outline the writer worked from, with a status on each load-bearing claim | an example of an outline in the form §30 asks for |
 | `run/voice/request.json` | the `voice.composition-request/1` file | a model for the request (§16); copy and change |
 | `run/voice/source-cases-copy.json` | the catalog copy with his statement added as a case | a model for adding a case (§16); it holds private source text |
 | `run/voice/case_template_dump.json` | the case used as the template for the new one | shows the fields of a case |
@@ -41,9 +41,9 @@ run, kept so the next run can reuse them and not rebuild them.
 | `run/compare-v1-v3.txt` | the one used comparison (human output, `partial`) | what a comparison prints, and what it does not (§18) |
 | `run/compare-v3-v4.txt` | empty: the killed comparison | evidence of the waste (§18) |
 | `run/read-v2.err` | the stderr of the unused `read` (its 2.1 GB output was deleted) | the printed `NEXT` command |
-| `run/codex-prompt1.md`, `run/codex-out1.txt` | the outline pass: prompt (3,486 words) and reply | a model prompt and the form of the findings (§28, §29) |
+| `run/codex-prompt1.md`, `run/codex-out1.txt` | the outline pass: prompt (3,486 words) and reply | a model prompt and the form of the findings (§29, §30) |
 | `run/codex-prompt2.md`, `run/codex-out2.txt` | the full-draft pass: prompt (31,839 words) and reply | the same for pass two |
-| `run/consult-budget-before.txt`, `run/consult-budget-after.txt` | the Codex budget windows before and after | what the budget check prints (§28) |
+| `run/consult-budget-before.txt`, `run/consult-budget-after.txt` | the Codex budget windows before and after | what the budget check prints (§29) |
 
 **Care.** The reference, the catalog copy and the prompts contain source prose. The tool's README says private reference
 records contain source prose and must remain untracked; here they sit in a repository folder by decision, and the chapter
@@ -76,7 +76,7 @@ move below is one it makes.
   residual, and the page gives it.
 - **The running instance is presented as a design, in the present tense,** and a system is described by what it does:
   "The deficit is carried across a change of seat, so that a transfer never resets it." The page does not say whether a
-  mechanism has been built, tested or observed (§24).
+  mechanism has been built, tested or observed (§25).
 - **The evidence is the completeness of the idea, its worked examples and its figures.** The history of how the idea was
   reached or built is not evidence for it.
 - **The formal works are cited by title, and the field by (Author, year).** A reader can find each of them.
@@ -103,7 +103,7 @@ own requirement, in the page's own words.
 
 ### 3. The page, and the rules that govern the writer
 
-Two layers are kept apart. This Part says what the page is. §21 to §24 (never reconcile his papers, manuscript
+Two layers are kept apart. This Part says what the page is. §22 to §25 (never reconcile his papers, manuscript
 versions, notes and sources, status) are rules of conduct: they govern what the writer may assert and how it checks that
 it may. They never surface as prose. A discrepancy between two of his papers, a manuscript version, an error in a note or
 a label that lags is resolved off the page, by the rules or by asking him, and the page states only the result. If two
@@ -140,7 +140,7 @@ Fix these before anything is read or written. Each has the default this process 
 | **The voice sources** | his own located writing that sets how sentences are built, and any coauthored text that sets professional register | his explanatory notes in the voice catalog; Winston and Holmes, *Genesis Manifesto* |
 | **The length** | the scale | roughly the reference's: about 24,500 words against which the result came to about 20,000. His words: "not 5 pages, not 100" |
 | **The venue** | where the piece lives | `papers/Core Documents/main_theory/` of the site repository, one file |
-| **The question list** | what only he can answer | collected during the run and asked once (Part VI, §27) |
+| **The question list** | what only he can answer | collected during the run and asked once (Part VI, §28) |
 
 A shorter piece sets the same parameters smaller: one section of a thesis is a reference of one section, a statement of
 a paragraph, a corpus of one paper. Nothing below depends on the size.
@@ -151,7 +151,7 @@ a paragraph, a corpus of one paper. Nothing below depends on the size.
 - It is not a defence. There is no critic in the piece, no priority claim, no hedging boilerplate, no "this is novel".
 - It is not a paraphrase of the reference. The reference sets how the piece is built and how it sounds; the content is
   his concept.
-- It is not a place to reconcile his papers (Part VI, §21).
+- It is not a place to reconcile his papers (Part VI, §22).
 - It is not a record of how the idea was built, or a tour of his notes and repositories (§2). The sources are what the
   writer reads. They are not what the piece is about.
 
@@ -172,8 +172,8 @@ budget, report form). There is the lead, and there are workers; no worker manage
 | Source reader | one per body of source | middle (Sonnet) | its source, whole | one notes file, an inventory of the source |
 | Writer | 1, a fresh context | middle, medium effort | his statement, the notes, the sources, the reference, the voice brief | the piece, one file |
 | Second reader | 1 per pass | another model family, read-only | the outline or the draft, with excerpts of the sources, never the writer's notes | findings, in the reply |
-| Outside reader | 1, a fresh context | middle | the piece alone | every term, name, event or claim that needs his repositories to follow (§31) |
-| Narrative reader | 1, a fresh context | middle | the piece and the ground | whether each section does its job and the piece is one account (§31) |
+| Outside reader | 1, a fresh context | middle | the piece alone | every term, name, event or claim that needs his repositories to follow (§32) |
+| Narrative reader | 1, a fresh context | middle | the piece and the ground | whether each section does its job and the piece is one account (§32) |
 | Reviewer / reviser | as needed | middle | his words and the diff | findings, or a revision |
 
 **Why readers are middle tier.** The deep reading of mathematics, conditions and statuses needs judgment beyond a
@@ -230,7 +230,7 @@ Before outlining, list the statement's **moves, in his order**, each with the wo
 8. the path to exact learning.
 
 An outline that opens elsewhere, reorders these, merges two operations his statement keeps apart, or drops a possibility
-he names, has departed from him. The second reader's first pass (Part VII, §29) exists to catch exactly that, and in the
+he names, has departed from him. The second reader's first pass (Part VII, §30) exists to catch exactly that, and in the
 first run it did: the outline had opened on the classics lover and listed Stalingrad ahead of Beowulf, where his statement
 leads with the fire.
 
@@ -411,7 +411,7 @@ first run), and the writer reads the reference whole. For chapter 1 the notes re
   enters as prose, formula, prose, with symbols introduced by "Write $S$ for ...".
 - **Chapter 1 is the only construction reference** unless he names another. Earlier chapters of the series are not models,
 because they carry the drift this guide exists to prevent: the first run's chapter holds 29 code identifiers and 104
-source-abbreviation citations, against none of either in chapter 1 (§33). A writer that is shown an earlier chapter as a
+source-abbreviation citations, against none of either in chapter 1 (§34). A writer that is shown an earlier chapter as a
 second model copies its habits with the reference's.
 
 **Measured prose:** about 18 words a sentence, paragraphs near 104 words, 11 question marks in the whole chapter, "we"
@@ -572,17 +572,35 @@ writer that finds it wrong says so and does not work around it. It holds:
 
 - what the piece is for: the reader, and what that reader understands afterwards;
 - the thesis, in one sentence;
-- the running instance at the level of design, in the present tense (§24);
-- what each part does: its job in the account, and the familiar case it opens on (§25);
+- the running instance at the level of design, in the present tense (§25);
+- what each part does: its job in the account, and the familiar case it opens on (§26);
 - what in the sources stays out, as an explicit list: the incidents, identifiers, histories and informal documents the
   readers met and the piece does not use (§2).
 
 Rohan approves the ground once, before writing begins. The readers' notes are an inventory of the sources, never of the
 piece. The ground selects from them what the concept needs, and the question asked of each item is whether the idea needs
 it, not whether the sources contain it. The second run had no ground: eight readers' notes, one of them on the fleet's
-operations, became the inventory, and the chapter followed it (§33).
+operations, became the inventory, and the chapter followed it (§34).
 
-### 21. Never reconcile his papers
+### 21. Rewriting a piece that already exists
+
+The object thesis's version 7 was written over its version 6 (`v7_work/RULINGS.md`, "The Content Rules"). When the piece
+exists and is to be rewritten, the run differs from §20 to §33 in these ways.
+
+- **The existing piece is the source of the substance.** Its formulas, theorem numbers, conditions, the constructed
+  examples he approved and the rulings already applied to it are kept. Its sentences carry no authority: a sentence is kept
+  only where it already meets Part I.
+- **The ground is written for the rewrite (§20) and he approves it.** It names, part by part, what stays, what is retold and
+  what goes, and it may replace an opening case.
+- **The fidelity work already done is not redone from scratch.** The fidelity reader checks what the rewrite changed against
+  the sources; the outside and narrative readers (§32) read the whole.
+- **A rewrite is expected to come out shorter** where the old piece carried what Part I keeps off the page. It is not padded
+  back to a length.
+- **A part that already meets Part I is kept nearly as it stands** and serves as the exemplar inside the piece.
+- **The rewrite goes into the same venue file.** The run's record, ground and findings go in a new run folder beside this
+  guide.
+
+### 22. Never reconcile his papers
 
 The lead and the writer of the first run treated differences between two of his papers as inconsistencies to harmonize.
 His correction, on being shown the harmonized text: "Leave my papers, and I'm not super certain you know what those are
@@ -598,12 +616,12 @@ So:
   the piece says "argued", not "shown".
 - **Where the meaning is unclear, quote the paper and ask.** Do not resolve it. Put it on the question list.
 - **Never edit his papers.** "Leave my papers" is a standing instruction; the readers and the writer have read-only access to
-  every source. A citing document is not "corrected" to agree with a source either (§22).
+  every source. A citing document is not "corrected" to agree with a source either (§23).
 
 These are rules for the writer's conduct (§3). On the page each statement carries its own conditions, and no sentence
 remarks that two works differ.
 
-### 22. Manuscript versions
+### 23. Manuscript versions
 
 Two manuscripts of one paper numbered theorems differently. A citing document used the older numbering; the lead took it
 for an error, had it "corrected" to the newer one, and had to have the change reverted when he said to leave his papers.
@@ -613,10 +631,10 @@ Before treating a citation as wrong: find every copy of the cited work and its d
 a path. The page does not say which manuscript it follows, or that there are several: it states what the cited version
 states (§3). A discrepancy that is a version difference is not a defect.
 
-### 23. Notes are aids, sources are authority
+### 24. Notes are aids, sources are authority
 
 The first run's writer took most formulas from the readers' notes and opened few sources. The Codex pass was then given the
-same notes as the source facts, so an error in a note passed both. The second reader found overstatements all the same (§29), but the lesson stands: **the writer opens the source for every formula, every theorem number and every status
+same notes as the source facts, so an error in a note passed both. The second reader found overstatements all the same (§30), but the lesson stands: **the writer opens the source for every formula, every theorem number and every status
 label**, and the fidelity reader does the same independently. A note is where to look.
 
 The reader's notes are written for that use. Each reader takes **one** body of source, whole, and writes:
@@ -628,11 +646,11 @@ The reader's notes are written for that use. Each reader takes **one** body of s
 - what the source leaves open.
 
 The notes are an inventory of the sources, never of the piece (§20), and the statuses in them are for the writer's
-conduct: §24 says which reach the page. The first run used four readers: his learning theory; his complexity paper; the significance-weighting paper and the
+conduct: §25 says which reach the page. The first run used four readers: his learning theory; his complexity paper; the significance-weighting paper and the
 Regenesis code; and the reference chapter with the voice protocol. Each took about two to seven minutes. The breadth is
 the point: the writer holds all four sets of notes, then opens the sources.
 
-### 24. Status: build status never appears, mathematical labels stay
+### 25. Status: build status never appears, mathematical labels stay
 
 Rohan, 2026-12-09, on the status of a mechanism: the page states it as design, in the present tense, and only the
 mathematical labels (proved, stated, conjectured) are kept. His ruling on the object thesis states the principle: "The
@@ -649,7 +667,8 @@ the paper states the design [...] and never the implementation's shortfall."
   derivable states are terminal, so a deeper chain scores as less significant." Dropped: the small test of four narratives
   and three impersonal processes, which the argument did not need.
 - **Build status never appears.** Mechanisms that are built, tested, live-observed or not yet built are all stated as design in
-  the present tense, and the words "designed" and "built" are not used. His approved pair: "The deficit's carry across a seat
+  the present tense. "Designed", "built", "tested", "observed" and "not yet built" are never used as the status of a
+  mechanism; the words keep their ordinary uses (chapter 1 itself writes "A system built on the thesis"). His approved pair: "The deficit's carry across a seat
   transfer is built, and tested with a runner that delivers the files; a live check of the copy is not observed" becomes
   "The deficit is carried across a change of seat, so that a transfer never resets it."
 - **The search of his code still matters, for a different reason.** The first run's draft called a mechanism "designed"; his
@@ -659,7 +678,7 @@ the paper states the design [...] and never the implementation's shortfall."
   does, the page describes what the mechanism does. Where a paper lags the code, report that to him; the paper is his to
   change, not the piece's.
 
-### 25. Teaching, not arguing, and how an example carries a mechanism
+### 26. Teaching, not arguing, and how an example carries a mechanism
 
 These are his rules for the register, and the reference's construction (§17) is how they are met.
 
@@ -680,7 +699,7 @@ These are his rules for the register, and the reference's construction (§17) is
 - **Open readings stay open.** The writer explains what the source establishes and builds no theory to close what it leaves
   open. New explanation of an established result is welcome wherever a step is missing; a new theoretical claim is not.
 
-### 26. His terms and his voice
+### 27. His terms and his voice
 
 - **No byline. No "one of us".** The reference refers to the authors as "we" and, for earlier work, "one of us (Vinaik)".
   The first draft followed that, and he said: "No, no byline". Refer to a work by its title. The piece does not mark a
@@ -691,22 +710,22 @@ These are his rules for the register, and the reference's construction (§17) is
 - **Keep his exact terms.** Do not coin a synonym for σ, σ_sem, κ, surprise, the residual, near miss, bulk and tail, the
   guard, frame-of-frames, story of stories.
 
-### 27. His questions are cheap; batch them
+### 28. His questions are cheap; batch them
 
 As the run goes, collect the genuine questions only he can answer: a term whose meaning the sources do not settle, whether
 a figure opens the piece, whether a constructed example stays, whether the design includes a mechanism his paper lacks. Ask them
 **once, in one message, each answerable in a line**, and record his answers, dated, in the rulings file. The ground (§20) is the one thing he approves before writing; the rest wait
 for this message. In the first run
 that message held: the detective move, the opening, the exception's status, the byline, the constructed examples, and the
-source inconsistencies. His answers were: "Yes, I meant the detective project"; "Doesn't matter"; the correction in §24;
-"No, no byline"; "Sure"; and, on the inconsistencies, "Correct please", which led to the correction in §21 once he saw what
+source inconsistencies. His answers were: "Yes, I meant the detective project"; "Doesn't matter"; the correction in §25;
+"No, no byline"; "Sure"; and, on the inconsistencies, "Correct please", which led to the correction in §22 once he saw what
 had been done.
 
 ---
 
 ## Part VII — The second reader
 
-### 28. Codex, read-only, twice
+### 29. Codex, read-only, twice
 
 Codex is a second reader on this process, as a model with no tools, not as a worker. The recipe is
 `~/Projects/SquishOS/ops/agents/reference/codex-consultation.md`; read it, since it changes. In outline:
@@ -739,11 +758,11 @@ The model sees only the prompt (it runs read-only and reads no file), so **the p
 suggest gradient-fit models), the instructions, his statement verbatim, the outline, and a digest of source facts with their
 statuses. Pass two (31,839 words): the instructions, his statement, the full draft, and excerpts of the notes (the line
 ranges of the complexity, learning-theory and significance-weighting notes the draft leans on). In the first run those
-excerpts were from the writer's own notes, and so the second reader was no cure for a shared note error (§23): it checked
+excerpts were from the writer's own notes, and so the second reader was no cure for a shared note error (§24): it checked
 the draft against the facts it was given. **The second reader is given excerpts of the sources themselves, never the
 writer's notes.**
 
-### 29. Two passes, with set questions
+### 30. Two passes, with set questions
 
 **Pass one, on the outline,** before the writer drafts. Ask: (a) where does the outline depart from, drop or reorder any
 move of his statement (quote the words at stake)? (b) is any status too strong or too weak given the source facts? (c) is
@@ -762,15 +781,15 @@ blurred in the surprise result; a guard claim stronger than the code; and a glos
 evidence. Its last finding was a positive one, that the worked counts were right. **Answer every finding:** fixed, or kept
 with the reason written down. It is one reader's report, not a verdict.
 
-### 30. Other independent readers
+### 31. Other independent readers
 
 A reviewer (the `reviewer` subagent), given his words verbatim and the diff, reports contradictions with evidence, not
 improvements. Use one after any revision that follows a ruling of his, and a fresh reader for the source-passage check
 (the first run used one to go through every SC and SSL passage against its own paper, after the reconciliation error in
-§21). Agreement between independent readers is evidence; disagreement is a question for him. The readers of the next two
+§22). Agreement between independent readers is evidence; disagreement is a question for him. The readers of the next two
 sections are fresh and read for the reader's sake, not the sources'.
 
-### 31. The outside reader and the narrative reader
+### 32. The outside reader and the narrative reader
 
 The first run's checks all read the draft against the sources, and none read it as a reader would. The second run had
 three fidelity readers and a second reader given the writer's own notes, and no one who had not seen the sources. The object
@@ -787,7 +806,7 @@ thesis's version 7 had four kinds: fidelity, narrative, outside and voice. Two a
 Both are fresh contexts at the middle tier, run after the fidelity reader and the second reader's edits, and each finding is
 answered. Agreement between them and the lead is evidence; disagreement is a question for him.
 
-### 32. Content checks
+### 33. Content checks
 
 The profiler does not read content (§13). Before the piece goes to him, a script counts what chapter 1 has none of, over
 the Markdown with fences and display math removed:
@@ -795,18 +814,20 @@ the Markdown with fences and display math removed:
 - sentences whose grammatical subject is a source ("SW states", "the specification records", "the paper shows");
 - code identifiers in backticks;
 - machine names;
-- build-status words (built, tested, live, wired, shipped, implemented, designed, "not yet");
+- build-status words (built, tested, live, wired, shipped, implemented, designed, "not yet"), each hit read for whether it
+  gives a mechanism a status or is an ordinary use;
 - source abbreviations used as citations.
 
 Chapter 1 has none of these. A regular expression finds the likely hits, and a person reads each: it is kept only with a
-stated reason, written down. These are checks of content and are not voice metrics. They move nothing toward a number: a hit
+stated reason, written down: a status is repaired, and an ordinary use is kept with its reason. These are checks of content and are not voice metrics. They move nothing toward a number: a hit
 is repaired by saying the thing, and a count is never lowered by deleting what the reader needs.
 
 ---
 
 ## Part VIII — The ordered procedure
 
-The steps below are the whole process, in order. A step names its parameters from §5.
+The steps below are the whole process, in order. A step names its parameters from §5. When the piece already exists and is
+to be rewritten, §21 says where the run differs.
 
 ### Stage 0: Ground the request
 
@@ -814,14 +835,14 @@ The steps below are the whole process, in order. A step names its parameters fro
 2. List the statement's moves in his order (§10). List his terms that could be common words, and search his projects for each
    (§11).
 3. Name the place the piece lives (§12) and the scratch folder.
-4. Check the tools: `buckets`, `identify`, `consult-budget`, `which squishos-compute` (§16, §18, §28). Say which are
+4. Check the tools: `buckets`, `identify`, `consult-budget`, `which squishos-compute` (§16, §18, §29). Say which are
    unavailable.
 5. Set the parameters (§5). Choose the worker tiers and name each with its reason before launching it.
 
 ### Stage 1: Read (workers in parallel, one body of source each)
 
 6. For each body of source, one reader (middle tier) writes notes: claims with `file:line`, formulas in LaTeX, status as
-   labelled, examples, what is left open (§23). The notes inventory the source, not the piece. One reader reads the
+   labelled, examples, what is left open (§24). The notes inventory the source, not the piece. One reader reads the
    **reference** and writes its construction (§17), with the voice protocol of the process that produced it (the `v7_work/`
    files of the object thesis).
 7. The lead reads each set of notes against his statement, and fixes any hole before the next stage.
@@ -832,8 +853,8 @@ The steps below are the whole process, in order. A step names its parameters fro
    piece is for; the thesis in one sentence; the running instance at the level of design; what each part does; what in the
    sources stays out. Rohan approves it once, before writing begins.
 9. The outline follows his moves in order (§10) and the ground's parts. Each section has a word budget, the mathematical
-   status of each load-bearing claim, and the familiar case that carries its mechanism (§25). The budgets sum to the target.
-10. Second-reader pass one on the outline (§29). The lead answers every finding in the outline.
+   status of each load-bearing claim, and the familiar case that carries its mechanism (§26). The budgets sum to the target.
+10. Second-reader pass one on the outline (§30). The lead answers every finding in the outline.
 
 ### Stage 3: Voice brief
 
@@ -848,9 +869,9 @@ The steps below are the whole process, in order. A step names its parameters fro
 
 13. The worker is briefed in the fixed form with his words verbatim, the ground and the outline. It reads, **in this order:**
     his statement, twice; the ground; the reference's construction; the reference itself whole; then the sources, for every
-    formula, theorem number and status it will state (§23). The notes are a locator, and what the piece contains is what the
+    formula, theorem number and status it will state (§24). The notes are a locator, and what the piece contains is what the
     ground says. The brief leads with what the page does (§1), then names what never appears on it (§2). Examples are those in
-    his statement or approved for the piece; otherwise each section opens on a familiar case (§25).
+    his statement or approved for the piece; otherwise each section opens on a familiar case (§26).
 14. It drafts section by section by the six steps (§14): inventory, way through, write, read as a reader. In the first run the
     writer drafted straight into the venue file, section by section in order, with no separate section writers. **Save a
     named copy of the draft before any profiling,** and note deliberate departures.
@@ -860,24 +881,25 @@ The steps below are the whole process, in order. A step names its parameters fro
 
 ### Stage 5: Check
 
-16. **Fidelity reader** (§23, §30): every formula and mathematical status against its source, independently of the notes.
-17. **Second-reader pass two on the full draft** (§29), given source excerpts and never the writer's notes. Answer every
+16. **Fidelity reader** (§24, §31): every formula and mathematical status against its source, independently of the notes.
+17. **Second-reader pass two on the full draft** (§30), given source excerpts and never the writer's notes. Answer every
     finding; edit.
-18. **Outside reader and narrative reader** (§31). Answer every finding; edit.
-19. **Content checks** (§32): sentences with a source as subject, code identifiers, machine names, build-status words and
-    source abbreviations used as citations. Read each hit; keep it only with a stated reason.
+18. **Outside reader and narrative reader** (§32). Answer every finding; edit.
+19. **Content checks** (§33): sentences with a source as subject, code identifiers, machine names, build-status words and
+    source abbreviations used as citations. Read each hit: repair a status, and keep an ordinary use only with its reason.
 20. **Voice, once, after those edits, on near-final text:** one human-output `compare` against the reference (§18). Read
     coverage, then the values; pull the reference's means from its JSON. A `partial` reading is the tool degrading
     gracefully, read for what it measured. Revise only for an instruction missed, and write the instruction down. Find long
     sentences with a script, not the profiler. Do not run a `read --json`, and do not run a second compare of the final text.
-21. **Search the file** for the byline (§26), for banned diction (§14), for the reconciliations of §21, and for any
-    statement that a mechanism is built, tested, observed, designed or absent (§24).
+21. **Search the file** for the byline (§27), for banned diction (§14), for the reconciliations of §22, and for any
+    statement that gives a mechanism the status built, tested, observed, designed or absent (§25); an ordinary use of the word
+    is kept with its reason.
 
 ### Stage 6: Him
 
-22. The lead sends the question list in one message (§27) and records his answers dated.
+22. The lead sends the question list in one message (§28) and records his answers dated.
 23. Revision workers apply his rulings, one worker per repository at a time, one commit per unit of work. A revision that
-    corrects a citation or touches a paper of his is **not** made without his word (§21, §22).
+    corrects a citation or touches a paper of his is **not** made without his word (§22, §23).
 24. The lead checks the final text against his statement. The piece is his to read last.
 
 ### Stage 7: Leave the next session something
@@ -905,10 +927,10 @@ rewritten under Part I; it is not a construction model (§17). The record of the
 | Writer | one worker, fresh context, about 1.8 hours; 12 numbered sections and a closing table; about 20,000 words against the reference's 24,500 |
 | Profiling | one used comparison (about 33 minutes, `partial`, about 13 percent of sentences unread, no `inspect`), one unused `read` (21 minutes, 2.1 GB), one killed compare (about 30 minutes); the used one informed seven sentence splits and the question rate (§19) |
 | Codex pass two | eleven findings; each answered |
-| Him | one batch of questions (§27); a correction to "designed"; no byline; keep the constructed examples; the reconciliation reverted |
+| Him | one batch of questions (§28); a correction to "designed"; no byline; keep the constructed examples; the reconciliation reverted |
 
 **What is still reconstructed in this document.** Taken from the run's own record (`ACTUAL_RUN_RECORD.md`, written by the
-writer from its transcript) and marked there as captured or not: the commands in §16 and §18 and the Codex call in §28, the
+writer from its transcript) and marked there as captured or not: the commands in §16 and §18 and the Codex call in §29, the
 elapsed times of the profiler runs and the reference build, and the profile values in §19. Not captured, in that record:
 the exit codes of `identify`, `render-brief`, the reference build and the compare runs; the exact flags of the first `brief`
 call (given in §16 as typed from memory) and of the `read`; the Codex timings (from file timestamps). The reader times, the
@@ -927,21 +949,21 @@ used. The opening question is answered at the end.
 |---|---|
 | the outline opened on the classics lover, not the fire | list his moves in his order (§10); Codex pass one |
 | "the detective move" read as a figure of speech | search his projects for his terms (§11) |
-| the exception update was called designed; it was built in another project | search the code to decide whether the design includes the mechanism; state it as design (§24) |
-| a byline and "one of us (Vinaik)" followed the reference | no byline (§26) |
-| two papers' quantities merged into one statement | never reconcile; each in its own setting (§21) |
-| a citing document was "corrected" to the newer manuscript | find every copy and its date; cite by title and date (§22) |
-| formulas taken from notes; the second reader had only the same notes | open the source for every formula (§23) |
+| the exception update was called designed; it was built in another project | search the code to decide whether the design includes the mechanism; state it as design (§25) |
+| a byline and "one of us (Vinaik)" followed the reference | no byline (§27) |
+| two papers' quantities merged into one statement | never reconcile; each in its own setting (§22) |
+| a citing document was "corrected" to the newer manuscript | find every copy and its date; cite by title and date (§23) |
+| formulas taken from notes; the second reader had only the same notes | open the source for every formula (§24) |
 | the profiler packet was partial and the profile was 13 percent unread | name what was unread; the tool informs only (§16, §18) |
 | the brief failed three times (part ids as dependencies, a path in a unit, a path in an evidence string) | symbolic tokens, no paths (§16) |
 | the reference build started 35 minutes in; a `read` and a final compare were run and not used (about 50 minutes, 2.1 GB) | build first; one human-output compare on near-final text (§18) |
 | the human `compare` output did not print the reference's values | read the reference JSON's `summaries` (§18) |
-| a `nohup` Codex job was reported complete at once | wait for `Turn completed` in the out file (§28) |
+| a `nohup` Codex job was reported complete at once | wait for `Turn completed` in the out file (§29) |
 
 **What it cost.** The writer's run is the large item (about 1.8 hours, the lead's figure). Reading was cheap. About two hours
 of wall-clock went to GSE reads, local and in the background; only one of the four produced anything used (§18).
 
-### 33. The second run: the cybernetics chapter, 2026-12-09
+### 34. The second run: the cybernetics chapter, 2026-12-09
 
 The second run (`run-2026-12-09-cybernetics/`) wrote *The Regulator's Model* (`papers/Core Documents/THE_REGULATORS_MODEL.md`) by this guide as it stood. It followed the format and was not a chapter a reader could follow: it
 over-fitted to the notes and projects it was built from. The diagnosis, with the evidence in the run's folder and the step
@@ -949,9 +971,9 @@ that now prevents each fault:
 
 | What happened | What prevents it |
 |---|---|
-| **D1.** The writer brief's step on examples put his examples ahead of the papers' and listed them: "the load-300 workstation; [...] the Air kept awake by the fleet's own probes; the audit's poll-lag fault". His statement contained no examples. These were incidents from a session log, and the chapter opens on them and returns to them | examples are those in his statement or approved by him; otherwise a familiar case (§25); the outside reader (§31) |
-| **D2.** The rules for handling sources surfaced as prose: a manuscript paragraph (chapter lines 84-88), "the account here reads", remarks auditing his papers ("The Foundations give no proof text for it"), a build log (lines 458-478), "A search of the source finds no caller of `close_nodes`" (line 1108). At least 43 sentences have a source as grammatical subject; chapter 1 has none | the two layers (§3); what never appears (§2); the content checks (§32) |
-| **D3.** Every check pulled toward the sources and none toward the reader: three fidelity readers and a second reader given the writer's own notes; no outside reader, no narrative reader | the outside and narrative readers (§31); the second reader is given source excerpts (§28) |
+| **D1.** The writer brief's step on examples put his examples ahead of the papers' and listed them: "the load-300 workstation; [...] the Air kept awake by the fleet's own probes; the audit's poll-lag fault". His statement contained no examples. These were incidents from a session log, and the chapter opens on them and returns to them | examples are those in his statement or approved by him; otherwise a familiar case (§26); the outside reader (§32) |
+| **D2.** The rules for handling sources surfaced as prose: a manuscript paragraph (chapter lines 84-88), "the account here reads", remarks auditing his papers ("The Foundations give no proof text for it"), a build log (lines 458-478), "A search of the source finds no caller of `close_nodes`" (line 1108). At least 43 sentences have a source as grammatical subject; chapter 1 has none | the two layers (§3); what never appears (§2); the content checks (§33) |
+| **D3.** Every check pulled toward the sources and none toward the reader: three fidelity readers and a second reader given the writer's own notes; no outside reader, no narrative reader | the outside and narrative readers (§32); the second reader is given source excerpts (§29) |
 | **D4.** No step decided what the concept needs as against what the sources contain; eight readers' notes, one on the fleet's operations, became the inventory | the ground, approved by him (§20) |
 | **D5.** The brief named the first run's chapter as a second construction model, and it already carries the drift: 29 code identifiers and 104 source-abbreviation citations, against none of each in chapter 1 | chapter 1 is the only reference (§17) |
 
@@ -965,25 +987,25 @@ what the page does from being undone.
 | failure | what it looks like | the guard |
 |---|---|---|
 | Writing from a summary of his words | the piece is the lead's idea of the concept | verbatim statement saved first (§9) |
-| Reordered or merged moves | his order is lost; two operations he keeps apart become one | list the moves; Codex pass one (§10, §29) |
-| Notes as authority | a formula or status copied from a note is wrong in both the draft and its check | the writer and the fidelity reader open the source (§23) |
-| Reconciling his papers | two papers' quantities presented as one | each in its own setting; ask (§21) |
-| Editing his papers | a citation "fixed" in a paper of his | read-only; version and date (§22) |
+| Reordered or merged moves | his order is lost; two operations he keeps apart become one | list the moves; Codex pass one (§10, §30) |
+| Notes as authority | a formula or status copied from a note is wrong in both the draft and its check | the writer and the fidelity reader open the source (§24) |
+| Reconciling his papers | two papers' quantities presented as one | each in its own setting; ask (§22) |
+| Editing his papers | a citation "fixed" in a paper of his | read-only; version and date (§23) |
 | Common-word reading of his term | a paragraph built on the wrong meaning | search his projects (§11) |
-| Thesis behind code | the design is said to lack a mechanism the code has | search the code to decide whether the design includes it (§24) |
-| Build status on the page | "built", "tested", "not yet observed", or "designed" in the piece | the page states design in the present tense; mathematical labels only (§24) |
-| Measured results with their history | a test's runs and sample, where the argument needs one number | keep the number only where needed, plain; else drop (§24) |
-| Upgraded status | "proved" where the source says asserted | status as the source labels it (§24) |
-| Defence, hype, hedging | an argument against a critic who is not in the piece | teaching not arguing (§25) |
-| Byline | the reference's "one of us (author)" copied | no byline (§26) |
+| Thesis behind code | the design is said to lack a mechanism the code has | search the code to decide whether the design includes it (§25) |
+| Build status on the page | "built", "tested", "not yet observed", or "designed" in the piece | the page states design in the present tense; mathematical labels only (§25) |
+| Measured results with their history | a test's runs and sample, where the argument needs one number | keep the number only where needed, plain; else drop (§25) |
+| Upgraded status | "proved" where the source says asserted | status as the source labels it (§25) |
+| Defence, hype, hedging | an argument against a critic who is not in the piece | teaching not arguing (§26) |
+| Byline | the reference's "one of us (author)" copied | no byline (§27) |
 | Chasing the profile | sentences rebuilt to move a number; exact terms flattened | profiler informs only (§13, §19) |
 | The agent's voice | clean prose that is not his; his casual turns pasted onto the reference's frame | roles of sources (§15) |
 | Unread rows treated as read | a `partial` comparison taken as a measurement | read coverage first (§18) |
 | Silent partial brief | a review-only packet used as if reviewed | report the exit code; do not mark attribution reviewed (§16) |
-| Shared note error | the second reader confirms what the notes say | the prompt carries source excerpts, never the writer's notes; the sources are opened (§23, §28) |
-| Over-fitting to the notes | the piece opens on and returns to incidents from his session logs; a reader needs the repositories | the page teaches (§1); examples (§25); the ground (§20); the outside reader (§31) |
-| Source rules on the page | a manuscript paragraph, "the account here reads", remarks on the state of his papers, a build log | the two layers (§3); the content checks (§32) |
-| Checks that all face the sources | no reader who has not seen the sources, none who reads for the account | outside and narrative readers (§31) |
+| Shared note error | the second reader confirms what the notes say | the prompt carries source excerpts, never the writer's notes; the sources are opened (§24, §29) |
+| Over-fitting to the notes | the piece opens on and returns to incidents from his session logs; a reader needs the repositories | the page teaches (§1); examples (§26); the ground (§20); the outside reader (§32) |
+| Source rules on the page | a manuscript paragraph, "the account here reads", remarks on the state of his papers, a build log | the two layers (§3); the content checks (§33) |
+| Checks that all face the sources | no reader who has not seen the sources, none who reads for the account | outside and narrative readers (§32) |
 | The notes as the inventory | the piece contains what the sources contain | the ground selects (§20) |
 | An earlier chapter as a second model | the earlier chapter's drift is copied | chapter 1 only (§17) |
 | A `partial` reading taken as a fault | time spent fixing the profiler, or the reading discarded | the tool degrades gracefully; read for what it measured (§18) |
@@ -991,7 +1013,7 @@ what the page does from being undone.
 | Heavy work on the laptop | a 35-minute build blocking the session | the background, started first; the clearinghouse if on `PATH` (§18) |
 | Profiler runs that measure nothing new | a 2 GB `read --json`, a second compare of the final text | one human-output compare on near-final text (§18) |
 | A brief that fails on paths and part ids | three refusals before a packet renders | tokens and no paths (§16) |
-| Too many questions, or asked late | drafts built on a guess | batch them; ask once (§27) |
+| Too many questions, or asked late | drafts built on a guess | batch them; ask once (§28) |
 | Scale drift | 5 pages or 100 | the reference's length is the target; stop if it grows past one and a half times (§5) |
 
 ---
@@ -1013,7 +1035,7 @@ what the page does from being undone.
 13. [ ] The writer opened the source for every formula, theorem number and mathematical status; none upgraded.
 14. [ ] No two papers of his are reconciled; unclear meanings are quoted and asked; and nothing about versions, discrepancies or the state of his papers is on the page.
 15. [ ] No paper of his was edited; manuscripts were found and dated and cited by title and year.
-16. [ ] Each mechanism is stated as design in the present tense; no built, tested, observed or designed; a result measured on data is there only where the argument needs it, stated plainly.
+16. [ ] Each mechanism is stated as design in the present tense; none of built, tested, observed, designed or not yet built given as a mechanism's status (the words keep their ordinary uses); a result measured on data is there only where the argument needs it, stated plainly.
 17. [ ] Each section opens on a familiar case (or an example in his statement or approved by him); no incident from his logs opens a section.
 18. [ ] No byline, no "one of us", no priority claim, no defence, no banned diction (a search was run).
 19. [ ] A fidelity reader checked the formulas and statuses against the sources, independently of the notes.
@@ -1025,7 +1047,8 @@ what the page does from being undone.
 25. [ ] The question list was asked once, each answerable in a line, and his answers recorded dated.
 26. [ ] The closing answers the opening; the piece is readable alone, without his repositories.
 27. [ ] The commit is one per unit of work, explicit paths, no AI attribution, not pushed unless he said.
-28. [ ] The reference, the catalog case, the ground and the brief status are recorded for the next session.
+28. [ ] For a rewrite of an existing piece, the old piece supplied formulas, numbers, approved examples and rulings and no sentences; the ground names what stays, what is retold and what goes (§21).
+29. [ ] The reference, the catalog case, the ground and the brief status are recorded for the next session.
 
 ---
 
@@ -1048,5 +1071,5 @@ what the page does from being undone.
 - `~/Projects/SquishOS/ops/agents/reference/codex-consultation.md` and `worker-brief.md`: the second reader and the brief form.
 - `papers/Core Documents/What_an_<object>_is/what_an_object_is.md` (chapter 1, lines 37-1648): the default reference.
 - `papers/Core Documents/STORY_OF_STORIES.md`: the first run's result. It is to be rewritten and is not a model (§17).
-- `papers/Core Documents/THE_REGULATORS_MODEL.md` and `run-2026-12-09-cybernetics/` beside this guide: the second run, and the evidence for §33.
+- `papers/Core Documents/THE_REGULATORS_MODEL.md` and `run-2026-12-09-cybernetics/` beside this guide: the second run, and the evidence for §34.
 - Winston and Holmes, *The Genesis Manifesto*: the professional register the thesis took as a model.
