@@ -56,4 +56,31 @@ Run locally, at low priority, one compare at a time: the inputs, the 40 MB refer
 laptop, and the two compares had been running concurrently when the machine went down. The reference was checked first
 with two short excerpts: `compatibility: compatible`, on both lines.
 
-(Result: added below when the compare completes.)
+**Result** (2026-12-09; `compare` of the original, 23,213 words, against the final, 17,807, human output; status
+`partial`, the tool degrading gracefully where a producer is absent). Coverage: the final's 816 sentences, 717 read, 3
+partial, 96 unread (11.8 percent); of the channels only `claims` read. This time the GSE producer ran, so register
+movement and assertion were measured; unread rows: `rare`, `jargon`, `ungrounded`, `threads`, `derivable_share`,
+`pointers`, `entity_density`, `edge_density`, `node_pos`.
+
+| Row | Original | Final | Chapter 1 (mean ± sd over 41 pieces) |
+|---|---|---|---|
+| words per sentence (`len`) | 19.40 | 18.89 | 17.98 ± 1.82 |
+| its spread (`len_sd`) | 9.81 | 9.96 | 8.93 ± 1.18 |
+| burstiness | 0.506 | 0.527 | 0.499 ± 0.060 |
+| commas per sentence | 1.17 | 1.18 | 1.34 ± 0.28 |
+| parentheses | 0.085 | 0.109 | 0.314 ± 0.100 |
+| dashes | 0.0056 | 0.0012 | 0 |
+| questions | 0.008 | 0.015 | 0.005 ± 0.025 |
+| type-token ratio | 0.655 | 0.638 | 0.669 ± 0.023 |
+| hapax share | 0.769 | 0.752 | 0.757 ± 0.024 |
+| word length | 4.67 | 4.62 | 4.53 ± 0.13 |
+| assertion | 0.928 | 0.919 | 0.933 ± 0.044 |
+| register movement (`regdyn`) | 0.376 | 0.397 | 0.374 ± 0.059 |
+| lift rate | 0.494 | 0.449 | 0.471 ± 0.033 |
+
+**Read as a trade.** Sentence length, word length, dashes and hapax share moved toward chapter 1; every measured row
+but the type-token ratio sits within one standard deviation of it. The type-token ratio fell about 1.3 sd below: the
+chapter is shorter and keeps its exact terms (σ, the guard, the deficit) where they recur, a cost held and not revised
+away. The question rate rose: its question sentences are the chapter's three-part question, stated in the Abstract,
+The Question and the answer, two quoted questions in §3.2 and §8's opening on the thermostat; none is fired at the
+reader, and the structure is the ground's. No revision follows from the profile.

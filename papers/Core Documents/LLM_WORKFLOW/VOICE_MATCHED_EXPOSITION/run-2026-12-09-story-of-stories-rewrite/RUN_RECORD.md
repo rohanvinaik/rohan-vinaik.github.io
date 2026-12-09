@@ -48,4 +48,32 @@ the other moves stay in §3 and §11 as the account's moves, and the page never 
 Run locally, at low priority, one compare at a time, after the Regulators compare; the reference was checked as
 compatible first.
 
-(Result: added below when the compare completes.)
+**Result** (2026-12-09; `compare` of the original, 22,435 words, against the final, 18,570, human output; status
+`partial`, the tool degrading gracefully where a producer is absent; reference `compatible`). Coverage: the final's
+807 sentences, 701 read, 1 partial, 105 unread (13.0 percent); of the channels only `claims` read. Unread rows:
+`rare`, `jargon`, `ungrounded`, `threads`, `derivable_share`, `pointers`, `entity_density`, `edge_density`, `node_pos`.
+
+| Row | Original | Final | Chapter 1 (mean ± sd over 41 pieces) |
+|---|---|---|---|
+| words per sentence (`len`) | 19.24 | 18.39 | 17.98 ± 1.82 |
+| its spread (`len_sd`) | 11.11 | 10.36 | 8.93 ± 1.18 |
+| burstiness | 0.577 | 0.563 | 0.499 ± 0.060 |
+| commas per sentence | 1.33 | 1.14 | 1.34 ± 0.28 |
+| parentheses | 0.230 | 0.097 | 0.314 ± 0.100 |
+| dashes | 0.0041 | 0.0087 | 0 |
+| questions | 0.011 | 0.017 | 0.005 ± 0.025 |
+| type-token ratio | 0.649 | 0.638 | 0.669 ± 0.023 |
+| hapax share | 0.757 | 0.743 | 0.757 ± 0.024 |
+| word length | 4.64 | 4.60 | 4.53 ± 0.13 |
+| assertion | 0.921 | 0.903 | 0.933 ± 0.044 |
+| register movement (`regdyn`) | 0.403 | 0.391 | 0.374 ± 0.059 |
+| lift rate | 0.446 | 0.498 | 0.471 ± 0.033 |
+
+**Read as a trade.** Sentence length, its spread and burstiness moved toward chapter 1, and register movement, assertion,
+word length, commas and hapax share sit within one standard deviation of it. Parentheses fell well below chapter 1:
+the per-sentence pointers into his papers were what the ground removed, a cost taken on purpose. The type-token ratio
+is about 1.4 sd low, as in the companion chapter: the exact terms recur and stay. The dashes counted are the arrow
+notation of role-frames (*Macbeth —kill→ Duncan*), not prose dashes. The question sentences are the chapter's own
+question, Weaver's three questions, the Stalingrad objection, his "can we say that he loves tragedies?", two quoted
+questions, and three section openings that put the question the section answers (§7 twice, §8's hand-off); none is
+fired at the reader. No revision follows from the profile.
