@@ -1028,11 +1028,11 @@ not close." The paper says not to ship the promotion ledger citing the greedy bo
 
 What survives, it says, is monotonicity, and submodularity away from bridges. The conjecture it states in place of the
 borrowed bound is a quantitative one: greedy selection of the highest $\kappa$ retains an approximation guarantee that
-degrades with the supermodular degree $d$, the number of bridges, and recovers $1 - 1/e$ when $d = 0$. That is
-conjectured in SW, which lists the Lean target `bridge_curvature_bound` as asserted. That is the older status. The
-core thesis of the GSE project records `bridge_curvature_bound` as proved in Lean, closed on 2026-08-24 and audited on
-2026-08-26, and a file of that name sits in the folder of SSL's proofs, with a statement in contraction form with $d$
-as a parameter. We give each status from its source. The supermodular degree $d$, which counts how far a structure
+degrades with the supermodular degree $d$, the number of bridges, and recovers $1 - 1/e$ when $d = 0$. SW states that
+greedy guarantee as a conjecture. The Lean bound `bridge_curvature_bound` is proved: the core thesis of the GSE
+project records it as proved in Lean, closed on 2026-08-24 and audited on 2026-08-26. SW still lists it as an asserted
+target, which is the older label. The Lean statement, in a file of that name in the folder of SSL's proofs, takes the
+contraction as a hypothesis and has $d$ as a parameter. The supermodular degree $d$, which counts how far a structure
 departs from diminishing returns, is here essentially the number of bridges.
 
 One more result of Part III follows from the same quantity, and it is the reverse of the loop. SW's Part III, designed
@@ -1228,11 +1228,11 @@ distributed constraint system has a globally consistent solution if and only if 
 \mathcal{F}) = 0$. Here $\mathcal{F}$ is the sheaf of local constraint solutions: an assignment, to each local patch
 of constraints, of its local solutions, together with how they restrict on overlaps. The proof it gives is one
 sentence, that vanishing of the first cohomology is equivalent to the existence of global sections compatible with the
-local constraints. The COEC Thesis states the point more cautiously: a nonzero first cohomology "could signal"
-computational deadlocks or conflicts. The COEC proof roadmap records a separate result, "Proof 9, Sheaf-cohomology
-gluing," as fully proven in Lean by Wayfinder with zero sorry, a proof of a gluing lemma that is not the biconditional
-of Theorem 10.2. The account takes each at its own status: the theorem is stated with a short proof, the cautious
-wording is the thesis's, and the Lean result is the gluing lemma.
+local constraints. The COEC Thesis words the point more cautiously, as a nonzero first cohomology that "could signal"
+computational deadlocks or conflicts. The COEC proof roadmap records "Proof 9, Sheaf-cohomology gluing," as fully
+proven in Lean by Wayfinder with zero sorry. The status of the global-consistency statement is stated, with proof:
+Theorem 10.2 and its one-sentence proof, which is not machine-checked. The Thesis's "could signal" and the roadmap's
+Lean proof are context. The Lean proof is of a different statement, the gluing lemma.
 
 OBJ states the operator in its own terms, and it does not use the word. A committee of readings decides by
 concurrence: a candidate is taken where the readings that can speak, each read apart, concur, and it stays for the
@@ -1563,11 +1563,11 @@ coherence answers, since a regulator that learns must also say what may be concl
 | The observer is modeled as part of the plant; a contaminated estimate and a guard on a stock are refused | Learning without self-deception | §4.2 | §4.4 | Kami's instruments **built**, wear **designed**; audit fixes **built and tested**; the lag algebra a derivation, not a measurement |
 | The guard: only a signal independent of the memory can teach it | Learning without self-deception | §4.4 | §5.4, §7.2 | Stated as an identity in OBJ; `self_confirming_cannot_certify` **proved**; its role in making SW's quantities defined **asserted**; built forms **built and tested** |
 | Significance: depth weighted by branching freedom, as a bracket; $\kappa$ separates compression from coincidence | Learning without self-deception | §5.1, §5.2 | §5.4 | SW Part I **built** and **measured**; $\kappa$'s properties **proved** over a fixed ground structure |
-| Bridges break submodularity; the bounded-bridge guarantee; consolidation as $\sigma$ in reverse | Learning without self-deception | §5.3 | §5.4 | Counterexample constructive and **measured**; guarantee **conjectured**; `bridge_curvature_bound` **asserted** in SW, **proved** in the GSE core thesis; consolidation **designed**, with two inherited theorems **proved** |
+| Bridges break submodularity; the bounded-bridge guarantee; consolidation as $\sigma$ in reverse | Learning without self-deception | §5.3 | §5.4 | Counterexample constructive and **measured**; `bridge_curvature_bound` **proved** in Lean (closed 2026-08-24, audited 2026-08-26), which SW still lists as an asserted target, the older label, and whose statement takes the contraction as a hypothesis with $d$ as a parameter; SW's bounded-bridge guarantee **conjectured**; safe forgetting **built and tested** in Regenesis, with SW's Part III Lean targets **asserted**, its free-energy claim **conjectured** and two inherited theorems **proved** |
 | Coherence: typed closure to a fixed point, a named conflict, a weakest standing | Concluding | §6.1 | §2.3, §8.3 | TrialLedger **built**, order-independence stated with its reason and tested over a declared set of orders; clearinghouse closure **built and tested** |
 | Two-sign elimination to a certified nothing; the meter | Concluding | §6.2 | §2.3 | Homeostat **built**; the regret core **proved**; the meter not weighted by significance |
 | Convergence of readings and of trajectories, and the ablation that tests them | Concluding | §6.3 | §4.3 | TriageGeist **built** and **measured**, its phase features removed; trajectory patterns **stated** |
-| Global consistency of local constraints, $H^1 = 0$ | Concluding | §6.4 | §6.1 | **Stated** as a theorem with a one-sentence proof (COEC foundations); the thesis says "could signal"; the Lean result is the gluing lemma, not the biconditional |
+| Global consistency of local constraints, $H^1 = 0$ | Concluding | §6.4 | §6.1 | **Stated, with proof**: Theorem 10.2 of the COEC foundations and its one-sentence proof, not machine-checked; the Thesis's "could signal" and the Lean gluing lemma are context, a different statement |
 | The check sits outside the generator; the guard is engine-neutral; a bounded model is a seat | All three | §7.2 | §4.4, §8.3 | The operator's position, **stated**; two bake-off measurements, each single |
 | A decision is a pinned pure function returning a named code; every decision leaves a record; an abstention is a marked unknown | All three | §7.3 | §2.3, §8.3 | **Built and tested**; the erasure-channel capacities are standard |
 | Information is a constraint on possible states; the completeness map counts what a question still needs | All three | §8.2 | §8.3 | Identity under OBJ's conditions; the corpus split of SW **conjectured** |

@@ -60,3 +60,9 @@ fewer of them by role.
 cell for H¹ = 0) where his sources disagree, whether to list every source's status or ask him: "Ask please". So: a
 discrepancy his sources settle is settled from them; where a single-status slot must take one of his sources'
 disagreeing statuses, he is asked.
+
+**2026-12-09, two single-status cells.** Asked for the closing table's status of `bridge_curvature_bound` (SW: an
+ASSERTED Lean target; GSE_CORE_THESIS: "proved (Lean; closed 2026-08-24, audited 2026-08-26)"), he chose "Proved (GSE
+thesis)": the later record governs and SW's "asserted" is the older label. Asked for H¹ = 0 (the COEC foundations'
+Theorem 10.2 with a one-sentence proof; the Thesis's "could signal"; the roadmap's Lean proof of the gluing lemma, a
+different statement), he chose "Stated, with proof": the foundations' theorem and its proof, not machine-checked.
