@@ -33,7 +33,7 @@ run, kept so the next run can reuse them and not rebuild them.
 | `run/voice/source-cases-copy.json` | the catalog copy with his statement added as a case | a model for adding a case (§13); it holds private source text |
 | `run/voice/case_template_dump.json` | the case used as the template for the new one | shows the fields of a case |
 | `run/voice/brief.json`, `brief.md`, `brief.stdout` | the partial brief, its review-only rendering, and the `brief` command's output | what a partial brief looks like (`brief.md` opens "REVIEW ONLY - DO NOT DRAFT") |
-| `run/reference-build.json`, `run/reference-build.err` | the build's output, byte-identical to `reference/object-ch1.json`, and its stderr (the printed `NEXT` command) | the `.err` shows the next command; the `.json` is a duplicate and may be deleted to save 40 MB |
+| `run/reference-build.err` | the build's stderr (the printed `NEXT` command); the build's JSON output was byte-identical to `reference/object-ch1.json` and was deleted as a duplicate | shows the next command |
 | `run/compare-v1-v3.txt` | the one used comparison (human output, `partial`) | what a comparison prints, and what it does not (§15) |
 | `run/compare-v3-v4.txt` | empty: the killed comparison | evidence of the waste (§15) |
 | `run/read-v2.err` | the stderr of the unused `read` (its 2.1 GB output was deleted) | the printed `NEXT` command |
