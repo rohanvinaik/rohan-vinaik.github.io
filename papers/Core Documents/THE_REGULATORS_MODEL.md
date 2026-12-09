@@ -75,7 +75,11 @@ Space* (SSL), its companion documents (the conceptual framing and the exact-spec
 *Significance-Weighting* (SW) and *What an \<Object> Is* (OBJ). *The Story of Stories* is the previous chapter of this
 series. The account draws also on the *COEC Thesis* and its *Mathematical Foundations*, and on *Ephemeris*. The built
 systems it describes are Detective, Wesker, Homeostat, TrialLedger, Regenesis, Kami, TriageGeist and the SquishOS
-fleet with its clearinghouse. They are described as systems, and the clearinghouse is cited to its specification.
+fleet with its clearinghouse. They are described as systems, and the clearinghouse is cited to its specification. The
+papers are of different kinds, and the chapter keeps them apart. SC is a complexity measure over programs and a
+mutation policy. SSL is a learning theory over the readings of a text. SW is a theory of which derivations are worth
+keeping, built against code. Each quantity below is stated in the setting of its own paper, with that paper's
+conditions, and the relation between two papers is said only as far as the papers say it.
 
 SC exists in two manuscripts under one title, the March 2026 manuscript and the LintGate manuscript of July 2026, and
 they number some results differently. The chapter follows the July manuscript, and every SC number below is that
@@ -88,9 +92,9 @@ means a theorem checked in Lean. **Stated** means a definition, an axiom or a re
 **Asserted** means a move the source makes and argues and does not prove. **Measured** means a quantity found on data.
 **Conjectured** means a claim the source marks as open. **Designed** means a mechanism the source specifies and has
 not built, **built** means one that runs, and **built and tested** means one that runs under a test suite. Build
-statuses are as of SquishOS commit c8ad1a4c, 2026-12-09, and the build was in progress. Where the build record says
-that a live run was observed, or was not observed, we say that. The account's own readings are introduced by the
-phrase "the account here reads", and a status label means what it says in its source. Figure 1 gives the route.
+statuses are as of 2026-12-09, and the build is in progress. Where the specification's build status says that a live
+run was observed, or was not observed, we say that. The account's own readings are introduced by the phrase "the
+account here reads", and a status label means what it says in its source. Figure 1 gives the route.
 
 ```
  WHAT MUST A REGULATOR KNOW, AND HOW DOES IT KNOW IT KNOWS ENOUGH?
@@ -329,9 +333,8 @@ The information the constraints supply is $\Delta I(S, C) = H(S) - H(S \mid C)$,
 states as a theorem, with a proof by Jensen's inequality, and which is nonnegative with equality only when the
 constraints remove no measure. OBJ states a different quantity for the information a structure carries into a local
 question from outside it, a comparison of two models, $H_0(X) - H(X \mid S)$ (OBJ, §1.5). The account here reads the
-two as the same idea, that what a constraint removes need not be read, and keeps each in its own setting. The COEC
-proof roadmap records a Lean-checked non-negativity of information gain (its Proof 4), under its own definition of
-conditional entropy, and the Foundations statement is kept here as stated.
+two as the same idea, that what a constraint removes need not be read, and keeps each in its own setting, with the
+Foundations statement as stated.
 
 The move that follows is elimination: it is easier to eliminate impossibilities with confidence than to identify
 solutions directly. The answer space is collapsed by progressive elimination and not searched. Its standard case is
@@ -351,18 +354,14 @@ reduction is rapidly slowing or reversing", it triggers adaptive responses:
 $$\text{if } \frac{d^2S}{dt^2} > \theta \text{ then } C_{t+1} = f\!\left(C_t,\, \frac{dS}{dt},\, \frac{d^2S}{dt^2}\right),$$
 where $\theta$ is a threshold specific to the system and $f$ an adaptation function. The responses the thesis lists
 are a reconfiguration of the constraint network, the birth and death of constraints, and a reweighting of their
-precision. The thesis states the axiom as given. It offers no derivation and no measurement in the sections that state
-it, and the Writeup on constraint-oriented emergent computation, which gives a linear model of the same trigger, lists
-the trigger among the hypotheses to validate. A related class, AP-COEC, states that an adaptive-plastic system
-modifies its own constraints: $dC/dt = g(S, C, E)$.
+precision. The thesis states the axiom as given, and it offers no derivation and no measurement in the sections that
+state it. A related class, AP-COEC, states that an adaptive-plastic system modifies its own constraints: $dC/dt = g(S,
+C, E)$.
 
 Here the account reads Axiom 3 developmentally. The threshold is not taken to detect a deviation from equilibrium. It
 is taken to detect the acceleration of deviation: the system responds to its own displacement rate changing, a
-regulator listening to the second derivative and not the first. The Writeup on constraint-oriented emergent
-computation phrases the axiom differently: it states the goal of the response as a return of $d^2S/dt^2$ to zero,
-which it calls cognitive equilibrium, and it describes its linear model of the response as negative feedback, in which
-"increasing disorder triggers constraint strengthening." We state Axiom 3 as the thesis states it and the
-developmental reading as the account's own, and we do not reconcile them.
+regulator listening to the second derivative and not the first. We state Axiom 3 as the thesis states it and the
+developmental reading as the account's own.
 
 Another sense of "second" is kept apart from the one this section uses: the second order of von Foerster (§1.3). The
 sense here is the second derivative of the quantity regulated, which the developmental loop of §4 acts on.
@@ -456,26 +455,27 @@ vanishes when the cost does.
 *Figure 3.* One round of the clearinghouse's loop. The closure uses constraints to remove nodes. The comparison uses
 the carried state to price what remains.
 
-The status is as stated in the introduction, and the build was in progress. The state laws, the three-part price and
-the plan comparison are **built and tested**. The first controller, with its load share, its soft-limit gate and its
-slot reserve, has been removed from the source, once the new controller had passed its acceptance. The Captain's
-headroom is now taken from measured strain against its tolerance, and a sentinel probe reads each node's slowdown
-whatever the source of its load (tasks 12.7 and 12.8, built). The controller's round and its failures are recorded
-(12.9), the round feeds its trace, its policy and its reserve (12.10), and the developmental loop runs live in the
-service once per status round of the acting seat, with the headroom's lower end measured (12.11). The deficit's carry
-across a seat transfer is built (12.15, hash pending), and the live copy check is not observed. The certified band is
-built in `dynamics/bands.py` through `squishos.observe` (13.9), with the forecast horizon and the re-decision cadence
-(13.10), the residual's proxy routing (13.11) and the anchor spacing (13.12). The live controller was observed on the
-real nodes (10.6, hash pending). Before a bounded synthetic load, the workstation's headroom was measured as a strain
-interval. The load took its slowdown to between 1.4 and 40 and its headroom to zero. The deficit rose, and it drained
-to zero within one round of the load's end. Not observed were the stream-only rise of the deficit and the offload by
-the stream-switching law, whose function `switch_verdict` has no caller in the source, and the headroom while an
-admission was held. A seat transfer through the test switch was run twice. The first had a deficit of zero on both
-sides. The second did not carry the deficit, and the task was reopened. The live profiling of the five nodes (10.1)
-was run, and the sweep for the swap knee failed on all five. The later run (10.1b, pending) recorded a knee on the Air
-only. The live observation of the developmental loop, task 10.7, is open, and so is task 12.16, which would have the
-stream-switching law route one-off streams. Wear is read as unknown: for every node but the laptop by the
-specification's own rule, and for the laptop because no matched pair of settled measurements exists to read it from.
+The build statuses are those of the introduction. The state laws, the three-part price and the plan comparison are
+**built and tested**. The first controller, with its load share, its soft-limit gate and its slot reserve, has been
+removed from the source, once the new controller had passed its acceptance. The Captain's headroom is now taken from
+measured strain against its tolerance, and a sentinel probe reads each node's slowdown whatever the source of its
+load. The controller's round and its failures are recorded, the round feeds its trace, its policy and its reserve, and
+the developmental loop runs live in the service once per status round of the acting seat, with the headroom's lower
+end measured. The deficit's carry across a seat transfer is built, and tested with a runner that delivers the files; a
+live check of the copy is not observed. The certified band is built in `dynamics/bands.py` through `squishos.observe`,
+with the forecast horizon and the re-decision cadence, the residual's proxy routing and the anchor spacing. The
+stream-switching law now routes one-off streams, built and tested. A live check on a copy of the clearinghouse's home
+read a synthetic stream of 25 arrivals: a light stream stayed on the Captain, and a heavy one entered the offload and
+continued on it. The live controller was observed on the real nodes before that routing was built. Before a bounded
+synthetic load, the workstation's headroom was measured as a strain interval. The load took its slowdown to between
+1.4 and 40 and its headroom to zero. The deficit rose, and it drained to zero within one round of the load's end. Not
+observed on the real nodes were the stream-only rise of the deficit, the offload by the stream-switching law, and the
+headroom while an admission was held. A seat transfer through the test switch was run twice. The first had a deficit
+of zero on both sides. The second did not carry the deficit, and the carry above was built in response. The live
+profiling of the five nodes was run, and the sweep for the swap knee failed on all five. A later run recorded a knee
+on the Air only. The live observation of the developmental loop is open. Wear is read as unknown: for every node but
+the laptop by the specification's own rule, and for the laptop because no matched pair of settled measurements exists
+to read it from.
 
 ### 2.4 Laws, Not Lookups: Ephemeris and Kami
 
@@ -510,10 +510,10 @@ size, concurrency, residency and regime, held with ranges. Its free residual is 
 predicted remaining work against the worker-reported remaining work at the next round. Such a residual is not a bound
 on error, since distinct trajectories can share an invariant, and the specification keeps Ephemeris's claim for
 Ephemeris's own system and does not make it its own position. A built counterpart of Ephemeris's self-control exists
-in the clearinghouse, without claiming Ephemeris's certificate. The certified band is built (13.9). `forecast_horizon`
-is the longest lead before the first lead whose band width exceeds the margin, and `redecide_after_s` is the horizon
-less the lead reached, never below zero (13.10). The residual's proxy routing uses Ephemeris's bar of 0.2 through
-`observe.proxy_verdict` (13.11).
+in the clearinghouse, without claiming Ephemeris's certificate. The certified band is built. `forecast_horizon` is the
+longest lead before the first lead whose band width exceeds the margin, and `redecide_after_s` is the horizon less the
+lead reached, never below zero. The residual's proxy routing uses Ephemeris's bar of 0.2 through
+`observe.proxy_verdict`.
 
 Kami extends the pattern to the machine itself. Its principle is that wear is physics and not noise: a computer is to
 be modeled as a physical representation of the laws of physics and thermodynamics, as Ephemeris models its system, and
@@ -829,11 +829,11 @@ reliably positive. There is no fixed $\theta$. Where three comparable anchors do
 abstains. The spacing is the shortest that covers the telemetry refresh and the reporting delay and that follows a
 placement change long enough to have affected measured service, with three anchors in one comparable regime. The same
 requirement states a further rule, that the anchors' pairings span two lengths, because a steady drift grows with the
-span and a random wander with its square root, and that rule is built (13.12): `anchor_pairing_code` is
-`pairing_two_lengths` when the span to the third anchor is at least twice the span to the second, and
-`read_acceleration` reads the most recent triple whose pairing is `pairing_two_lengths`, so that a trace of one-length
-pairings abstains. OBJ separates drift from wander by the same arithmetic in its running instance (§1.4). The account
-here notes the correspondence and claims for the specification only what its text says.
+span and a random wander with its square root, and that rule is built: `anchor_pairing_code` is `pairing_two_lengths`
+when the span to the third anchor is at least twice the span to the second, and `read_acceleration` reads the most
+recent triple whose pairing is `pairing_two_lengths`, so that a trace of one-length pairings abstains. OBJ separates
+drift from wander by the same arithmetic in its running instance (§1.4). The account here notes the correspondence and
+claims for the specification only what its text says.
 
 What the loop changes is a finite menu, one causal part at a time: the breakpoints and prices of the reserve cost, a
 default share, the response tolerance, or a relation that the closure uses. A change is a trial, run on new admissions
@@ -855,8 +855,8 @@ interlocks, the exclusions or the no-wake rule follows from the same commitment.
 
 Two second loops exist in the clearinghouse, and we name them apart. One revises the caps on a node's slots from
 measured findings, and writes only those caps. The other revises the policy of §2.3 on the acceleration of the
-deficit. Both are built and tested. The second runs live in the service, once per status round of the acting seat
-(12.11), and the task for its live observation, 10.7, is open.
+deficit. Both are built and tested. The second runs live in the service, once per status round of the acting seat, and
+its live observation on the real nodes is open.
 
 ### 4.4 The Guard, the Join
 
@@ -896,9 +896,9 @@ prediction, and per-slot seconds never confirm a cut, since they fall by constru
 named that. The free residual of §2.4, the predicted remaining work against the worker-reported remaining work at the
 next round, is an independent observation, and a residual recomputed from the same events is only a bookkeeping check.
 The clearinghouse also has a built counterpart of Ephemeris's self-control, the forecast horizon and the re-decision
-cadence taken from the certified band (13.10), which does not claim Ephemeris's certificate. The reserve is never
-lowered by the loop. A trial is judged by observables fixed before it is run. These are built and tested, as every
-rule cited in this section is; the live observation of the controller (10.6) is described in §2.3.
+cadence taken from the certified band, which does not claim Ephemeris's certificate. The reserve is never lowered by
+the loop. A trial is judged by observables fixed before it is run. These are built and tested, as every rule cited in
+this section is; the live observation of the controller is described in §2.3.
 
 The guard fixes what may teach. It leaves open which of the admitted observations are worth learning from, and
 significance answers that.
@@ -1002,11 +1002,11 @@ not close." The paper says not to ship the promotion ledger citing the greedy bo
 What survives, it says, is monotonicity, and submodularity away from bridges. The conjecture it states in place of the
 borrowed bound is a quantitative one: greedy selection of the highest $\kappa$ retains an approximation guarantee that
 degrades with the supermodular degree $d$, the number of bridges, and recovers $1 - 1/e$ when $d = 0$. SW states that
-greedy guarantee as a conjecture. The Lean bound `bridge_curvature_bound` is proved: the core thesis of the GSE
-project records it as proved in Lean, closed on 2026-08-24 and audited on 2026-08-26. SW still lists it as an asserted
-target, which is the older label. The Lean statement, in a file of that name in the folder of SSL's proofs, takes the
-contraction as a hypothesis and has $d$ as a parameter. The supermodular degree $d$, which counts how far a structure
-departs from diminishing returns, is here essentially the number of bridges.
+greedy guarantee as a conjecture. The bound `bridge_curvature_bound` is proved in Lean, closed on 2026-08-24 and
+audited on 2026-08-26. SW still lists it as an asserted target, which is the older label. The Lean statement, in a
+file of that name in the folder of SSL's proofs, takes the contraction as a hypothesis and has $d$ as a parameter. The
+supermodular degree $d$, which counts how far a structure departs from diminishing returns, is here essentially the
+number of bridges.
 
 One more result of Part III follows from the same quantity, and it is the reverse of the loop. SW's Part III, designed
 in July 2026, runs $\sigma$ in reverse: given the accumulated structure, prune it so that what remains is more
@@ -1102,10 +1102,10 @@ causes named. Closure removes whole sets of valid nodes outright. The specificat
 and dynamics. Closure supplies the feasible action set, and the dynamical loop forecasts those actions and chooses
 among them, and a forecast, however good, never reinstates a node the closure removed. The specification does not take
 TrialLedger's guard, on that finding, and defines conflict propagation so that order cannot matter. `close_nodes` and
-`weakest_status` are built and tested, with all 720 orderings of six premises giving one answer, as task 3.5 records.
-The route now puts the role on the job, and the decision line carries, for each removed node, its causes with code,
-kind and evidence, and its role and standing (3.2, built). The remainder of 3.2, each admitted node's status, is under
-a pending commit. At commit c8ad1a4c a search of the source finds no caller of `close_nodes`.
+`weakest_status` are built and tested, with all 720 orderings of six premises giving one answer. The route now puts
+the role on the job, and the decision line carries, for each removed node, its causes with code, kind and evidence,
+and its role and standing, which is built. The remainder, each admitted node's status on the decision line, is not yet
+built. A search of the source finds no caller of `close_nodes`.
 
 The five machines above give a case to count, constructed here and stated at the interpolated level, where strict and
 default premises are closed together. Each premise names one node, so the capability removes two nodes by two
@@ -1195,10 +1195,8 @@ distributed constraint system has a globally consistent solution if and only if 
 of constraints, of its local solutions, together with how they restrict on overlaps. The proof it gives is one
 sentence, that vanishing of the first cohomology is equivalent to the existence of global sections compatible with the
 local constraints. The COEC Thesis words the point more cautiously, as a nonzero first cohomology that "could signal"
-computational deadlocks or conflicts. The COEC proof roadmap records "Proof 9, Sheaf-cohomology gluing," as fully
-proven in Lean by Wayfinder with zero sorry. The status of the global-consistency statement is stated, with proof:
-Theorem 10.2 and its one-sentence proof, which is not machine-checked. The Thesis's "could signal" and the roadmap's
-Lean proof are context. The Lean proof is of a different statement, the gluing lemma.
+computational deadlocks or conflicts. The status of the global-consistency statement is stated, with proof: Theorem
+10.2 and its one-sentence proof, which is not machine-checked. The Thesis's "could signal" is context.
 
 OBJ states the operator in its own terms, and it does not use the word. A committee of readings decides by
 concurrence: a candidate is taken where the readings that can speak, each read apart, concur, and it stays for the
@@ -1338,9 +1336,9 @@ unknown is one gap among answers that can all be trusted." A regulator that abst
 the second channel.
 
 Determinism does not buy correctness. Deterministic errors are invisible to the coherence layer, so the infrastructure
-is tested as a compiler is tested and not as a model is. An audit of one system found three signal bugs in 8,100 lines
-that still produced no losses in 628 games. A tool may also measure correctly and still cause a false belief in the
-reader of its output. The map from an epistemic state to the sign a tool emits should therefore be injective: two
+is tested as a compiler is tested and not as a model is. A system can pass every check it is given while carrying
+signal errors that its own outcomes never show. A tool may also measure correctly and still cause a false belief in
+the reader of its output. The map from an epistemic state to the sign a tool emits should therefore be injective: two
 states whose remedies differ must not share a sign. The exit codes of §3.6 are an example, in the distinction between
 a measured gap and a measurement that cannot be trusted. The account holds the same standard for its own claims, which
 is the reason this chapter carries a status on each.
@@ -1472,20 +1470,21 @@ where the evidence will come from, and what the regulator must not accept as evi
 The status of the whole is as the sources give it. SC is proved for finite domains with faithful oracles. SSL's
 apparatus is partly proved, partly measured and partly asserted, and its homology with SC is argued. Significance
 weighting is built and measured per read, and its corpus layer is designed and conjectured. The clearinghouse's
-dynamics, closure and loops are built and tested. The live controller was observed on the real nodes (10.6, hash
-pending), with the offload by the stream-switching law not observed and the carry of the deficit across a seat
-transfer failing in the second live transfer. Ephemeris's results are measured on the three-body problem alone. The
-link between specification complexity and the regulator is this chapter's thesis, stated under the conditions of §3.4.
-Four statements are open in the sources. One is that $\sigma$ is robust across policies. Another is that it is a
-formal measure of the gap between statistical and exact learning. A third is that the bounded-bridge guarantee holds.
-The last is that the transport of $\sigma$ from programs to a regulator's decisions preserves what SC proves. What the
-account claims within those limits is a route. A regulator that is a model, pinned and with its survivors named, that
-learns only from what is independent of itself, and that is made of decisions each of which can be read, can be built
-from classical parts and observed from outside. Table 1 maps each principle of the chapter to the part of the question
-it serves, to where the chapter states it and puts it to work, and to its status in its source. The Operation column
-reads: what a regulator knows, the first part of the question; knowing enough, the second; learning without
-self-deception, the third. Concluding is the part of the third that coherence answers, since a regulator that learns
-must also say what may be concluded from what it learned.
+dynamics, closure and loops are built and tested. The live controller was observed on the real nodes before the
+stream-switching law routed one-off streams, so the offload by that law has been checked only on a copy of the
+controller's home, with a synthetic stream. The carry of the deficit across a seat transfer failed in the second live
+transfer and was built in response, and its live check is not observed. Ephemeris's results are measured on the
+three-body problem alone. The link between specification complexity and the regulator is this chapter's thesis, stated
+under the conditions of §3.4. Four statements are open in the sources. One is that $\sigma$ is robust across policies.
+Another is that it is a formal measure of the gap between statistical and exact learning. A third is that the
+bounded-bridge guarantee holds. The last is that the transport of $\sigma$ from programs to a regulator's decisions
+preserves what SC proves. What the account claims within those limits is a route. A regulator that is a model, pinned
+and with its survivors named, that learns only from what is independent of itself, and that is made of decisions each
+of which can be read, can be built from classical parts and observed from outside. Table 1 maps each principle of the
+chapter to the part of the question it serves, to where the chapter states it and puts it to work, and to its status
+in its source. The Operation column reads: what a regulator knows, the first part of the question; knowing enough, the
+second; learning without self-deception, the third. Concluding is the part of the third that coherence answers, since
+a regulator that learns must also say what may be concluded from what it learned.
 
 | Principle | Operation | Stated in | At work in | Status |
 |---|---|---|---|---|
@@ -1494,9 +1493,9 @@ must also say what may be concluded from what it learned.
 | A good regulator must be a model of its system; it says nothing of how the model is pinned | What a regulator knows | §1.2 | §3.5, §8.3 | Standard (Conant and Ashby, 1970) |
 | Second order: the observer is inside what it describes; here, the system observing and regulating its own regulation, joined by the guard | Learning without self-deception | §1.3, §4 | §4.2 to §4.4 | Field (von Foerster, 2003); the chapter's definition |
 | Constraint is generative; computation is a trajectory of a constrained substrate; elimination is the universal move | What a regulator knows | §2.1 | §2.3, §6.1 | COEC definitions and axioms **stated**; elimination as the universal move **asserted** |
-| Regulation is developmental: acceleration of deviation, not only deviation, changes the structure | Learning without self-deception | §2.2 | §4.3 | Axiom 3 **stated**; developmental reading the chapter's own, after Ashby's ultrastability; loop **built and tested** and run live in the service (12.11); its live observation, task 10.7, open |
-| The clearinghouse: a reflected integral of the reserve deficit, a three-part finite price, plans compared over a range of scenarios, a declared fallback | What a regulator knows | §2.3 | §4.3, §8.3 | Shape from the requirements of §2.3; equations as the clearinghouse's specification states them; **built and tested**; live controller observed on the real nodes (10.6, hash pending), the offload by the stream-switching law not observed |
-| Laws wired in, a thin learned part, a free residual, re-anchoring; wear as a slow state | Knowing enough | §2.4 | §4.4, §8.3 | Ephemeris **measured**, three-body problem only; clearinghouse residual **built and tested**; certified band **built** (13.9 to 13.11); wear **designed** |
+| Regulation is developmental: acceleration of deviation, not only deviation, changes the structure | Learning without self-deception | §2.2 | §4.3 | Axiom 3 **stated**; developmental reading the chapter's own, after Ashby's ultrastability; loop **built and tested** and run live in the service; its live observation on the real nodes open |
+| The clearinghouse: a reflected integral of the reserve deficit, a three-part finite price, plans compared over a range of scenarios, a declared fallback | What a regulator knows | §2.3 | §4.3, §8.3 | Shape from the requirements of §2.3; equations as the clearinghouse's specification states them; **built and tested**; live controller observed on the real nodes; the stream-switching law **built and tested**, checked live only on a copy of the controller's home |
+| Laws wired in, a thin learned part, a free residual, re-anchoring; wear as a slow state | Knowing enough | §2.4 | §4.4, §8.3 | Ephemeris **measured**, three-body problem only; clearinghouse residual **built and tested**; certified band **built**; wear **designed** |
 | $\sigma(P, \mu)$, the fewest tests that kill every non-equivalent mutant, and its survivors | Knowing enough | §3.1 | §3.4, §8.3 | Definition; properties **proved** for finite domains with faithful oracles; robustness across policies **open** |
 | Five-field identification, bulk and tail, and greedy decay | Knowing enough | §3.3 | §3.5, §4.1 | **Proved**, with the set-cover factor; reading as statistical then exact an **interpretation**; reduction to exact learning **conjectured** |
 | $\sigma$ of a regulator's decision functions measures how far its model is pinned and names what it does not know | Knowing enough | §3.4, §3.5 | §8.3 | This chapter's thesis; Detective's discipline **built** |
@@ -1508,7 +1507,7 @@ must also say what may be concluded from what it learned.
 | Coherence: typed closure to a fixed point, a named conflict, a weakest standing | Concluding | §6.1 | §2.3, §8.3 | TrialLedger **built**, order-independence stated with its reason and tested over a declared set of orders; clearinghouse closure **built and tested** |
 | Two-sign elimination to a certified nothing; the meter | Concluding | §6.2 | §2.3 | Homeostat **built**; the regret core **proved**; the meter not weighted by significance |
 | Convergence of readings and of trajectories, and the ablation that tests them | Concluding | §6.3 | §4.3 | TriageGeist **built** and **measured**, its phase features removed; trajectory patterns **stated** |
-| Global consistency of local constraints, $H^1 = 0$ | Concluding | §6.4 | §6.1 | **Stated, with proof**: Theorem 10.2 of the COEC foundations and its one-sentence proof, not machine-checked; the Thesis's "could signal" and the Lean gluing lemma are context, a different statement |
+| Global consistency of local constraints, $H^1 = 0$ | Concluding | §6.4 | §6.1 | **Stated, with proof**: Theorem 10.2 of the COEC foundations and its one-sentence proof, not machine-checked; the Thesis's "could signal" is context |
 | The check sits outside the generator; the guard is engine-neutral; a bounded model is a seat | All three | §7.2 | §4.4, §8.3 | The account's position, **stated**; two bake-off measurements, each single |
 | A decision is a pinned pure function returning a named code; every decision leaves a record; an abstention is a marked unknown | All three | §7.3 | §2.3, §8.3 | **Built and tested**; Detective pinning required by the invariant, one function certified so far; the erasure-channel capacities are standard |
 | Information is a constraint on possible states; the completeness map counts what a question still needs | All three | §8.2 | §8.3 | Identity under OBJ's conditions; the corpus split of SW **conjectured** |
