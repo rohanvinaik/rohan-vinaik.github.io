@@ -8,10 +8,12 @@ one lawful reading, each complete within the frame that fixes it. The person who
 of them, a set of readings, and a set of readings supports statements that one reading does not: what both share, what
 both lack, and where they contradict, which is itself information about what the person likes.
 
-This chapter explains how those statements are specified exactly. Specification Complexity counts the constraints that
-distinguish one interpretation from every other lawful one, and gives the dynamics by which a specification settles
-from a bulk that structure resolves to a tail that must be told. Semantic Specification Learning carries the count
-from programs to meanings, and gives surprise as the signal of a degree of freedom resolved or opened. Significance
+This chapter explains how those statements are specified exactly. Specification Complexity is a complexity measure for
+programs: it counts the tests that distinguish a program from every other lawful variant of it, and it gives the
+dynamics by which that count settles, from a bulk in which one test kills many variants to a tail in which each needs a
+test of its own. Semantic Specification Learning is a learning theory of meaning. It counts the context constraints
+that fix one reading of a text among its lawful readings, gives surprise as the signal of a degree of freedom resolved
+or opened, and gives an equation for how a domain is learned, with a bulk and a tail of its own. Significance
 weighting says which derivations are worth keeping and how a rule survives an exception. Regenesis, a port of
 Winston's Genesis, is the machinery that reads stories and, across them, learns. Each principle is stated with the
 conditions that make it exact and with the status its paper gives it: proved in Lean, asserted, measured, conjectured,
@@ -52,6 +54,18 @@ Resolution: Specification Complexity in Conceptual Space* (SSL), its companions 
 Semantic Teaching to Reusable Lexical Rules* (SSL-L), and *Significance-Weighting* (SW), together with the Regenesis
 code and documentation (§10), the documentation of Detective, and the code and architecture document of Homeostat (§7). *What an \<Object> Is* (OBJ) supplies the account of information, structure and meaning
 that this chapter assumes. We state it again where it is used.
+
+The papers are of two kinds, and the chapter keeps them apart. SC is a complexity metric, defined over programs and a
+mutation policy. SSL is a learning theory, defined over the readings of a text and the dynamics of learning them. SSL
+takes its vocabulary from SC by a transport that it argues and does not re-prove (§6). Each quantity below is stated in
+the setting of its own paper, with that paper's conditions, and the relation between two papers is said only as far as
+the papers say it. SC exists in two manuscripts under one title, the March 2026 manuscript and the LintGate manuscript of
+July 2026, and they number the dynamics results differently. In the March manuscript Theorem 3.10 is the free-energy
+bound, for the quantity $F_i = -\log_2(|S_i|/n)$, and Theorem 3.11 is redundancy. In the July manuscript Definition 3.10
+is the free energy $F_i = H_i + \sigma\, r_i$, Theorem 3.11 is its bound and Theorem 3.12 is redundancy. The chapter
+follows the July manuscript, and every SC theorem number below is that manuscript's. SW and the SSL documents cite SC by
+the March numbers or by the labels of SC's Lean development (T5.17, T6.8, T3.2); where the chapter reports what they
+cite, it gives their citation and says so.
 
 We state each principle with the conditions that make it exact, and give it the label its source gives it. **Proved**
 means a theorem checked in Lean. **Asserted** means a move the source makes and argues, and does not prove.
@@ -212,22 +226,26 @@ reader's frame, while each interpretation is derived by the same rules (SSL-CF, 
 theory has no native notion of two contradictory targets that are both correct (SSL, §5.5), so a learner of meanings
 must be able to hold a set of targets and not only one.
 
-SSL borrows the structure of plural resolution from Specification Complexity. A program's lawful variants fall into
-regimes set by the symmetry of the mutation operator (SC, §4.1, Theorem 4.1, proved for programs), and SSL reads a
-text's admissible resolutions as its lawful symmetry-breakings (SSL, §2.1). That the translation from programs to
-meanings preserves the theorems is **asserted**: SSL says that the homology is argued, and not re-proved in conceptual
-space (SSL, §9.1). What the transported statement adds is a reason that plurality is lawful: plurality is regime
+SSL borrows the structure of plural resolution from Specification Complexity. In SC, a program's lawful variants fall
+into regimes set by the symmetry of the mutation operator (SC, §4.1, Theorem 4.1, proved for programs). SSL reads a
+text's admissible zero-entropy resolutions as the lawful symmetry-breakings of its conceptual space, indexed by the
+invariance group of the constraint frame (SSL, §2.4 and §5.4). That the translation from programs to meanings
+preserves the theorems is **asserted**: SSL says that the homology is argued, and not re-proved in conceptual space
+(SSL, §9.1). What the transported statement adds is a reason that plurality is lawful: plurality is regime
 multiplicity and not subjectivity, a countable set of degrees of freedom, each resolvable to zero entropy within its
 own frame (SSL, §2.4).
 
-Frames combine by a cost law that SSL carries over from SC. Sub-frames that are entangled cost a product of their
-sizes in constraints, $\Theta(\prod_i n_i)$, and sub-frames that are independent cost a sum, $\Theta(\sum_i n_i)$
-(SSL, §2.4). For programs this is the composition gap: $\sigma(A \circ B, \mu) \le \sigma(A,\mu) + \sigma(B,\mu) +
-\gamma(A,B)$, with $\gamma = 0$ when $A$ and $B$ are specification-independent (SC, §3.9, Theorem 3.16, proved). SSL
-names the additive case after a claim of Winston's, which it calls H3: that truth is the integration of orthogonal
-wrongs, and not the selection of one right. Where the epic reading and the tragic reading of *Beowulf* are independent
-in this sense, they are orthogonal partials of this kind. Neither is the whole, and what they say together is more
-than either.
+SSL also states a cost law for frames. Sub-frames that are entangled cost a product of their sizes in constraints,
+$\Theta(\prod_i n_i)$, and sub-frames that are independent cost a sum, $\Theta(\sum_i n_i)$ (SSL, §2.4); the table of
+SSL's §6.1 lists the pair in the column headed "Specification Complexity (proved prior)". SC states two things of its
+own on the same theme. For programs it proves the composition gap, an upper bound:
+$\sigma(A \circ B, \mu) \le \sigma(A,\mu) + \sigma(B,\mu) + \gamma(A,B)$, with $\gamma = 0$ when $A$ and $B$ are
+specification-independent (SC, §3.9, Theorem 3.16, proved). And in §6.2 it gives as a prediction for the tool, not as a
+theorem, that extracting two independent concerns from a function with $\sigma = k_1 \cdot k_2$ lowers the effort from
+$O(k_1 k_2 \ln n)$ to $O((k_1 + k_2)\ln n)$. SSL names the additive case after a claim of Winston's, which it calls H3: that truth is the integration of
+orthogonal wrongs, and not the selection of one right. Where the epic reading and the tragic reading of *Beowulf* are
+independent in this sense, they are orthogonal partials of this kind. Neither is the whole, and what they say together
+is more than either.
 
 A text, then, is a set of readings, each correct in its frame. A frame has to be chosen, and the choice must not be
 allowed to remove the others, a condition we meet in §6. What can be said about someone who loves two such texts is
@@ -334,8 +352,8 @@ either value of the dimension, and supports the strong hypothesis that the taste
 is the size of what it excludes. A reader who treats a contradiction as the absence of an answer has thrown away the
 statement.
 
-The dog and Detective make one move, and specification complexity is the measure of it. A test that kills a mutant is a
-labeled example that distinguishes a target from one lawful alternative (SC, §2.4). A pair of liked stories that differ
+The dog and Detective make one move, and this account measures it as SC measures it for programs. A test that kills a
+mutant is a labeled example that distinguishes a target from one lawful alternative (SC, §2.4). A pair of liked stories that differ
 on a dimension is a labeled example of the same kind. It distinguishes the true taste from the rival that says the
 dimension matters, and a set of such pairs, chosen so that every rival is distinguished from the true one, is a
 specification of the taste. The question the whole chapter asks then takes its exact form: what does it take to learn
@@ -412,7 +430,7 @@ Some of its properties are the ones a complexity measure should have. A suite wi
 mutant always suffices, so $\sigma(P, \mu) \le |\mathrm{Mut}_\mu^{\neq}(P)|$ on finite domains with decidable equality
 (SC, Theorem 2.2). If two programs are equivalent and a map between their mutants preserves equivalence, the
 complexity of one is bounded by the complexity of the other, so $\sigma$ is a property of the computation up to the
-structure of $\mu$, and is not invariant under arbitrary rewrites (Theorem 2.3). It is independent of Kolmogorov
+structure of $\mu$, and is not invariant under arbitrary rewrites (Theorem 2.3; SC, §4.5). It is independent of Kolmogorov
 complexity. There are programs with $K(P) = O(\log n)$ and $\sigma(P, \mu) = \Omega(2^n/n)$, as a pseudorandom
 function is short and expensive to tell from its mutants. There are also programs with $K(P) = \Omega(2^n)$ and
 $\sigma(P, \mu) \le 1$, as a long lookup table with one distinguishing input is long and takes a single test (Theorem
@@ -443,7 +461,7 @@ that preserves cardinality. Four more fields name quantities that equal it, and 
 | Coding theory | The local testability parameter, with programs as codewords and mutations as errors | 4.5 | Goldreich and Sudan (2006) |
 | Complexity theory | Membership in SpecP, the programs with $\sigma$ polynomial in the domain's size | 4.6 | SC |
 
-*Table 1.* The Five-Field Identification. Each field defines a natural parameter, and each counts the same combinatorial object: a minimum set of constraints that pins down a function's identity in a space of alternatives. The identifications are exact for finite-domain programs with faithful oracles, with the exact-learning edge holding up to the set-cover logarithmic factor, and SpecP is a membership class that SC relates to P/poly in Regime A. At least three of the edges between the fields had precedents in the literature.
+*Table 1.* The Five-Field Identification. Each field defines a natural parameter, and each counts the same combinatorial object: a minimum set of constraints that pins down a function's identity in a space of alternatives. The identifications are exact for finite-domain programs with faithful oracles, with the exact-learning edge holding up to the set-cover logarithmic factor, and SpecP is a membership class that SC relates to P/poly in Regime A. At least three of the edges between the fields had precedents in the literature. SC's abstract and introduction list the five with the certificate size for semantic uniqueness in the place of exact-learning query complexity, and SSL's framing document, skeleton and benchmark repeat that list; the table follows the theorems of SC's §4.
 
 SC states that a theorem about one of the five carries to the others along these identifications, for the settings
 above. A bound proved for teaching sets is then a bound on the queries an exact learner must make, up to the set-cover
@@ -461,10 +479,10 @@ framework (SC, §2.3). What the paper does prove is that the regime a policy put
 The **mutation symmetry group** $G_\mu$ is the group of permutations of the input domain $D$ that commute with the
 mutation operator. If $G_\mu$ is large, with $|G_\mu| \ge |D|!/\mathrm{poly}(|D|)$, then $\sigma(P, \mu) =
 O(\mathrm{poly}(|D|))$ for every $P$, and the system is in Regime A. If it is small, with $|G_\mu| \le
-\mathrm{poly}(|D|)$, then some programs in Regime B have $\sigma(P, \mu) = \Omega(2^{|D|}/|D|)$ (Theorem 4.1). SC
-writes the exponent with $|D|$. Since testing every input of a finite domain once kills every mutant, we read the
-exponent as the number of input bits $n$, as in Theorem 2.6. Two systems with the same number of mutants can have
-opposite regimes, one that swaps gates inside a circuit and one that flips single input bits. What decides is neither
+\mathrm{poly}(|D|)$, then some programs in Regime B have $\sigma(P, \mu) = \Omega(2^{|D|}/|D|)$ (Theorem 4.1). We
+state it as SC writes it, with $|D|$ in the exponent. SC's Theorem 2.6, for Boolean functions of $n$ inputs, is written
+$\Omega(2^n/n)$. Two systems with the same number of mutants can have opposite regimes, one that swaps gates inside a circuit and one
+that flips single input bits. What decides is neither
 the number of mutants nor the size of the program. It is the symmetry of the operator, which turns a local observation
 into a global constraint when it is large and leaves each observation local when it is small.
 
@@ -474,10 +492,11 @@ domains, faithful oracles, and a fixed policy. Three statements are not proved a
 robust across policies is open. That $\sigma$ is a formal measure of the gap between statistical and exact learning,
 in the sense of a reduction to the exact-learning framework of György and colleagues (2025), is a conjecture the paper
 regards as promising and does not claim to have established. And the relation of SpecP to the standard complexity
-classes in Regime B is open. What the reading offers, with those limits, is this. A program with $\sigma = 1$ is
-identified exactly by a single example, and learning it statistically and exactly come to the same thing. A program
-with $\sigma = k$ may be easy to identify approximately and takes $k$ constraints to identify exactly. The number
-$\sigma$ is the distance between those two.
+classes in Regime B is open. What the reading offers, with those limits, is this, in SC's words (§4.3). A program with
+$\sigma = 1$ is identified exactly by a single example, and the statistical and the exact learning tasks coincide. A
+program with $\sigma = k$ may be easy to identify approximately and takes $k$ constraints to identify exactly, and
+$\sigma$ is "the quantitative distance between approximately knowing what a program does and knowing exactly." The
+paper says in the same section that the formal reduction that would make this a measure of the gap is a conjecture.
 
 Return to the man who loves *Beowulf*. Take his taste as the program. The tastes that tell stories apart as lawfully
 as his does are its mutants, and a liked story that separates his from a rival is a test. The ternary statement of §3
@@ -504,33 +523,40 @@ At any step there is a test that kills at least a $1/\sigma$ share of what remai
 size $\sigma$, its $\sigma$ tests together kill every survivor, so by pigeonhole one of them kills at least
 $|S_i|/\sigma$, and greedy does at least as well (SC, Theorem 3.1). Each step then removes at least a $1/\sigma$ share
 of what is left, and the survivors decay geometrically:
-$$|S_i| \;\le\; |S_0|\Big(1 - \frac{1}{\sigma(P,\mu)}\Big)^{i} \;\le\; |S_0|\,e^{-i/\sigma},$$
-so that the survivors are gone once $|S_0|e^{-i/\sigma} < 1$, after about $\sigma \ln |S_0|$ steps and the one that
-integrality adds (Theorem 3.2). The rate $1/\sigma$ is the characteristic timescale of specification: a program of low
-$\sigma$ settles fast. Greedy uses at most $\sigma \cdot H(|S_0|)$ tests, with $H$ here the harmonic number, within an
+$$|S_i| \;\le\; |S_0|\Big(1 - \frac{1}{\sigma(P,\mu)}\Big)^{i},$$
+and the theorem states that all mutants are killed after at most $\sigma \ln |S_0|$ steps (Theorem 3.2). Its proof uses
+$(1 - 1/\sigma)^i \le e^{-i/\sigma}$ and the condition $|S_0|e^{-i/\sigma} < 1$, which, survivor counts being integers,
+leaves none. The rate $1/\sigma$ is the characteristic timescale of specification: a program of low $\sigma$ settles
+fast. Greedy uses at most $\sigma \cdot H(|S_0|)$ tests, with $H$ here the harmonic number, within an
 $O(\ln n)$ factor of the best possible (Theorem 3.3).
 
 The same dynamics has an information reading. Write $H_i = \log_2 |S_i|$ for the **specification entropy** at step
-$i$, the uncertainty that remains about the program's identity among its mutants. It never rises along a trajectory,
-and for the greedy one it starts at $\log_2 n$ and ends at 0, taking the entropy of the empty survivor set as 0
-(Theorem 3.7). For $\sigma \ge 2$, each greedy test carries at least $\log_2\big(\sigma/(\sigma-1)\big)$ bits of
-specification information, and the whole specification takes exactly $\log_2 n$ bits, where $n$ is the number of
-non-equivalent mutants (Theorem 3.8); the total is a telescoping sum, $\sum_i \log_2(|S_i|/|S_{i+1}|) =
-\log_2(|S_0|/|S_n|)$. Add the cost of the tests still to come and the entropy becomes a free energy, $F_i = H_i +
-\sigma\, r_i$, with $r_i$ the number of tests remaining (Definition 3.10), and greedy lowers it at every step by at
-least the minimum above, $F_{i+1} \le F_i - \log_2\big(\sigma/(\sigma-1)\big)$ (Theorem 3.11). SC reads this as
-variational inference: the algorithm minimizes a functional over the space of suites.
+$i$, as SC defines it: the uncertainty that remains about the program's identity among its mutants, where $S_i$ holds
+the surviving non-equivalent mutants and the program itself is not among them. It never rises along a trajectory, and
+SC writes that for the greedy one $H_0 = \log_2 n$ and $H_n = 0$ (Theorem 3.7). Each greedy test carries at least
+$\log_2\big(\sigma/(\sigma-1)\big)$ bits of specification information, and the whole specification takes exactly
+$\log_2 n$ bits, where $n$ is the number of non-equivalent mutants (Theorem 3.8). SC's argument for the total is a
+telescoping sum, which it writes as $\sum_i \log_2(|S_i|/|S_{i+1}|) = \log_2(|S_0|/|S_n|) = \log_2 n$. Add the cost of
+the tests still to come and the entropy becomes a free energy, $F_i = H_i + \sigma\, r_i$, with $r_i$ the number of
+tests remaining (Definition 3.10), and greedy lowers it at every step by at least the minimum above, $F_{i+1} \le F_i -
+\log_2\big(\sigma/(\sigma-1)\big)$ (Theorem 3.11). SC reads this as variational inference: the algorithm minimizes a
+functional over the space of suites.
 
 The dynamics changes character partway through. There is a critical step $i^*$ before which every test kills at least
 two survivors, $\Delta K_i \ge 2$ for $i < i^*$, and $i^* \le |S_0| - \sigma$ whenever $|S_0| \ge 2\sigma$ (Theorem
 3.4). Before $i^*$ mutants die in correlated clusters, since one test kills several that fail together. After $i^*$
 each survivor needs a test of its own. The first phase is efficient and the second is expensive, and the step between
-them is a transition set by the structure of the survivors and not by the choice of testing strategy. At the
-transition the survivors divide into an easy part, in which tests still kill two or more survivors at once, and a hard
-part, in which every test kills at most one, and no test crosses between them (Theorem 3.15). Along the way the
+them is a transition set by the structure of the survivors and not by the choice of testing strategy. Along the way the
 largest disagreement probability among the survivors falls and the smallest rises, so what remains grows uniformly
-harder (Theorem 3.13), and the system passes from Regime A to Regime B at a well-defined step (Theorem 3.14). Random
-testing tracks greedy in Regime A, within a polynomial, and falls exponentially behind it in Regime B (Theorem 3.9).
+harder (Theorem 3.13). SC then names a transition point $i_{AB}$, before which the system operates in Regime A and from
+which it operates in Regime B (Theorem 3.14), and at it the survivors divide into an easy part, in which a test still
+kills two or more survivors at once, and a hard part, in which every test kills at most one, and no test crosses
+between them (Theorem 3.15). SC says that Theorems 3.14 and 3.15 establish that the phase transition of Theorem 3.4 is a
+structural transition and not only a change of rate; it does not state that $i^*$ and $i_{AB}$ are the same step.
+Theorem 3.9 bounds greedy by $\sigma \cdot H(|S_0|)$ tests, and random testing from below by $\lceil 1/(2\delta_{\min})
+\rceil$ with probability at least $3/4$, where $\delta_{\min}$ is the least disagreement probability among the
+non-equivalent mutants. SC's text adds that in Regime A random testing is polynomially competitive with greedy, and
+that in Regime B $\delta_{\min}$ can be exponentially small.
 
 SC reads the transition through exact learning (§4.3). In the bulk phase each test eliminates correlated mutants, so
 it is performing statistical learning: one observation constrains many alternatives at once. In the tail phase the
@@ -555,9 +581,10 @@ categories lowers $\sigma$ for each component. Independently testable components
 complexity adds and does not multiply.
 
 A test that adds nothing can be named. A test is **redundant** exactly when its information gain is zero, that is,
-when it kills no survivor that the suite did not already kill. Greedy never selects one, so its redundancy ratio is 0.
-And once SC = 1 is reached every further test is redundant: the program's behavioral identity has been determined, and
-further observations add nothing (SC, Theorem 3.12). We use this in §9.
+when it kills no survivor that the suite did not already kill. Greedy never selects one, so its redundancy ratio is 0,
+and for a trajectory that reaches full specification the ratio converges to 1 as tests are appended (SC, Theorem 3.12).
+The paper's comment on the second statement is that once SC = 1 is reached every further test is redundant: the
+program's behavioral identity has been determined, and further observations add nothing. We use this in §9.
 
 Specifications compose. For programs $A$ and $B$, the complexity of the composition satisfies
 $$\sigma(A \circ B, \mu) \;\le\; \sigma(A, \mu) + \sigma(B, \mu) + \gamma(A, B), \qquad \gamma(A,B) \ge 0,$$
@@ -628,10 +655,20 @@ With the neighborhood fixed, the **semantic teaching dimension** of a reading $m
 context constraints that leaves exactly $m$ among the candidates,
 $$\sigma_{\mathrm{sem}}(m) = \min\,\{\,|S| : \text{the readings consistent with } S \text{ are exactly } \{m\}\,\},$$
 and that of a text is the worst case over its readings, $\sigma_{\mathrm{sem}}(T) = \max_{m \in N(T)}
-\sigma_{\mathrm{sem}}(m)$ (SSL, §2.2). It is the transported $\sigma$, and like $\sigma$ it is a Blum measure over a
-sequence of constraints, a computable count of resources, in contrast to Kolmogorov complexity, which is a
-non-computable property of an output. On the tokens of a word-sense benchmark, the computed value equals the exact
-minimum teaching set over the feature space the engine exposes (SSL-B, Part 6.2). That equality is **measured** and is
+\sigma_{\mathrm{sem}}(m)$ (SSL, §2.2). SSL presents it as the port of $\sigma$ under the homology of Table 2, and the
+statement that it is one quantity with $\sigma$ rests on that homology, which is **asserted**. The two are defined over
+different objects. SC's $\sigma(P, \mu)$ is the size of the smallest suite that kills every non-equivalent mutant of one
+program under one policy. $\sigma_{\mathrm{sem}}(m)$ is the size of the smallest set of context constraints that leaves
+one reading of a text among its enumerated candidates, and $\sigma_{\mathrm{sem}}(T)$ takes the worst case over the
+readings. Their entropies also differ in what they count. SC's $H_i$ counts the surviving non-equivalent mutants, and
+the program is not among them. SSL's $H(N)$ counts the surviving candidate readings, the intended reading among them,
+and is 0 when one survives. SSL-B measures $\log_2(1 + |\text{surviving readings}|)$, a form that includes the target. ESL,
+which works over programs, writes $\log_2|\{f\} \cup \text{survivors}|$ (ESL, §2.3), which also includes it. SSL, §6.4, calls $\sigma$ a Blum
+measure over a sequence of constraints, a computable count of resources, in contrast to Kolmogorov complexity, which is
+a non-computable property of an output, and calls $\sigma_{\mathrm{sem}}$ its computable, resource-counting cousin;
+SSL-B (Part 3) calls $\sigma_{\mathrm{sem}}$ a Blum-axiomatic quantity. That $\sigma$ satisfies Blum's axioms is SC's
+Theorem 2.5, for programs over finite domains. On the tokens of a word-sense benchmark, the computed value equals the exact minimum
+teaching set over the feature space the engine exposes (SSL-B, Part 6.2). That equality is **measured** and is
 bounded to that space, and the benchmark says that the representational question, whether the space is the right one,
 is not settled by it.
 
@@ -651,7 +688,7 @@ What a reader learns along the way is where the naive reading and the contextual
 divergence **surprise**, and gives it three forms, each from a mature tradition (SSL, §3). In the Bayesian form it is
 the divergence of the context-constrained belief from the naive one over $N(T)$,
 $$S_{\mathrm{sem}} = D_{\mathrm{KL}}\big(P_{\text{context}}\,\|\,P_{\text{naive}}\big),$$
-large exactly when the evidence forces a revision of belief (Itti and Baldi). In Lindley's form it is the information
+as the skeleton writes it, large exactly when the evidence forces a revision of belief (Itti and Baldi). In Lindley's form it is the information
 of the reading actually realized, $H(\pi_{\text{naive}}) - H(\pi_{\text{context}} \mid r)$. In the code-length form it
 is the saving, $\Delta L = L_{\text{naive}}(x) - L_H(x \mid H) = \log_2\big[p_H(x)/p_{\text{naive}}(x)\big]$, the
 pointwise mutual information between reading and frame. The skeleton first said that the three coincide under
@@ -662,9 +699,11 @@ posterior from the prior. The outcome-specific forms are the values that average
 neighbor that is also machine-checked. The discrete test of whether a degree of freedom is resolved and the continuous
 measure of surprise are two readings of one Fisher information matrix, the matrix that says how sharply the data pin
 down each parameter (`kl_eq_fisher_quadform`, `resolve_iff_surprise`). What remains open is the semantic transfer of
-that parametric metric (SSL, §9.1). (The direction of the divergence is written in the skeleton as above. The framing
-document describes the same measure as running from the naive prior to the framed posterior, and we follow the
-skeleton.) Surprise is not a mood. It is the realized information of a degree of freedom that was resolved or opened.
+that parametric metric (SSL, §9.1). (The documents of SSL give the direction of the divergence in different forms. The
+skeleton, in §3.2 and Appendix A, and the benchmark, in Part 0.5, write it as above, with the context-constrained
+distribution in the first place. The Lean theorem averages, over contexts, the divergence of each context's posterior from
+the prior. The framing document says in words that the divergence is "from the naive prior to the framed posterior" and
+that the direction is pinned, and does not write the order.) Surprise is not a mood. It is the realized information of a degree of freedom that was resolved or opened.
 
 **Learning** is the persisted shape of surprise. One surprise on one sub-reading is a shock. When the same shape of
 divergence recurs across sub-readings, a rule can be induced that predicts it, and the rule changes what is surprising
@@ -699,9 +738,12 @@ $\kappa$, hubs first, is $(1 - 1/e)$-optimal for a fixed number of taught facts 
 The three facts are **proved** in Lean (`coverage_submodular`, `marginal_antitone`, `greedy_coverage_bound`), for
 coverage over a fixed structure.
 
-The equation predicts two regimes of $C(H)$, taken from the dynamics of §5 and ported to meaning. In the **bulk**,
-readings are correlated, one fact collapses a cluster, and the amplification is proportional to what remains, $C(H) =
-\lambda H$, which gives
+SSL predicts two regimes of $C(H)$. It says that it inherits them from the homology with SC, from SC's greedy
+convergence (Theorem 3.2) and from SC's bulk-to-tail transition (SSL, §2.5), and that the transition law is now proved
+natively for readings, as the two Lean statements below. The words bulk and tail are SSL's own here: they name the
+regimes of the amplification $C(H)$, where SC's name the steps before and after $i^*$ in which a test kills two or more
+survivors. In the **bulk**, readings are correlated, one fact collapses a cluster, and the amplification is proportional
+to what remains, $C(H) = \lambda H$, which gives
 $$H(t) = \Big(H_0 + \frac{N}{\lambda}\Big)e^{-\lambda t} - \frac{N}{\lambda},$$
 an exponential descent, with each fact buying more than itself. In the **tail**, readings are independent, nothing
 propagates, $C(H) \to 0$, and $dH/dt = -N$: linear, and limited as PAC learning is, since each remaining bit must be
@@ -728,7 +770,9 @@ and $\kappa$ is what it settles beyond itself.
 
 Some of this is proved. That the bulk is bounded, $2H^* \le M$ for $M$ reachable readings, and that what remains
 decays geometrically when each step contracts it by a factor $1 - 1/\sigma$, are Lean theorems
-(`resolution_bulk_bounded`, `resolution_greedy_decay`). The functional form $C(H) = \lambda H$ is the mean-field case,
+(`resolution_bulk_bounded`, `resolution_greedy_decay`). Each is conditional: the first takes as its hypothesis that
+every bulk step removes at least two readings, the second that each step contracts the remainder by that factor. SSL
+calls them the ports of SC's `transition_step_properties` and Theorem 3.2. The functional form $C(H) = \lambda H$ is the mean-field case,
 and the paper says that $C$ depends in fact on the connectivity of the genealogy and not only on the entropy that
 remains. The prediction was then **measured** on a word-sense domain, where the knee was located and not assumed.
 Under greedy teaching it falls near three percent of the curriculum, with about nine tenths of the entropy resolved
@@ -749,11 +793,14 @@ theory does not claim the field. It claims the artifact, which is exactly what c
 One constraint protects all of this. A frame that selects a reading must not remove the others, because a surprise has
 to be able to break the story. SSL's **falsifiability lower bound** states it: a valid controller must leave
 $\sigma_{\mathrm{sem}}(T \mid \text{meta-narrative}) > 0$, so that more than one lawful reading survives its priors. A
-controller that leaves 0 is a self-fulfilling frame. The bound does not conflict with the zero entropy of §2. Within a
-frame a reading resolves to zero entropy. The bound is on the controller, whose priors choose among frames and bias
-the sub-readings, and which must leave the other lawful readings expressible. It sees giants because it decided in
-advance to see giants, as Don Quixote does, and every sub-reading confirms it, the naive and framed readings never
-diverge, and the surprise channel reports nothing. SSL gives three signatures of it, and they agree. A self-confirming
+controller that leaves 0 is a self-fulfilling frame. SSL states two things that a reader should hold side by side. A
+text resolves to zero entropy within each constraint frame that fixes it (§2; SSL-CF, "The Hinge"). And the bound is on
+the controller, which sets the priors of the sub-frames, is "forbidden from suppressing the plural resolutions", and
+must leave the other lawful readings expressible (SSL-CF, "The Controller's Falsifiability Constraint"; SSL, §4.3). SSL
+calls the constraint frame that pins a reading a meta-narrative, and writes the bound as
+$\sigma_{\mathrm{sem}}(T \mid \text{meta-narrative}) > 0$. The failure the bound guards against is this. A
+controller sees giants because it decided in advance to see giants, as Don Quixote does, and every sub-reading
+confirms it, the naive and framed readings never diverge, and the surprise channel reports nothing. SSL gives three signatures of it, and they agree. A self-confirming
 query has expected information gain zero by construction, and a test whose every outcome leaves the decision unchanged
 has a value of information of exactly zero. The frame is non-minimal in code length, since forcing the residual to
 zero by inflating the model is memorization. And it has zero epistemic value. SSL states a four-way equivalence:
@@ -824,9 +871,11 @@ nats according to the base of the logarithm.
 
 Raw depth weighted by branching still leaves a paradox: a deep chain of independent hops and a deep chain that
 collapses a whole cluster of conclusions score alike, and they are not alike. SW resolves it with the marginal
-coverage of §6. A rule's coverage $\kappa(v) = |\mathrm{cover}(v)|$ is the size of what is forward-reachable from $v$
-in the graph of rules, and the marginal form is $\kappa(v \mid S) = |\mathrm{cover}(v) \setminus \mathrm{cover}(S)|$
-(SW, §5). A source hub such as *kill*, from which being dead, doomed, fallen and a tragedy follow, covers many nodes,
+coverage of SSL's equation (§6), taken over a different graph. In SSL, $\mathrm{cover}(v)$ is the set of readings that a
+taught fact's IS-A lineage discriminates. In SW, a rule's coverage $\kappa(v) = |\mathrm{cover}(v)|$ is the size of what
+is forward-reachable from $v$ in the graph of rules, and the marginal form is $\kappa(v \mid S) = |\mathrm{cover}(v)
+\setminus \mathrm{cover}(S)|$ (SW, §5). SW carries the form over and measures it on its own graph, and finds that
+SSL's constants do not carry (§8). A source hub such as *kill*, from which being dead, doomed, fallen and a tragedy follow, covers many nodes,
 while a terminal state covers none. A deep chain that collapses a cluster has high $\kappa$, and is worth proposing as
 a rule that compresses it. A chain of independent hops has low $\kappa$, and is left as the remainder to be told,
 $I_{\mathrm{solve}}$ of §6. In the code-length reading, the rule earns its keep by the bits it saves. Significance is
@@ -1009,12 +1058,13 @@ from bridges, within a connected component. The right object for the rest is bou
 **supermodular degree** $d$ (Feige and Izsak). SW's conjecture is that rule-graph coverage under promotion is monotone
 with $d$ bounded by the number of promotions that join previously disjoint components, and that greedy
 maximum-$\kappa$ promotion keeps an approximation guarantee that degrades in $d$ and recovers $(1 - 1/e)$ at $d = 0$.
-A Lean file in the SSL proofs states the arithmetic of such a guarantee: if the gap contracts at each step by the
-factor $1 - 1/((d+1)k)$ and begins no larger than $\mathrm{opt}$, then after $k$ steps
-$$\mathrm{opt} - \mathrm{gap}_k \;\ge\; \big(1 - e^{-1/(d+1)}\big)\,\mathrm{opt}$$
-(`bridge_curvature_bound`). The theorem is conditional. That the rule graph's coverage contracts by that factor under
-promotion is the conjecture, and SW lists the bounded-bridge result as asserted and unproved. We keep it a
-**conjecture**.
+SW states this as a **conjecture** (§13), and its status list (§15) names `bridge_curvature_bound` as an asserted Lean
+target as follows: greedy maximum-$\kappa$ retains a guarantee degrading in the supermodular degree $d$, and $d = 0$
+gives $(1 - 1/e)$. A Lean file of that name is in the SSL proofs. Its statement is this: for real numbers $\mathrm{opt}$
+and $\mathrm{gap}_i$, if the gap begins no larger than $\mathrm{opt}$ and contracts at each step by the factor
+$1 - 1/((d+1)k)$, then after $k$ steps
+$$\mathrm{opt} - \mathrm{gap}_k \;\ge\; \big(1 - e^{-1/(d+1)}\big)\,\mathrm{opt}.$$
+The file's hypotheses are about a sequence of numbers and mention no graph, coverage or promotion.
 
 The measurement SW makes of it describes the graph. On six real readings, among them *Macbeth*, *Hamlet*, the Crimean
 War and the Battle of Stalingrad, the rule graphs are fragmented, with from fifteen to twenty-six components and the
@@ -1037,7 +1087,8 @@ Given the structure accumulated, it prunes it to raise the signal-to-noise of wh
 Forgetting is safe when it preserves what was specified. SW transports two results of SC for the purpose.
 Representation independence says that if two programs are equivalent and a map between their mutants preserves
 equivalence, then $\sigma(P_1, \mu) \le \sigma(P_2, \mu)$ (SC, Theorem 2.3). Redundancy says that a constraint is
-redundant exactly when it has zero information gain (SC, Theorem 3.12). With the nouns carried over exactly as SSL does, a program to a text's meaning, a mutant to a candidate
+redundant exactly when it has zero information gain (SW cites this as SC Theorem 3.11, the March numbering). With the nouns carried over as SW says SSL
+does, a program to a text's meaning, a mutant to a candidate
 reading, a killing test to the derivation that fixes one, the criterion is that a spine edit is safe to forget exactly
 if it preserves the significance-weighted closure: if re-deriving after the prune leaves the high-$\kappa$,
 spine-clean survivors that witness $\sigma_{\mathrm{sem}}$ unchanged (SW, §17). In the code, the derived facts are
@@ -1045,16 +1096,19 @@ divided by the ranking of §7 into signal and noise, and a noise fact may be for
 signal fact in the derivation graph, taking every path of premises and not only the shortest. The operation is a
 selection. The closure is never mutated, and committing a forget has an undo (SW, §17).
 
-The two directions are wake and sleep. Waking is the forward greedy trajectory of §5: derivations are added and the
-bulk is accumulated, which is correlated, redundant and prone to drift. Sleep is redundancy elimination back to the
-minimal witness: the derivations that Theorem 3.12 certifies one by one as carrying no information are struck, and the
-independent tail is kept, where the degrees of freedom that carry meaning lie. A spurious memory, in this account, is
-a derivation of zero $\kappa$, and reverse learning, as Crick and Mitchison proposed it, is greedy $\sigma$-reduction
-under a preserved witness (Crick and Mitchison, 1983). Forgetting the statistical bulk to keep the exact tail is the
-transition of Theorem 3.4 enacted offline.
+SW reads SC's forward trajectory in reverse, as wake and sleep (SW, §17.1). Waking is the forward greedy trajectory of
+§5: derivations are added and the bulk is accumulated, which is correlated, redundant and prone to drift. Sleep is
+redundancy elimination back to the minimal witness: the derivations that SC's redundancy theorem certifies one by one
+as carrying no information are struck, and the independent tail is kept, where the degrees of freedom that carry
+meaning lie. A spurious memory, in SW's account, is a derivation of zero $\kappa$, and reverse learning, as Crick and
+Mitchison proposed it, is greedy $\sigma$-reduction under a preserved witness (Crick and Mitchison, 1983). SW's sentence
+is that forgetting the statistical bulk to keep the exact tail is the statistical-to-exact transition of SC's Theorem
+3.4 enacted offline. The statistical-to-exact reading of Theorem 3.4 is, in SC, an interpretation of the theorem (§5),
+and SW's use of it is SW's.
 
 In the toy of §11 the point is plain. Once four tellings have fixed the taste, a fifth of any kind is redundant: it
-kills no rival that was alive, and Theorem 3.12 says that every test after SC = 1 is of this kind. Whether any of the
+kills no rival that was alive, and SC's comment on its redundancy theorem is that every test after SC = 1 is of this
+kind. Whether any of the
 four could be dropped is a different question, and in the toy none can, since three tellings do not suffice. What may
 be forgotten is what the rest of the specification already fixes.
 
@@ -1062,7 +1116,8 @@ The status is mixed, and SW sorts it. The two theorems are **proved**, in SC. Th
 **built**, as the ancestor test above. That the test is equivalent to preserving $\sigma_{\mathrm{sem}}$ is
 **asserted**, with the Lean targets `safe_forget_preserves_sigma_sem` and `consolidation_terminates` listed and
 unproved. That consolidation minimizes the specification free energy of SC, sleep as inference, is a **conjecture**
-that needs the SSL quantities wired in, and is not built.
+that needs the SSL quantities wired in, and is not built. SW cites that free energy as SC Theorem 3.10, the March
+numbering; the two manuscripts define the free energy differently (see "The Question").
 
 ## 10. Regenesis
 
@@ -1231,21 +1286,26 @@ loved and two rejected, and the taste is the only one left.
 A search over all the suites confirms that three tellings do not suffice. In the language of §4, $\sigma = 4$ for this
 taste in this space. The first two tellings are the bulk, which removed 23 of the 27 tastes and more than half of the
 4.75 bits at once. The last two are the tail, which removed three between them, each by a separation that no story
-already told could supply.
+already told could supply. Bulk and tail are used here in SC's sense, the steps in which a telling removes two or more
+tastes and the steps in which it removes one. The bits are counted as SSL counts them, with the true taste among the
+tastes that still fit; SC's $H_i$ counts only the rivals, and would begin at $\log_2 26$.
 
 The same small case shows what is approximate and what is exact. After two tellings, two of the rivals each differ
 from the true taste on a quarter of all stories, and a statistical learner that accepts an error of a quarter could
 stop at the true taste or at either of them. After four tellings the reader holds the taste exactly, and every other
-lawful taste has been told apart from it. The difference is the difference SC reads off the phase transition: the bulk
-is statistical, in that each observation removes many alternatives and the learner may tolerate a residue; the tail is
-exact, in that what is left are rivals that the stories already told cannot separate, so that each further telling is
-chosen for the separation it alone supplies. The case is illustrative, constructed here, and it makes no claim beyond
+lawful taste has been told apart from it. The difference is the one SC draws at its phase transition, in SC's reading
+of it: in the bulk each observation removes many alternatives, which SC calls statistical learning, and the learner may
+tolerate a residue; in the tail what is left are rivals that the stories already told cannot separate, so that each
+further telling is chosen for the separation it alone supplies, which SC calls exact identification. The case is illustrative, constructed here, and it makes no claim beyond
 counting. It does not model exceptions, which a conjunction of hard requirements cannot hold, and the richer space of
 §3 is where they live. What makes the counting apply to a real domain is the structure of §4 to §9, and it is time to
 put those parts side by side.
 
-Each part answers one question about a body of readings, and every quantity is a count of one kind of object, a set of
-lawful alternatives and the constraints that remove them (Table 6).
+Each part answers one question about a body of readings. Table 6 lists the quantities, each in the setting of the paper
+that defines it. Those of SC are defined over programs and a mutation policy, those of SSL over the readings of a text,
+and those of SW over the rules and derivations of a read. Each counts a set of lawful alternatives and the constraints
+that remove them; SSL states its quantities as ports of SC's under a homology that it argues, and SW measures what it
+takes from SSL on its own graph.
 
 | Quantity | The question it answers | Stated in |
 |---|---|---|
@@ -1254,7 +1314,7 @@ lawful alternatives and the constraints that remove them (Table 6).
 | $H(N) = \log_2 \lvert \cdot \rvert$ over readings | How many lawful readings remain | §2 |
 | $\sigma(P,\mu)$, the teaching dimension and its four neighbors | How many constraints distinguish this target from every lawful rival | §4 |
 | Greedy decay, entropy per test, the bulk and the tail | How fast a specification settles, and where it changes character | §5 |
-| $\sigma_{\mathrm{sem}}$ | The same, for a reading of a text | §6 |
+| $\sigma_{\mathrm{sem}}$, SSL's counterpart of $\sigma$ | How many context constraints fix one reading of a text among its lawful readings | §6 |
 | Surprise, $D_{\mathrm{KL}}$ | How far a context moved a reading, which is where learning happens | §6 |
 | $\kappa$, and $C(H)$ | How much one told fact settles beyond itself | §6 |
 | Significance, $\sum \log \deg_{\mathrm{out}}$ | How improbable and how coherent a chain of derivation is | §7 |
@@ -1269,8 +1329,10 @@ Shannon set meaning aside to measure the transmission of a message. Carnap and B
 statement by the states of affairs it excludes. SC and SSL ask the question that comes next, about a specified object
 and not a transmitted one: how many constraints it takes to exclude every lawful alternative, how fast the exclusion
 settles, which constraints are told and which are structure's to give, and what the learner must be sure of before it
-counts a rule as fact. Each answer is a count in bits or in constraints, over the same set, and the dynamics that
-govern them are the same dynamics at the scale of programs, readings and corpora.
+counts a rule as fact. SC answers for programs, as a complexity measure with its dynamics. SSL answers for the readings
+of a text, as a learning theory with an equation for how a domain is learned. Each answer is a count in bits or in
+constraints over its own set of alternatives. That the dynamics of one carry to the other is SSL's argument, and SW's
+measurements on rule graphs show where the constants do not carry (§8).
 
 The path from approximate to exact has stages that the preceding sections have supplied, each with its own status.
 
@@ -1283,17 +1345,23 @@ that is the principal way an exact claim can be wrong.
 
 *The count depends on the policy.* $\sigma$ is relative to the mutation policy $\mu$ of §4, which fixes what counts as
 a lawful rival. That $\sigma$ is robust across policies is open, and SC calls it the central open problem (SC, §2.3).
-For meanings the policy is the enumeration of readings, which GSE supplies.
+SSL's counterpart of the policy is the enumeration of readings, which GSE supplies (SSL, §9.2).
 
 *The approximate pole and the exact pole are different, and each has its work.* Standard learning theory tolerates an
 error $\epsilon > 0$ and is distributional. The resolution of a single text demands SC = 1, zero entropy on one
 deterministic instance. SSL states that only the combinatorial exact-identification tradition, version spaces,
 teaching dimension and identification, transfers cleanly to the top-down resolution of a text, and that the
 statistical pole, PAC and uniform convergence, governs how a rule induced from residual surprise generalizes. To
-conflate the two would be an error (SSL-CF, "Cross-Tradition Placement" and "Honest Boundaries"). SC reads the bulk as
-statistical learning and the tail as exact identification, while the equation of SSL calls its tail linear and limited
-as PAC learning is, since each remaining bit must be told. The two papers use the words differently, and the two poles
-are the bulk and the tail of §5 and §6 in each.
+conflate the two would be an error (SSL-CF, "Cross-Tradition Placement" and "Honest Boundaries"). The papers place the
+two poles against their bulk and tail in different ways, and we state each. SC reads its bulk, the steps in which a test
+kills correlated mutants, as statistical learning, and its tail, in which each survivor needs its own test, as exact
+identification (SC, §3.3; §5 above). SSL's completeness equation calls its tail, where $C(H) \to 0$, linear and limited
+as PAC learning is, since each remaining bit must be told, and places the transition $H^*$ between the substrate-grounded
+mode, where structure does the work, and the statistical pole (SSL-CE, Parts 1 and 2; §6 above). SSL's skeleton and
+benchmark use bulk and tail a third time, for the boundary between a genuine resolution and an overfit one, and for the
+boundary between tractable resolution and the definitional gap (SSL, §4.3; SSL-B, Part 1). ESL describes the SC
+transition as the shift from statistical to exact learning and, in the same section, calls the tail where $C(H) \to 0$
+the PAC-limited regime.
 
 *There is a third mode, and it is proved to differ.* SSL separates three ways to learn. In PAC learning the learner is
 given samples and tolerates error. In exact learning an outside teacher answers queries. In the substrate-grounded
@@ -1311,7 +1379,7 @@ knowledge is compiled into the field the learner descends.
 *Learning proceeds at the residual, and is protected.* Constraints are told or derived, and the informative ones are
 those that kill a rival nobody knew was alive (§6). Surprise is the signal. An exception scopes a rule and does not
 kill it (§7). A candidate becomes a fact when a signal independent of the memory confirms it and plural readings
-survive it (§8), and no frame may leave fewer than two lawful readings (§6). When structure does not decide, the
+survive it (§8), and a controller may not leave fewer than two lawful readings (§6). When structure does not decide, the
 system abstains and names what it still needs, which is $I_{\mathrm{solve}}$.
 
 The status of the whole is as the sources give it. SC is proved, for finite domains with faithful oracles. SSL's
@@ -1319,7 +1387,8 @@ apparatus is partly proved, partly measured and partly asserted, and its homolog
 and corpus work is built in part, measured in part and conjectured in part, and the demonstration that the promotion
 loop learns a positive rule on real stories is still to be run. Four statements are open in the sources: that $\sigma$
 is robust across policies, that it is a formal measure of the gap between statistical and exact learning in the sense
-of György and colleagues, that the bounded-bridge guarantee holds, and that the corpus quantities $N_{\mathrm{ind}}$
+of György and colleagues, that the bounded-bridge guarantee holds (stated as a conjecture in SW, §13; §8 gives the
+Lean file that bears its name), and that the corpus quantities $N_{\mathrm{ind}}$
 and $I_{\mathrm{ind}}$ are well defined under the guard as SW argues. What the account claims, within those limits, is
 a route. In a domain that has been defined, whose lawful alternatives can be enumerated, learning can be carried from
 a bulk that structure resolves, through a tail that is told one exclusion at a time, to a statement distinguished from
@@ -1332,7 +1401,7 @@ the mechanics of their taste. Wherever both stories are ruled alike on a dimensi
 or a hypothesis. Where they are ruled oppositely, what they love is probably not a function of that dimension, and the
 contradiction is information. An exception, a romance loved in one telling, scopes a rule and does not kill it, and a
 rule becomes a fact when something independent of what the reader already believes confirms it. How many more tellings
-would make the taste exact is a question of counting, and the count is what $\sigma$ is. What remains after it is what
+would make the taste exact is a question of counting, and the count is $\sigma$ of §4, taken over tastes. What remains after it is what
 must be told, or cannot be.
 
 ## 12. The Principles at a Glance
@@ -1351,13 +1420,13 @@ status in its source.
 | The policy $\mu$ fixes what is lawful; robustness across policies is open | Relative to what is $\sigma$ counted | §4 | **Open** (SC) |
 | Greedy specification decays geometrically, with a bulk and a tail | How a specification settles | §5 | **Proved**; the statistical-exact reading is an **interpretation** |
 | Redundancy is zero information gain | What adds nothing | §5, §9 | **Proved** (SC, Theorem 3.12) |
-| $\sigma_{\mathrm{sem}}$ carries $\sigma$ to readings; surprise is the divergence of naive from contextual | How hard is a reading, and where is learning | §6 | Homology **asserted**; surprise triple identity **proved**; $\sigma_{\mathrm{sem}}$ **measured** |
+| $\sigma_{\mathrm{sem}}$ is SSL's counterpart of $\sigma$ for readings; surprise is the divergence of naive from contextual | How hard is a reading, and where is learning | §6 | Homology **asserted**; surprise triple identity **proved**; $\sigma_{\mathrm{sem}}$ **measured** |
 | The completeness equation: $dH/dt = -\sum(1 + \kappa)$, bulk exponential and tail linear | How fast a domain is learned | §6 | Coverage facts **proved**; regimes **predicted**, then **measured** on one domain |
-| A frame must leave $\sigma_{\mathrm{sem}} > 0$ | When may a frame be trusted | §6 | Pivot **proved**; the three reductions stated; small test **measured** |
+| A controller must leave $\sigma_{\mathrm{sem}}(T \mid \text{meta-narrative}) > 0$ | When may a controller be trusted | §6 | Pivot **proved**; the three reductions stated; small test **measured** |
 | Significance is $-\log P$ of a chain; $\kappa$ resolves the depth paradox; the spine floor sinks noise | Which derivations are worth keeping | §7 | **Built** and **measured** (per read) |
 | An oscillating rule is specialized to a separating type, or logged | What an exception does to a rule | §7 | **Built**: specialization in Regenesis, the calibrated net confirmation in Homeostat (meter's optimality core **proved**, SSL §9.3); corpus demotion is still a single veto |
 | A promotion needs spine-sourced confirmation, plurality and $\kappa > 0$ | When does a rule become fact | §8 | **Built**; the guard's well-definedness role is **asserted** |
-| Submodularity fails at bridges; the bounded-bridge guarantee degrades in $d$ | Do the guarantees hold for a corpus | §8 | Counterexample **constructive**, **measured** on real graphs; guarantee a **conjecture** |
+| Submodularity fails at bridges; the bounded-bridge guarantee degrades in $d$ | Do the guarantees hold for a corpus | §8 | Counterexample **constructive**, **measured** on real graphs; guarantee a **conjecture** in SW §13; the Lean file of its name is stated in §8 |
 | Safe forgetting is $\sigma$-preserving reduction | What may be dropped | §9 | Theorems **proved**; criterion **built**; equivalence **asserted** |
 | A frame-of-frames recognizes shared architecture and promotes nothing | What do many stories share | §10 | **Built** |
 | Exactness is relative to a defined domain and a faithful enumeration | Where does exact learning hold | §11 | Conditions as in §4 and §6; false SC = 1 is its failure |
