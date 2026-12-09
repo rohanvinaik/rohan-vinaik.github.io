@@ -66,3 +66,15 @@ ASSERTED Lean target; GSE_CORE_THESIS: "proved (Lean; closed 2026-08-24, audited
 thesis)": the later record governs and SW's "asserted" is the older label. Asked for H¹ = 0 (the COEC foundations'
 Theorem 10.2 with a one-sentence proof; the Thesis's "could signal"; the roadmap's Lean proof of the gluing lemma, a
 different statement), he chose "Stated, with proof": the foundations' theorem and its proof, not machine-checked.
+
+**2026-12-09, professionalism: informal sources are context, not citations.** "I'd like a quick professionalism pass. It
+should read properly, like a textbook chapter. It's mostly good, but it does things like cite internal documentation
+that is informal, like the soviet science one. That was mostly for context and/or ideation, not, gathering ideas to
+cite, not to literally cite it directly." Asked three questions, he chose: his conversational words from the rulings
+log, "Absorb, don't quote" (state them as the design's requirements in the chapter's own prose; no quotation of chat,
+no "he said"); the build-process provenance (Codex, the lead, his approvals, idea-log entries, consult and audit
+scratch files), "Remove it" (the clearinghouse presented as a designed system cited to its specification as a
+document); citations, "As proposed": cite the formal works only (Specification Complexity, Understanding as
+Constrained Resolution, Significance-Weighting, What an <Object> Is, the COEC Thesis and Foundations, Ephemeris, The
+Story of Stories) and the field's literature; describe the built systems (Detective, Homeostat, TrialLedger,
+Regenesis, the clearinghouse) as systems, without quoting their READMEs, docstrings or internal design docs.
