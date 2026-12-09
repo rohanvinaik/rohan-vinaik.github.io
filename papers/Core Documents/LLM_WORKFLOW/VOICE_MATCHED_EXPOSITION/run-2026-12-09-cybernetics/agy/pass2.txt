@@ -1,0 +1,69 @@
+SUCCESS
+### Abstract and The Question
+
+1. **(c, d)** Abstract: *"with one rule that joins the two senses of the phrase: a controller cannot teach itself."* Refers to *"the two senses"* before introducing von Foerster's observer-in-the-loop and the parameter-changing second loop as two distinct senses.
+
+2. **(a, d, f)** The Question: *"formulas and thresholds that Codex or the lead of the build proposed"* and *"the rows of the specification... are, for the most part, not yet run."* Outside readers do not know internal orchestration roles (*"the lead"*, *"Codex"*) or acceptance-table *"rows."* (SC's March/July numbering note—Thm 3.11 redundancy vs. free-energy bound; Thms 2.3, 3.4 invariant—checks out.)
+
+### §1. Cybernetics, the Field
+
+3. **(a, d)** §1.2: *"The regulator's states map onto the system's states."* Reverses Conant and Ashby's homomorphism ($S \to R$, system states mapping to regulator states, as the preceding sentence states); a two-state thermostat cannot surject onto room states. §1.3 also drops *"multi-level intentional vectors"* undefined. (§1.1's $V_E \ge V_D - V_R$ and §1.4's Soviet-paper statuses check out.)
+
+4. **(f)** §1: *"The loop corrects its own cause."* (Imprecise aphorism: feedback reduces deviation, not the external cause.) §1.2: *"The theorem is often quoted as though it said more."* (Stock LLM transition.)
+
+### §2. How the Account Applies It
+
+5. **(a, d)** §2.1: *"Write $S$ for the substrate"*; §2.2: *"$dS/dt < 0$ and $d^2S/dt^2 \approx 0$"* then *"$dC/dt = g(S, C, E)$"*; §2.3: *"$S$ the useful work delivered."* $S$ flips between substrate, entropy, and work (and sets in §3.3, §4.1, §5.2). Also, §2.2's *"a return of $d^2S/dt^2$ to zero"* omits the COEC Writeup's explicit words *"negative feedback,"* softening its clash with the developmental reading.
+
+6. **(a, d)** §2.3: In $\phi'(D)$ (*"so that $\phi$ is continuous, convex"*), $\mu$ is undefined (colliding with §3's mutation policy $\mu$) and convexity requires $0 < \varepsilon \le \mu$. In *"$J(P; w) = \sum_j w_j(C_j(w) - r_j) + \int_0^H \phi(D_C(t; w))\,dt$,"* $w_j, C_j, r_j, H$ go undefined, $w$ denotes both scenarios and weights, and $H$ collides with entropy (§2.1) and harmonic numbers (§3.3). (Reflected-integral and hysteresis formulas check out.)
+
+7. **(d)** §2.3: *"A real home has no headroom interval recorded yet"* and *"no matched step."* §2.4: *"a frozen past IC"* (unexpanded), *"a near-miss censor"* (undefined), and *"marginal coverage"* (undefined conformal term colliding with set-cover *"marginal coverage"* $\kappa$ in §5.2).
+
+### §3. The Missing Element: Specification Complexity
+
+8. **(a, d)** §3.2: *"programs with $K(P) = \Omega(2^n)$ and $\sigma(P, \mu) \le 1$... as a lookup table with a single distinguishing input is (SC, Theorem 2.4)."* A table with one special input has $K(P) = O(n)$; an incompressible table has $\sigma \le 1$ only if $\mu$ restricts mutants to disagree on one shared input.
+
+9. **(a)** §3.3: *"(SC, Theorem 4.2, which is Theorem 2.7)"* gives dual numbers after promising July numbering alone. Worse, *"there is a critical step $i^*$ before which every test kills at least two survivors, and that $i^* \le \lvert S_0 \rvert - \sigma(P,\mu)$ provided $\lvert S_0 \rvert \ge 2\sigma(P, \mu)$ (Theorem 3.4)"* omits what holds from $i^*$ onward, leaving the existential claim vacuously true at $i^* = 0$. (§3.1's count, Thms 2.3, 3.2, 3.3, 4.3's set-cover factor, the terminological Lyapunov remark, SC's absent control terms, and Wesker's $(1-1/e)$ Lean bound check out.)
+
+10. **(a, b)** §3.4: *"every decision is a pure function over strings, booleans, integers, lists and dictionaries... with a finite set of inputs... and $\sigma$ applies to it as SC states it."* Strings, integers, lists, and dictionaries are infinite types; claiming finite-domain SC applies directly is overstated and unmarked, contradicting §3.6 (*"whether it is truly equivalent is undecidable"*) and §8.3 (marking as open *"that the transport of $\sigma$ from programs to a regulator's decisions preserves what SC proves"*). (§3's intro also claims *"the missing element of cybernetics"* before §3.5 marks it as unstated in his papers.)
+
+11. **(f)** §3.5: *"The designer's statement, in the request that this chapter answers, is that..."* leaks the prompt into the chapter. *"Requisite variety fixes how much. $\sigma$ fixes how much is pinned, and what is left."* drops the object of *"how much"* for punchiness.
+
+### §4. Second-Order Regulation: the Observer, the Second Loop and the Guard
+
+12. **(a)** §4.1: *"falsifiability_pivot: mutual information between the controller's frame and the answer is greater than zero if and only if the answer channel is non-degenerate."* Wrong variable: a self-confirming controller whose answer echoes its frame maximizes frame–answer dependence (or yields zero trivially if the frame is fixed). What must be positive is conditional mutual information between the *target/text* and the *answer* given the frame, matching *"positive expected information gain"* next sentence and $I(X; T \mid K, Y)$ in §4.4.
+
+13. **(a, b, c)** §4.1: *"The balance that the designer's statement asks for follows. There are two pressures. One drives the survivors of the model toward zero, pinning it. The other keeps what a controller may not remove... A-PLURAL."* Leaks the prompt, merges two different survivor sets without source warrant—SC's code mutants (driven to $0$) vs. SSL's candidate readings or node shares (kept $\ge 2$)—and confines *"measures and balances"* to §4.1 instead of showing $\sigma$ balancing second-order regulation *through* significance weighting (§5) and coherence (§6). (§4.3's $\mathcal{A}[x]$, §4.4's guard identities, and the "Both, joined" architecture check out.)
+
+14. **(d)** §4.2: *"The Air's wakefulness"* (§4's opening said only *"A laptop,"* easily confused with §2.3's Captain laptop) and *"$O' = 0.7\,O + F - 0.3\,W$"* ($O, F, W$ undefined; $W$ collides with §2.3's work balance). §4.3–§4.4 leave *"progress residual,"* *"seats or the trust edges,"* *"interlocks,"* *"corroboration key,"* and *"stated spine"* undefined.
+
+15. **(f)** §4.2: *"The pathology and the workable form are one fact."* and *"regulates its own shadow."* (Opaque epigram and stock metaphor.)
+
+### §5. Significance Weighting
+
+16. **(a, b)** §5.1: *"$\prod_{i=1}^{N} (i \cdot C) = C^N N! \approx (N C)^N$,"* *"the true improbability lives in $[\,b^N,\; C^N N!\,]$,"* *"$b \approx 0.46$ to $0.56$,"* and *"The two statements are one quantity written two ways, in bits in OBJ and in the natural unit with a bracket in SW."* Three errors: (i) Stirling gives $C^N N! \approx (NC/e)^N$, not $(NC)^N$, and neither the factor $i$ nor constant $C$ alongside *"taken hop by hop"* is explained; (ii) for $b < 1$, $b^N < 1$ cannot be an *"improbability"* $1/p \ge 1$ (its log is negative because leaf nodes enter the library mean); (iii) OBJ's $\sum_i \log_2 b_i$ and SW's bracket are falsely merged—OBJ sums realized hop branching ($b_i \ge 1$, nonnegative, nondecreasing in $N$, no $N!$), whereas SW uses global mean $b < 1$ and an $N!$ ceiling.
+
+17. **(d, f)** §5.2 leaves *"IS-A neighborhood,"* *"per-fact fan-in discount,"* and *"SPINE-INHERENT"* undefined. §5.3's *"A file of that name exists in the folder of SSL's proofs"* narrates directory inspection rather than teaching, and *"the guarantee everyone assumes transfers does not, and it breaks at the place where interesting reasoning lives"* is generic LLM dramatic-reveal prose. (§5.4's bit arithmetic checks out.)
+
+### §6. Coherence
+
+18. **(c)** §5.4/§6.1: *"Significance says what to learn from. It does not say what may be concluded, and the next section does"* and `close_nodes` frame coherence around first-order dispatch rather than showing how coherence implements and balances *second-order* regulation.
+
+19. **(a, d)** §6.2–§6.3 leave *"covers the shadow,"* *"value-kill,"* *"run-kill,"* *"verified tier,"* *"event rows,"* and *"quest operator"* undefined. (The KT meter $(c - x)/(n + m/2)$ for $m = 3$ checks out.) §6.4 presents *"globally consistent solution if and only if... $H^1(\mathcal{U}, \mathcal{F}) = 0$"* slightly too uncritically as *"a stated theorem with a short proof"*: without group/torsor structure on the constraint sheaf, $H^1 = 0$ is not equivalent to $H^0 \neq \emptyset$ (COEC Thesis's *"could signal"* is sounder).
+
+### §7. Distributed, Structural Intelligence Now
+
+20. **(b, f)** §7 intro (*"The current field is dominated by learned models... The chapter does not argue about that"*), §7.1 (*"THIS IS CLASSICAL AI, NOT ML"* through *"Where scale beat structure, the structure was not yet right"*), §7.2 (*"The point therefore concerns where the check is... It does not concern which substrate generates"*), and §7.4 (*"beat one model... monotheistic design"*) argue defensively via slogans against ML/scale instead of teaching structural decomposition through a worked mechanism.
+
+21. **(c, d)** §7.4: *"the place of deciding is not distributed. What is distributed is the plant..."* retreats from his statement's *"distributed, structural intelligence"* and clashes with Glushkov's *"no single control bottleneck"* three sentences earlier. Undefined references: *"golden oracle"* and *"DO THIS line"* (§7.2; unnamed in §3.6), and *"the ternary digit of OBJ is the one used in §6"* (§7.5; absent from §6). (§7.3's channel capacities check out.)
+
+### §8. Information, Machine Intelligence and the Answer (and Table 1)
+
+22. **(e)** §8.3 answers Part 3 for parameter updates under the guard, but leaves gaps in Parts 1 and 2 exposed by the load-300 case:
+   - *Part 1 ("What must a regulator know"):* Reducing the model to pure functions pinned to $\sigma$ plus response tables misses observable selection: §3.4 noted $\sigma$ *"does not apply to the plant,"* and mutating code syntax cannot construct normalized strain if only core-count load is supplied.
+   - *Part 2 ("How does it know when it knows enough"):* Calling the remaining-work residual *"evidence of its own sufficiency"* contradicts §2.4 (which withheld error-bound status and noted the certified band is unbuilt), and shunting jobs off the load-300 workstation leaves remaining-work predictions on other nodes accurate while the workstation model stays wrong. Part 3 should also separate §4.3's second loop (revising parameters inside a declared universe) from an external teacher (revising the observables themselves).
+
+23. **(a, d)** §8.2's completeness identity checks out algebraically, but drops candidate reading $Y$ from §4.4's guard ($I(X; T \mid K, Y) = 0$) without noting implicit conditioning on $Y$. Table 1 row 2 (*"$V_E \ge V_D - V_R$ under distinct outcomes for distinct disturbances"*) drops §1.1's essential qualifier *"for each fixed response."*
+
+24. **(f)** Chapter-wide register: Every section §1–§7 ends on the same LLM cliffhanger formula (*"§2 states how the account applies the field, and §3 states the measure,"* §1.5; *"The account takes it from a paper written for another purpose,"* §2.4; *"Second-order regulation turns that measure on the regulator itself,"* §3.6; *"is the question that remains, and it is the question of the next section,"* §4.4; *"It does not say what may be concluded, and the next section does,"* §5.4; *"What a regulator of that kind offers is the subject of the next section,"* §6.4; *"is the subject of the last section,"* §7.5). Likewise, repeated third-person rubric tags—*"and we mark the reading as the account's"* (§1.5, §4.1, §6) and *"we mark the reading as the designer's"* (§2.2)—read like an external compliance audit rather than a thesis chapter.
+

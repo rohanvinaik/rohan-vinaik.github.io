@@ -1,0 +1,89 @@
+comparison · dd3af8b9c44a4c86e693d921ba81ed3f634f9a1398323aac47b9036ad84f6187 · partial
+source=5df76c02211cbe2362d66e8a34599bcb0ca041af6996c240f78b3d74fcb1ca70 measured=dd3af8b9c44a4c86e693d921ba81ed3f634f9a1398323aac47b9036ad84f6187
+compatibility: compatible ()
+original coverage: sentences=945 states={'read': 822, 'partial': 18, 'unread': 105, 'empty': 0} failed_utterances=123 document=unread
+original structural gaps=2037 codes={'ambiguous_predicate_witness': 181, 'missing_predicate': 1709, 'empty_operand': 147} @ reading.utterances[*].structure.degradation[*]
+original claim-key states={'unsupported': 2423, 'unresolved': 818} @ reading.utterances[*].claims[*].claim_key
+original channel resolution: unread
+original channel fold: unread
+original channel graph: unread
+original channel flags: unread
+original channel mentions: unread
+original channel claims: read
+draft coverage: sentences=1032 states={'read': 893, 'partial': 20, 'unread': 119, 'empty': 0} failed_utterances=140 document=unread
+draft structural gaps=2272 codes={'ambiguous_predicate_witness': 186, 'missing_predicate': 1931, 'empty_operand': 155} @ reading.utterances[*].structure.degradation[*]
+draft claim-key states={'unsupported': 2559, 'unresolved': 869} @ reading.utterances[*].claims[*].claim_key
+draft channel resolution: unread
+draft channel fold: unread
+draft channel graph: unread
+draft channel flags: unread
+draft channel mentions: unread
+draft channel claims: read
+len: state=measured original=20.8984126984127 draft=20.936046511627907 delta=0.037633813215208534 support=n=945→1032, failed=0→0, support=sufficient→sufficient @ trade.rows.len.support
+len_sd: state=measured original=11.766612600219668 draft=12.097143100403297 delta=0.3305305001836292 support=n=945→1032, failed=0→0, support=sufficient→sufficient @ trade.rows.len_sd.support
+burst: state=measured original=0.5630385795335251 draft=0.5778141108773582 delta=0.014775531343833137 support=n=945→1032, failed=0→0, support=sufficient→sufficient @ trade.rows.burst.support
+comma: state=measured original=1.2751322751322751 draft=1.315891472868217 delta=0.04075919773594183 support=n=945→1032, failed=0→0, support=sufficient→sufficient @ trade.rows.comma.support
+semi: state=measured original=0.02857142857142857 draft=0.02810077519379845 delta=-0.0004706533776301196 support=n=945→1032, failed=0→0, support=sufficient→sufficient @ trade.rows.semi.support
+paren: state=measured original=0.08783068783068783 draft=0.10174418604651163 delta=0.0139134982158238 support=n=945→1032, failed=0→0, support=sufficient→sufficient @ trade.rows.paren.support
+dash: state=measured original=0.012698412698412698 draft=0.013565891472868217 delta=0.0008674787744555185 support=n=945→1032, failed=0→0, support=sufficient→sufficient @ trade.rows.dash.support
+q: state=measured original=0.010582010582010581 draft=0.009689922480620155 delta=-0.0008920881013904265 support=n=945→1032, failed=0→0, support=sufficient→sufficient @ trade.rows.q.support
+ttr: state=measured original=0.6584263959390864 draft=0.6584722222222221 delta=4.5826283135763646e-05 support=n=197→216, failed=0→0, support=sufficient→sufficient @ trade.rows.ttr.support
+hapax: state=measured original=0.7734736792912722 draft=0.7708215311230114 delta=-0.0026521481682607595 support=n=197→216, failed=0→0, support=sufficient→sufficient @ trade.rows.hapax.support
+wlen: state=measured original=4.7011494252873565 draft=4.699527908914191 delta=-0.0016215163731656546 support=n=19749→21606, failed=0→0, support=sufficient→sufficient @ trade.rows.wlen.support
+wlen_sd: state=measured original=2.740836942260567 draft=2.730338863472731 delta=-0.010498078787836373 support=n=19749→21606, failed=0→0, support=sufficient→sufficient @ trade.rows.wlen_sd.support
+p1: state=measured original=0.00035444832649754416 draft=0.0005554012774229381 delta=0.00020095295092539394 support=n=19749→21606, failed=0→0, support=sufficient→sufficient @ trade.rows.p1.support
+p2: state=measured original=0.0005569902273532837 draft=0.0004628343978524484 delta=-9.415582950083532e-05 support=n=19749→21606, failed=0→0, support=sufficient→sufficient @ trade.rows.p2.support
+paragraph_size: state=measured original=<sequence count=171 @ trade.rows.paragraph_size.original> draft=<sequence count=173 @ trade.rows.paragraph_size.draft> delta=None support=n=171→173, failed=0→0, support=sufficient→sufficient @ trade.rows.paragraph_size.support
+no_lexeme: state=measured original=0.0461315407934625 draft=0.046450377110020355 delta=0.00031883631655785227 support=n=7587→8353, failed=2585→2867, support=sufficient→sufficient @ trade.rows.no_lexeme.support
+zero_lexeme: state=measured original=0.0 draft=0.0 delta=0.0 support=n=7587→8353, failed=2585→2867, support=sufficient→sufficient @ trade.rows.zero_lexeme.support
+rare: state=unread original=None draft=None delta=None support=n=0→0, failed=10172→11220, support=none→none @ trade.rows.rare.support
+jargon: state=unread original=None draft=None delta=None support=n=0→0, failed=19749→21606, support=none→none @ trade.rows.jargon.support
+ungrounded: state=unread original=None draft=None delta=None support=n=0→0, failed=1→1, support=none→none @ trade.rows.ungrounded.support
+primes: state=measured original=<sequence count=142 @ trade.rows.primes.original> draft=<sequence count=142 @ trade.rows.primes.draft> delta=None support=n=11115→12063, failed=123→140, support=sufficient→sufficient @ trade.rows.primes.support
+banks: state=measured original=<mapping count=8 @ trade.rows.banks.original> draft=<mapping count=8 @ trade.rows.banks.draft> delta=None support=n=16975→18329, failed=123→140, support=sufficient→sufficient @ trade.rows.banks.support
+coactivation: state=measured original=<sequence count=28 @ trade.rows.coactivation.original> draft=<sequence count=28 @ trade.rows.coactivation.draft> delta=None support=n=16975→18329, failed=123→140, support=sufficient→sufficient @ trade.rows.coactivation.support
+bank_entropy: state=measured original=1.5840196303161518 draft=1.591385694667013 delta=0.00736606435086129 support=n=9333→10130, failed=123→140, support=sufficient→sufficient @ trade.rows.bank_entropy.support
+modal: state=measured original=0.03076923076923077 draft=0.030920998093343283 delta=0.0001517673241125117 support=n=11115→12063, failed=123→140, support=sufficient→sufficient @ trade.rows.modal.support
+not_share: state=measured original=0.01700404858299595 draft=0.016828317997181465 delta=-0.00017573058581448614 support=n=11115→12063, failed=123→140, support=sufficient→sufficient @ trade.rows.not_share.support
+concreteness: state=measured original=<mapping count=5 @ trade.rows.concreteness.original> draft=<mapping count=5 @ trade.rows.concreteness.draft> delta=None support=n=9002→9881, failed=549→641, support=sufficient→sufficient @ trade.rows.concreteness.support
+claim: state=measured original=3.8583333333333334 draft=3.754654983570646 delta=-0.1036783497626872 support=n=840→913, failed=123→140, support=sufficient→sufficient @ trade.rows.claim.support
+assert: state=measured original=0.9252693778241223 draft=0.9254170755642787 delta=0.0001476977401563273 support=n=2877→3057, failed=123→140, support=sufficient→sufficient @ trade.rows.assert.support
+modes: state=measured original=<mapping count=10 @ trade.rows.modes.original> draft=<mapping count=10 @ trade.rows.modes.draft> delta=None support=n=3241→3428, failed=123→140, support=sufficient→sufficient @ trade.rows.modes.support
+neg: state=measured original=0.06793650793650793 draft=0.06948188080263552 delta=0.0015453728661275895 support=n=3150→3339, failed=214→229, support=sufficient→sufficient @ trade.rows.neg.support
+roles: state=measured original=<mapping count=7 @ trade.rows.roles.original> draft=<mapping count=7 @ trade.rows.roles.draft> delta=None support=n=13576→14695, failed=123→140, support=sufficient→sufficient @ trade.rows.roles.support
+modification: state=measured original=0.247540500736377 draft=0.24813137650717443 delta=0.0005908757707974166 support=n=16975→18329, failed=123→140, support=sufficient→sufficient @ trade.rows.modification.support
+subj_obj_distance: state=measured original=4.213642213642213 draft=4.3300852618757615 delta=0.11644304823354812 support=n=777→821, failed=835→903, support=sufficient→sufficient @ trade.rows.subj_obj_distance.support
+clause_depth: state=measured original=3.0 draft=3.0 delta=0.0 support=n=840→913, failed=123→140, support=sufficient→sufficient @ trade.rows.clause_depth.support
+operation_mix: state=measured original=<mapping count=16 @ trade.rows.operation_mix.original> draft=<mapping count=16 @ trade.rows.operation_mix.draft> delta=None support=n=840→913, failed=123→140, support=sufficient→sufficient @ trade.rows.operation_mix.support
+stacked_negation: state=measured original=0.0587515299877601 draft=0.05855855855855856 delta=-0.00019297142920154248 support=n=817→888, failed=123→140, support=sufficient→sufficient @ trade.rows.stacked_negation.support
+template_runs: state=measured original=<sequence count=1 @ trade.rows.template_runs.original> draft=<sequence count=1 @ trade.rows.template_runs.draft> delta=None support=n=822→893, failed=123→139, support=sufficient→sufficient @ trade.rows.template_runs.support
+structural_epa: state=measured original=<mapping count=3 @ trade.rows.structural_epa.original> draft=<mapping count=3 @ trade.rows.structural_epa.draft> delta=None support=n=773→837, failed=123→140, support=sufficient→sufficient @ trade.rows.structural_epa.support
+felt_vad: state=measured original=<mapping count=3 @ trade.rows.felt_vad.original> draft=<mapping count=3 @ trade.rows.felt_vad.draft> delta=None support=n=9114→9996, failed=549→641, support=sufficient→sufficient @ trade.rows.felt_vad.support
+register_baseline: state=measured original=1.0 draft=1.0 delta=0.0 support=n=773→837, failed=123→140, support=sufficient→sufficient @ trade.rows.register_baseline.support
+regdyn: state=measured original=0.3644082182347339 draft=0.364577568141849 delta=0.00016934990711509057 support=n=773→837, failed=123→140, support=sufficient→sufficient @ trade.rows.regdyn.support
+lifts: state=measured original=<sequence count=373 @ trade.rows.lifts.original> draft=<sequence count=403 @ trade.rows.lifts.draft> delta=None support=n=773→837, failed=123→140, support=sufficient→sufficient @ trade.rows.lifts.support
+lift_rate: state=measured original=0.48253557567917205 draft=0.48148148148148145 delta=-0.0010540941976905915 support=n=773→837, failed=123→140, support=sufficient→sufficient @ trade.rows.lift_rate.support
+affect_gaps: state=not_applicable original=None draft=None delta=None support=n=2084→2306, failed=0→0, support=sufficient→sufficient @ trade.rows.affect_gaps.support
+legacy_valdyn: state=measured original=0.9382172191735465 draft=0.9431790799522136 delta=0.004961860778667115 support=n=107→110, failed=123→140, support=sufficient→sufficient @ trade.rows.legacy_valdyn.support
+threads: state=unread original=None draft=None delta=None support=n=0→0, failed=123→140, support=none→none @ trade.rows.threads.support
+refrain_verbatim: state=measured original=<sequence count=4603 @ trade.rows.refrain_verbatim.original> draft=<sequence count=5153 @ trade.rows.refrain_verbatim.draft> delta=None support=n=19749→21606, failed=0→0, support=sufficient→sufficient @ trade.rows.refrain_verbatim.support
+refrains: state=measured original=<sequence count=0 @ trade.rows.refrains.original> draft=<sequence count=0 @ trade.rows.refrains.draft> delta=None support=n=3241→3428, failed=123→140, support=sufficient→sufficient @ trade.rows.refrains.support
+contradictions: state=measured original=<sequence count=0 @ trade.rows.contradictions.original> draft=<sequence count=0 @ trade.rows.contradictions.draft> delta=None support=n=3241→3428, failed=123→140, support=sufficient→sufficient @ trade.rows.contradictions.support
+near_misses: state=measured original=<sequence count=0 @ trade.rows.near_misses.original> draft=<sequence count=0 @ trade.rows.near_misses.draft> delta=None support=n=3241→3428, failed=123→140, support=sufficient→sufficient @ trade.rows.near_misses.support
+derivable_share: state=unread original=None draft=None delta=None support=n=0→0, failed=123→140, support=none→none @ trade.rows.derivable_share.support
+pointers: state=unread original=None draft=None delta=None support=n=0→0, failed=123→140, support=none→none @ trade.rows.pointers.support
+unmarked_links: state=measured original=0.4836309523809524 draft=0.4925775978407557 delta=0.008946645459803337 support=n=672→741, failed=102→118, support=sufficient→sufficient @ trade.rows.unmarked_links.support
+entity_density: state=unread original=None draft=None delta=None support=n=0→0, failed=123→140, support=none→none @ trade.rows.entity_density.support
+edge_density: state=unread original=None draft=None delta=None support=n=0→0, failed=123→140, support=none→none @ trade.rows.edge_density.support
+node_pos: state=unread original=None draft=None delta=None support=n=0→0, failed=123→140, support=none→none @ trade.rows.node_pos.support
+coverage: state=measured original=<mapping count=8 @ trade.rows.coverage.original> draft=<mapping count=8 @ trade.rows.coverage.draft> delta=None support=n=1→1, failed=123→140, support=thin→thin @ trade.rows.coverage.support
+heal: state=measured original=<mapping count=9 @ trade.rows.heal.original> draft=<mapping count=9 @ trade.rows.heal.draft> delta=None support=n=1→1, failed=0→0, support=thin→thin @ trade.rows.heal.support
+alignment: policy=same-source-identity-otherwise-positional-candidates/1 matched=0 @ trade.alignment.matched, candidate_matches=0 @ trade.alignment.candidate_matches, original_only=0 @ trade.alignment.original_only, draft_only=0 @ trade.alignment.draft_only
+trace original: channels=11 @ trade.traces.original
+trace draft: channels=11 @ trade.traces.draft
+reference context: state=unavailable; address=trade.reference_context
+reference: object-ch1 domain=explanation register=formal compatibility=compatible support=59 rows
+  context: sampling.variation=descriptive_source_pieces_not_independent; sampling.source_count=1; sampling.source_ids=sequence count=1 @ references.object-ch1.reference_context.sampling.source_ids; sampling.source_groups=sequence count=0 @ references.object-ch1.reference_context.sampling.source_groups; sampling.source_group_state=undeclared; sampling.piece_policy=version=whole-sentence-within-source/1, state=read, size=500, short_tail=merge_previous_or_keep_thin; sampling.piece_count=41; sampling.pieces=sequence count=41 @ references.object-ch1.reference_context.sampling.pieces; sampling.lexical_windows=sequence count=84 @ references.object-ch1.reference_context.sampling.lexical_windows tail_states={'present': 76, 'absent': 8} states={'measured': 84}; sampling.partition_evidence=state=no_band, reason=missing_independent_partitions
+  trace original: channels=11 @ references.object-ch1.traces.original
+  trace draft: channels=11 @ references.object-ch1.traces.draft
+NEXT  uv run tools/voice/voice.py read /tmp/cybernetics_work/writer/THE_REGULATORS_MODEL.v2.md --raw --dictionary-path /Users/rohanvinaik/Projects/SquishOS/.voice-revision/buckets/seed-20261023T020426Z/lexicon-v2/runtime-v2.json --timeout 3600.0

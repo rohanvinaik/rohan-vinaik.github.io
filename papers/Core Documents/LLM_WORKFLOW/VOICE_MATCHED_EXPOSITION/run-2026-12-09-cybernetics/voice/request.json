@@ -1,0 +1,386 @@
+{
+ "schema": "voice.composition-request/1",
+ "request_id": "cybernetics-chapter",
+ "purpose": {
+  "scope": "document",
+  "document_kind": "formal_thesis",
+  "audience": "an intelligent reader new to the project",
+  "document_point": "Explain cybernetics as a field and as he applies it, how specification complexity supplies the measure a regulator's model needs, how second-order regulation is measured and implemented through significance weighting and coherence, and why this is a means of distributed, structural, observable and deterministic intelligence.",
+  "section_job": "Carry one account from a regulator that modelled the wrong object, through the field, his application and the missing measure, to second-order regulation and structural intelligence.",
+  "reader_before": "The reader knows what feedback is and has not seen his work.",
+  "reader_after": "The reader can say what a regulator must know of what it regulates, how that is measured, and how a regulator may learn without confirming itself."
+ },
+ "catalog_path": "/tmp/cybernetics_work/voice/source-cases-copy.json",
+ "review": {
+  "state": "pending",
+  "reviewer": "agent_proposed"
+ },
+ "selected_cases": [
+  {
+   "case_id": "rohan-statement-cybernetics-20261209",
+   "role": "content",
+   "required": true
+  },
+  {
+   "case_id": "rohan-statement-cybernetics-20261209",
+   "role": "expression",
+   "required": true,
+   "unit_ids": [
+    "u1"
+   ]
+  },
+  {
+   "case_id": "rohan-note-information-theory-intuition",
+   "role": "expression",
+   "required": true,
+   "unit_ids": [
+    "u1"
+   ]
+  },
+  {
+   "case_id": "rohan-note-kind-of",
+   "role": "teaching",
+   "required": true
+  },
+  {
+   "case_id": "rohan-note-negative-specification",
+   "role": "expression",
+   "required": true,
+   "unit_ids": [
+    "u1",
+    "u2",
+    "u3",
+    "u4",
+    "u5",
+    "u7"
+   ]
+  },
+  {
+   "case_id": "rohan-note-did-a-thing",
+   "role": "expression",
+   "required": true
+  },
+  {
+   "case_id": "rohan-note-how-to-speak",
+   "role": "teaching",
+   "required": true,
+   "unit_ids": [
+    "u1",
+    "u2"
+   ]
+  },
+  {
+   "case_id": "winston-holmes-manifesto-vision",
+   "role": "register_example",
+   "required": true
+  }
+ ],
+ "content_items": [
+  {
+   "item_id": "field",
+   "kind": "claim",
+   "state": "required",
+   "reframing_allowed": true,
+   "text": "cybernetics as a field in general",
+   "source_refs": [
+    {
+     "case_id": "rohan-statement-cybernetics-20261209",
+     "unit_id": "u1"
+    }
+   ],
+   "approved_by": "rohan_vinaik:statement_2026-12-09"
+  },
+  {
+   "item_id": "apply",
+   "kind": "claim",
+   "state": "required",
+   "reframing_allowed": true,
+   "text": "how I apply it",
+   "source_refs": [
+    {
+     "case_id": "rohan-statement-cybernetics-20261209",
+     "unit_id": "u1"
+    }
+   ],
+   "approved_by": "rohan_vinaik:statement_2026-12-09"
+  },
+  {
+   "item_id": "missing",
+   "kind": "claim",
+   "state": "required",
+   "reframing_allowed": true,
+   "text": "my \"specification complexity\" work is a core missing element that makes cybernetics a much more effective and useful/workable system",
+   "source_refs": [
+    {
+     "case_id": "rohan-statement-cybernetics-20261209",
+     "unit_id": "u1"
+    }
+   ],
+   "approved_by": "rohan_vinaik:statement_2026-12-09"
+  },
+  {
+   "item_id": "second-order",
+   "kind": "claim",
+   "state": "required",
+   "reframing_allowed": true,
+   "text": "measures and balances how to measure and implement 2nd order cybernetics regulation and control systems",
+   "source_refs": [
+    {
+     "case_id": "rohan-statement-cybernetics-20261209",
+     "unit_id": "u1"
+    }
+   ],
+   "approved_by": "rohan_vinaik:statement_2026-12-09"
+  },
+  {
+   "item_id": "sw-coherence",
+   "kind": "claim",
+   "state": "required",
+   "reframing_allowed": true,
+   "text": "through work like \"significance weighting\" and my coherence work in general",
+   "source_refs": [
+    {
+     "case_id": "rohan-statement-cybernetics-20261209",
+     "unit_id": "u1"
+    }
+   ],
+   "approved_by": "rohan_vinaik:statement_2026-12-09"
+  },
+  {
+   "item_id": "structural",
+   "kind": "claim",
+   "state": "required",
+   "reframing_allowed": true,
+   "text": "in the modern day, with LLMs and neural nets in vogue, cybernetics approaches like this (and my general approach from the whole soviet science document) offer a useful, powerful means of building distributed, structural intelligence that is observable and determinisitc",
+   "source_refs": [
+    {
+     "case_id": "rohan-statement-cybernetics-20261209",
+     "unit_id": "u1"
+    }
+   ],
+   "approved_by": "rohan_vinaik:statement_2026-12-09"
+  },
+  {
+   "item_id": "information",
+   "kind": "claim",
+   "state": "required",
+   "reframing_allowed": true,
+   "text": "a reflection of my overall approach to information theory and machine intelligence",
+   "source_refs": [
+    {
+     "case_id": "rohan-statement-cybernetics-20261209",
+     "unit_id": "u1"
+    }
+   ],
+   "approved_by": "rohan_vinaik:statement_2026-12-09"
+  }
+ ],
+ "narrative": {
+  "dependencies_in": [
+   "statement"
+  ],
+  "dependencies_out": [
+   "chapter"
+  ],
+  "parts": [
+   {
+    "part_id": "question",
+    "job": "Open on a regulator that held a model of the wrong object and state the chapter's question.",
+    "reader_before": "The reader holds what the previous part taught.",
+    "reader_after": "The reader holds this part's point and is ready for the next.",
+    "dependencies_in": [
+     "statement"
+    ],
+    "dependencies_out": [
+     "question-done"
+    ]
+   },
+   {
+    "part_id": "field",
+    "job": "Teach cybernetics as a field: feedback, ultrastability, requisite variety, the good regulator, second-order, Soviet cybernetics.",
+    "reader_before": "The reader holds what the previous part taught.",
+    "reader_after": "The reader holds this part's point and is ready for the next.",
+    "dependencies_in": [
+     "question-done"
+    ],
+    "dependencies_out": [
+     "field-done"
+    ]
+   },
+   {
+    "part_id": "apply",
+    "job": "Show how he applies it: constraint as generative, developmental regulation, the fleet clearinghouse.",
+    "reader_before": "The reader holds what the previous part taught.",
+    "reader_after": "The reader holds this part's point and is ready for the next.",
+    "dependencies_in": [
+     "field-done"
+    ],
+    "dependencies_out": [
+     "apply-done"
+    ]
+   },
+   {
+    "part_id": "missing",
+    "job": "Teach specification complexity as the measure of how far a regulator's model is pinned.",
+    "reader_before": "The reader holds what the previous part taught.",
+    "reader_after": "The reader holds this part's point and is ready for the next.",
+    "dependencies_in": [
+     "apply-done"
+    ],
+    "dependencies_out": [
+     "missing-done"
+    ]
+   },
+   {
+    "part_id": "second-order",
+    "job": "Teach second-order regulation, the observer and the second loop, joined by the guard; and its implementation.",
+    "reader_before": "The reader holds what the previous part taught.",
+    "reader_after": "The reader holds this part's point and is ready for the next.",
+    "dependencies_in": [
+     "missing-done"
+    ],
+    "dependencies_out": [
+     "second-order-done"
+    ]
+   },
+   {
+    "part_id": "significance",
+    "job": "Teach significance weighting as what tells a regulator which of its observations matter.",
+    "reader_before": "The reader holds what the previous part taught.",
+    "reader_after": "The reader holds this part's point and is ready for the next.",
+    "dependencies_in": [
+     "second-order-done"
+    ],
+    "dependencies_out": [
+     "significance-done"
+    ]
+   },
+   {
+    "part_id": "coherence",
+    "job": "Teach his coherence operators, each in its own terms, as what licenses a conclusion.",
+    "reader_before": "The reader holds what the previous part taught.",
+    "reader_after": "The reader holds this part's point and is ready for the next.",
+    "dependencies_in": [
+     "significance-done"
+    ],
+    "dependencies_out": [
+     "coherence-done"
+    ]
+   },
+   {
+    "part_id": "structural",
+    "job": "Teach why this is distributed, structural, observable, deterministic intelligence alongside LLMs.",
+    "reader_before": "The reader holds what the previous part taught.",
+    "reader_after": "The reader holds this part's point and is ready for the next.",
+    "dependencies_in": [
+     "coherence-done"
+    ],
+    "dependencies_out": [
+     "structural-done"
+    ]
+   },
+   {
+    "part_id": "information",
+    "job": "State his view of information and answer the opening question.",
+    "reader_before": "The reader holds what the previous part taught.",
+    "reader_after": "The reader holds this part's point and is ready for the next.",
+    "dependencies_in": [
+     "structural-done"
+    ],
+    "dependencies_out": [
+     "chapter"
+    ]
+   }
+  ],
+  "moves": [
+   {
+    "move_id": "wrong-model-case",
+    "kind": "familiar_case",
+    "content_ids": [
+     "field",
+     "apply"
+    ],
+    "reader_transition": "Open on a regulator that judged a machine by the wrong measure of load.",
+    "reason": "The point is visible before it is named.",
+    "guidance_refs": [
+     {
+      "case_id": "rohan-note-information-theory-intuition",
+      "unit_id": "u1"
+     }
+    ]
+   },
+   {
+    "move_id": "rule-then-rule-at-work",
+    "kind": "formal_statement",
+    "content_ids": [
+     "missing",
+     "second-order"
+    ],
+    "reader_transition": "State each measure with its conditions, then show it at work in a built system.",
+    "reason": "Each principle is taught with the case that carries its mechanism.",
+    "guidance_refs": [
+     {
+      "case_id": "rohan-note-negative-specification",
+      "unit_id": "u1"
+     }
+    ]
+   },
+   {
+    "move_id": "contrast-case",
+    "kind": "contrast",
+    "content_ids": [
+     "sw-coherence",
+     "structural"
+    ],
+    "reader_transition": "Set a self-confirming controller beside one taught only from outside itself.",
+    "reason": "The guard is clearest against its failure.",
+    "guidance_refs": [
+     {
+      "case_id": "rohan-note-how-to-speak",
+      "unit_id": "u1"
+     }
+    ]
+   },
+   {
+    "move_id": "answer",
+    "kind": "return_to_example",
+    "content_ids": [
+     "information"
+    ],
+    "reader_transition": "Return to the opening question and answer it.",
+    "reason": "The close answers the opening.",
+    "guidance_refs": [
+     {
+      "case_id": "rohan-note-information-theory-intuition",
+      "unit_id": "u1"
+     }
+    ]
+   }
+  ]
+ },
+ "axis_intents": [
+  {
+   "axis_id": "register.formality",
+   "change_from_content_source": "increase",
+   "target_description": "Professional thesis prose that keeps his concepts intelligible.",
+   "reason": "Formal chapter in the register of the Genesis Manifesto.",
+   "required": false
+  },
+  {
+   "axis_id": "rhetoric.adversarial_force",
+   "change_from_content_source": "decrease",
+   "target_description": "Teaching, not arguing.",
+   "reason": "The chapter explains.",
+   "required": false
+  }
+ ],
+ "lexicon_identity": "59088e8dc7bca2a75ef82ab0239a0659601f56945f860793fb8ac987a3a982a5",
+ "evidence_ids": [
+  "rohan-conversational-explanatory",
+  "rohan-formal-argumentative-neutral",
+  "winston-holmes-manifesto-vision"
+ ],
+ "heldout_case_ids": [
+  "accepted-v7-s35"
+ ]
+}
