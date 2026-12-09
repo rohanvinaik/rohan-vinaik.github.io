@@ -43,3 +43,20 @@ system; the SquishOS second loop, Ashby's ultrastability and his developmental l
 regulation; or both), he chose "Both, joined", the option worded: "Second-order means the system observing and
 regulating its own regulation: von Foerster's observer-in-the-loop, made workable by your second loop, with the guard (a
 controller can't teach itself) as the join."
+
+**2026-12-09, the question list: answer from his sources, not by asking.** Shown a list of 14 questions after the
+draft, he asked: "These are a lot of questions. Does this require me to rule on them, or are they answerable from
+things i've said before and/or in other projects in my prompts, or in my theses?" Shown that twelve are settled by the
+workflow guide's own rules (§17 each source's status in its own setting, §18 manuscript versions, §20 code over a
+lagging thesis), his earlier rulings and the first run's precedent, and the remaining two are the lead's calls, he
+answered: "Yes". Applied: the σ-cybernetics link stated as his thesis from his 2026-12-09 statement; the July 2026
+Specification Complexity manuscript followed; Axiom 3 read as developmental with the Writeup's wording beside it; each
+source's status given in its own setting (H¹ = 0, the Computational Noether theorem, the Pesin band-rate result);
+what the code builds stated where a thesis lags it; both TriageGeist objects named as the project names them;
+constructed examples kept and marked; quotations of him attributed to "the operator", SquishOS's own word, and
+fewer of them by role.
+
+**2026-12-09, the boundary of that ruling.** Asked, for a slot that holds one status (e.g. the closing table's Status
+cell for H¹ = 0) where his sources disagree, whether to list every source's status or ask him: "Ask please". So: a
+discrepancy his sources settle is settled from them; where a single-status slot must take one of his sources'
+disagreeing statuses, he is asked.

@@ -26,12 +26,12 @@ can be inspected, pinned and corrected from outside.
 ## The Question
 
 A workstation is asked to take a share of a fleet's work. It is the most powerful machine in a set of five, and it is
-the one the designer sits at. A controller written for the fleet judges each node's occupancy by its load average
-against its core count, which is the habit of a Linux server, and by that rule the workstation is overloaded whenever
-the load passes the number of its cores. The designer has watched the machine "work fine with a load over 300." The
-controller would have pushed work off a machine that was not strained, and kept the machine from doing the work it
-does best. The designer's correction was that load "should be *normalized*": "each computer's assessed
-occupancy/'load' should reflect what actually impacts its performance."
+the one he sits at. A controller written for the fleet judges each node's occupancy by its load average against its
+core count, which is the habit of a Linux server, and by that rule the workstation is overloaded whenever the load
+passes the number of its cores. He has watched the machine "work fine with a load over 300." The controller would have
+pushed work off a machine that was not strained, and kept the machine from doing the work it does best. His correction
+was that load "should be *normalized*": "each computer's assessed occupancy/'load' should reflect what actually
+impacts its performance."
 
 Nothing in the controller was wrong as a controller. It sensed, compared with a setpoint, and acted, and it did so
 consistently. What was wrong was the model it held of the thing it regulated. It took a count of runnable tasks to be
@@ -44,7 +44,7 @@ without fooling itself? The first part is the old question of what a controller'
 a measure of how far a model is pinned, and the third asks what may teach a regulator that regulates its own
 regulation. The last section answers all three together.
 
-The case was settled from outside. The correction came from the designer, who held a fact the controller did not, and
+The case was settled from outside. The correction came from the operator, who held a fact the controller did not, and
 the controller could not have found it by consulting its own readings of load. In the terms of §4 that is a teacher's
 call, made independently of the thing it teaches. The fleet's control system now measures in place of a core-count
 rule: a node's strain as the slowdown of its own work against its unloaded baseline, its memory pressure, and whether
@@ -93,12 +93,12 @@ means a theorem checked in Lean. **Stated** means a definition, an axiom or a re
 **Asserted** means a move the source makes and argues and does not prove. **Measured** means a quantity found on data.
 **Conjectured** means a claim the source marks as open. **Designed** means a mechanism the source specifies and has
 not built, **built** means one that runs, and **built and tested** means one that runs under a test suite. Where a
-mechanism is built and tested but its live runs have not been made, we say so. Provenance is marked once, here. The
-designer's own words are quoted and said to be his. A reading of them that he was shown and approved is called a
-reading he approved. A formula or a threshold proposed by Codex, a language model consulted for readings of the
-dynamics, or by the lead of the build, the agent that wrote the specification with him, is named as theirs, since his
-words do not state it. The account's own readings are introduced by the phrase "the account here reads", and a status
-label means what it says in its source. Figure 1 gives the route.
+mechanism is built and tested but its live runs have not been made, we say so. Provenance is marked once, here. His
+own words are quoted. A reading of them that he was shown and approved is called a reading he approved. A formula or a
+threshold proposed by Codex, a language model consulted for readings of the dynamics, or by the lead of the build, the
+agent that wrote the specification with him, is named as theirs, since his words do not state it. The account's own
+readings are introduced by the phrase "the account here reads", and a status label means what it says in its source.
+Figure 1 gives the route.
 
 ```
  WHAT MUST A REGULATOR KNOW, AND HOW DOES IT KNOW IT KNOWS ENOUGH?
@@ -260,13 +260,13 @@ observer-relative) property." These sentences set the framework against the fiel
 They show that the phrase has a sense in the account before it has a measure: the observer is in the system, and the
 observer's frame can be measured.
 
-Asked which sense the chapter should build on, the designer chose "Both, joined." The option he chose was worded:
+Asked which sense the chapter should build on, the operator chose "Both, joined." The option he chose was worded:
 "Second-order means the system observing and regulating its own regulation: von Foerster's observer-in-the-loop, made
 workable by your second loop, with the guard (a controller can't teach itself) as the join." The two senses are named
 there. In the first, the observer is part of the plant it describes, as above. In the second, a loop regulates the
-regulator: it changes the parameters of the first loop, as Ashby's second loop does (§1.1), and in the designer's
-developmental reading it acts on the way the deviation grows (§1.4). The guard is the rule that a controller cannot
-teach itself. §4 takes each sense and shows how the guard joins them.
+regulator: it changes the parameters of the first loop, as Ashby's second loop does (§1.1), and in his developmental
+reading it acts on the way the deviation grows (§1.4). The guard is the rule that a controller cannot teach itself. §4
+takes each sense and shows how the guard joins them.
 
 ### 1.4 The Soviet Wave
 
@@ -274,8 +274,8 @@ Cybernetics took a different course in the Soviet Union. It was attacked in the 
 second wave was a program of building. Kitov and Glushkov proposed large networks of computers for economic
 management, of which the best known is the OGAS project of the early 1960s, and Pospelov and others developed
 situational control for systems whose models cannot be written in full. That is general knowledge of the field, and
-the account does not rest on it. What the account uses is the designer's reading of the difference between the two
-waves, in the Soviet-science document of April 2026.
+the account does not rest on it. What the account uses is his reading of the difference between the two waves, in the
+Soviet-science document of April 2026.
 
 That document is a position paper and says so. It cites no primary source for the split it draws. Its reading is this.
 Wiener's cybernetics, "the Western founding document," is homeostatic: "Systems maintain equilibrium against
@@ -284,31 +284,30 @@ Pospelov and the OGAS theorists, is developmental: "Systems evolve their control
 resolution. The feedback loop is not a stabilizer; it is a driver of structural change." Glushkov's macroconveyor
 principle is stated as the design rule that goes with it: "computation should be pipelined across heterogeneous nodes
 with no single control bottleneck — coordination emerges from local information exchange." Whether the second wave
-held these views is a matter for the historians of the field. The reading is the designer's own, and the account
-builds on it.
+held these views is a matter for the historians of the field. The reading is his own, and the account builds on it.
 
 The reading meets Ashby's work at a precise point. Ultrastability is a second loop, and in the document's terms it is
 homeostatic in origin, since the Homeostat acts until its essential variables return to bounds and then rests. The
 developmental reading asks for more of the second loop. It acts on a change in the way the deviation grows, a point
 that §2 states as an axiom and §4 builds, and what it changes is the control structure itself, not only a parameter
-that is searched until a bound is met. We keep the two apart. The first is Ashby's, and the second is the designer's.
+that is searched until a bound is met. We keep the two apart. The first is Ashby's, and the second is his.
 
 ### 1.5 What the Field Leaves Open
 
 Three results stand in the field as we have stated them. A loop corrects a deviation (Wiener, 1948). A regulator needs
 at least as much variety as the disturbances it must hold (Ashby, 1956), and a second loop can change the first when
 an essential variable leaves its bounds (Ashby, 1952). A regulator that is good must be a model of what it regulates
-(Conant and Ashby, 1970). An observer is among the things it describes (von Foerster, 2003), and in the designer's
-reading the second wave of the field makes regulation developmental, a driver of structural change.
+(Conant and Ashby, 1970). An observer is among the things it describes (von Foerster, 2003), and in his reading the
+second wave of the field makes regulation developmental, a driver of structural change.
 
-The account here reads these as leaving one question open. No source of the designer's states it. Requisite variety
-says how much variety a regulator needs, and the good-regulator theorem says it must hold a model. Neither says how
-much observation pins that model down, or how the regulator knows that its model is complete. A regulator that has
-seen a thousand disturbances and answered them all well has not thereby shown that its model is the right one. The
-load-300 controller had seen a great many loads on Linux servers. The question is a question of measurement: how many
-distinguishing observations fix a model among the lawful models that could stand in its place, and which of those
-models remain. It is also a question of constraint, since what makes a rival lawful or not is a condition on the
-plant, and a condition on the plant is what a constraint is.
+The account here reads these as leaving one question open. No source of his states it. Requisite variety says how much
+variety a regulator needs, and the good-regulator theorem says it must hold a model. Neither says how much observation
+pins that model down, or how the regulator knows that its model is complete. A regulator that has seen a thousand
+disturbances and answered them all well has not thereby shown that its model is the right one. The load-300 controller
+had seen a great many loads on Linux servers. The question is a question of measurement: how many distinguishing
+observations fix a model among the lawful models that could stand in its place, and which of those models remain. It
+is also a question of constraint, since what makes a rival lawful or not is a condition on the plant, and a condition
+on the plant is what a constraint is.
 
 A measure of the first half exists, and it was built for programs. §2 shows the regulator it will be applied to, and
 §3 states the measure.
@@ -321,13 +320,13 @@ hold a field would need far more variety than the thermostat has. The account ta
 principle of application. A constraint on a system is the generative element in its regulation, since what the
 constraint removes need not be corrected afterward.
 
-The Soviet-science document states the principle in a sentence that the account keeps as the designer's own:
-"Constraints are not limitations on a system. They are the generative mechanism by which the system does anything at
-all." The document's illustration is an old Soviet lens whose field curvature gives a swirling blur around a subject.
-The curvature "is not a defect that escaped correction. It is the specification." The aberration is a lawful
-consequence of the glass and of its design, and a photographer who works with it takes what the lens does and builds
-on it. The document sets this against what it calls the consistent Western error, treating constraints as costs to be
-minimized and not as resources to be structured.
+The Soviet-science document states the principle in a sentence that the account keeps as his own: "Constraints are not
+limitations on a system. They are the generative mechanism by which the system does anything at all." The document's
+illustration is an old Soviet lens whose field curvature gives a swirling blur around a subject. The curvature "is not
+a defect that escaped correction. It is the specification." The aberration is a lawful consequence of the glass and of
+its design, and a photographer who works with it takes what the lens does and builds on it. The document sets this
+against what it calls the consistent Western error, treating constraints as costs to be minimized and not as resources
+to be structured.
 
 ### 2.1 Constraint, and Computation as the Trajectory of a Constrained Substrate
 
@@ -339,7 +338,12 @@ $I$ for an information structure and $P$ for a precision weighting of the constr
 is the tuple $(S, C, E, \Phi, R, I, P)$, and its computation is $R = \Phi(S \,\Vert\, C, E, I, P)$. The thesis states
 this as a formalism and states its first axiom: computation is the evolution of a constrained substrate toward a
 residual function, guided by entropy minimization and information preservation. These are definitions and axioms, and
-the thesis gives them that status.
+the thesis gives them that status. The Foundations also state a Computational Noether theorem (Theorem 11.1): for a
+differentiable symmetry transformation $T$ that leaves the constraints invariant, $c_i(T(\omega)) = c_i(\omega)$,
+there exists a conserved computational quantity $Q_T$ with $dQ_T/dt = 0$. The Foundations give no proof text for it.
+The Soviet-science document calls it proven. The COEC Thesis states the invariance condition as a definition and
+announces a worked example in a morphogen gradient, which the section does not contain. We give each source's status
+in its own setting and choose none.
 
 A constraint $c_i : \Omega_S \to [0,1]$ gives the degree to which a state satisfies it, and the effective state space
 under a threshold $\theta_i$ for each constraint is
@@ -356,10 +360,10 @@ The move that follows is elimination. The Soviet-science document names it the u
 is easier to confidently eliminate impossibilities than to directly identify solutions." The answer space is collapsed
 by progressive elimination and not searched. Its standard case is Monty Hall, where the opened door says which of the
 two others the car is not behind and the pair's two chances in three rest on the one door left (OBJ, §1.5). The
-document asserts the move in each of the program's domains, and the account takes it as the designer's statement of
-how constraint does its work. In Ashby's terms the move is variety attenuation. A constraint that removes a set of
+document asserts the move in each of the program's domains, and the account takes it as his statement of how
+constraint does its work. In Ashby's terms the move is variety attenuation. A constraint that removes a set of
 admissible states before a choice is made lowers the variety that the regulator must match. The specification of the
-fleet's control system, whose words are the lead's and not the designer's, says so in these terms of a declared role.
+fleet's control system, whose words are the lead's and not the operator's, says so in these terms of a declared role.
 
 ### 2.2 Developmental, Not Only Homeostatic
 
@@ -376,10 +380,10 @@ it, and the Writeup on constraint-oriented emergent computation, which gives a l
 the trigger among the hypotheses to validate. A related class, AP-COEC, states that an adaptive-plastic system
 modifies its own constraints: $dC/dt = g(S, C, E)$.
 
-Here the account reads Axiom 3 as the Soviet-science document does, as the designer's reading. The document does not
-take the threshold to detect a deviation from equilibrium. It takes it to detect "*acceleration of deviation*": "The
-system responds to its own displacement rate changing — Wiener's cybernetics listening to the second derivative, not
-the first." The Writeup's own phrasing differs: it states the goal of the response as a return of $d^2S/dt^2$ to zero,
+Here the account reads Axiom 3 as the Soviet-science document does, and the reading is his. The document does not take
+the threshold to detect a deviation from equilibrium. It takes it to detect "*acceleration of deviation*": "The system
+responds to its own displacement rate changing — Wiener's cybernetics listening to the second derivative, not the
+first." The Writeup's own phrasing differs: it states the goal of the response as a return of $d^2S/dt^2$ to zero,
 which it calls cognitive equilibrium, and it describes its linear model of the response as negative feedback, in which
 "increasing disorder triggers constraint strengthening." We state Axiom 3 as the thesis states it and the
 developmental reading as the document does, and we do not reconcile them.
@@ -393,21 +397,20 @@ of the quantity regulated, which the developmental loop of §4 acts on.
 
 The account has one worked instance, built in a personal operating system for physical space, SquishOS, whose parts
 are five computers of different ages and strengths and which treats the set of them as one computer that exists only
-while it computes. The control system that decides who does what is the clearinghouse, and the designer's name for the
-whole of it is the cybernetic brain. We take the designer's words first, from the record in which they were given, and
-then the equations.
+while it computes. The control system that decides who does what is the clearinghouse, and his name for the whole of
+it is the cybernetic brain. We take his words first, from the record in which they were given, and then the equations.
 
-The designer's description of the project, on 2026-12-05, was: "Very much a cybernetics-style project, a
-constraint/logic propagation controls-system style build. Almost like a water treatment plant or a nuclear reactor,
-but for information instead of water or heat. Very reminiscent of the 'Homeostat' project I built." Homeostat, in his
-usage, is his own project, an engine that reads the single coupled mechanism beneath a set of symptoms and offers
-hypotheses to interrogate and not diagnoses. It is named for Ashby's machine "because the thing under study is
-regulation," and we meet it again in §6. The next day he fixed where the decisions sit: "'Central' here means a
-central 'clearinghouse'; all compute decisions come here, and the *controller loop* is the 'central' system. Not a
-central controller." The decision logic stays with the most powerful node, which he named the Captain on what he
-called a Davy Jones principle, "there must always be a Captain," and today the Captain is the laptop he works at. A
-second machine, the Mac Pro, is the lieutenant and takes the decision seat while the Captain is not active, which he
-glossed as completely unable to be activated, and if it is usable in any way it is active.
+His description of the project, on 2026-12-05, was: "Very much a cybernetics-style project, a constraint/logic
+propagation controls-system style build. Almost like a water treatment plant or a nuclear reactor, but for information
+instead of water or heat. Very reminiscent of the 'Homeostat' project I built." Homeostat, in his usage, is his own
+project, an engine that reads the single coupled mechanism beneath a set of symptoms and offers hypotheses to
+interrogate and not diagnoses. It is named for Ashby's machine "because the thing under study is regulation," and we
+meet it again in §6. The next day he fixed where the decisions sit: "'Central' here means a central 'clearinghouse';
+all compute decisions come here, and the *controller loop* is the 'central' system. Not a central controller." The
+decision logic stays with the most powerful node, which he named the Captain on what he called a Davy Jones principle,
+"there must always be a Captain," and today the Captain is the laptop he works at. A second machine, the Mac Pro, is
+the lieutenant and takes the decision seat while the Captain is not active, which he glossed as completely unable to
+be activated, and if it is usable in any way it is active.
 
 What the controller is to achieve he stated as a whole. Work should go to the other computers "when using these other
 computers can help, can make work faster in TOTALITY (not every specific task faster, that would never allow the older
@@ -422,13 +425,12 @@ fitted parameter, it's a dynamical equation, coherence, etc."
 
 The specification of the clearinghouse writes these words as a small set of equations. We give them as the
 specification writes them. We say now that every formula below is of the third kind named in The Question: Codex or
-the lead of the build proposed it from the designer's words, and the designer's words do not state it. His words fix
-three things the equations carry, a balance that accumulates, a price with three regimes that stays finite at
-overload, and a quantity that is carried and never reset. The designer was shown the mapping from his words to the
-dynamics and asked for the math to be worked out by Codex: "Yes, but also quickly get codex to work on the actual
-math, the dynamics, with ALL these sources put together." The equations are therefore Codex's. The lead's readings of
-Codex's seven open choices were each approved with "Good. Agreed," and the revised specification with "Yes please,
-looks good."
+the lead of the build proposed it from his words, and his words do not state it. His words fix three things the
+equations carry, a balance that accumulates, a price with three regimes that stays finite at overload, and a quantity
+that is carried and never reset. The operator was shown the mapping from his words to the dynamics and asked for the
+math to be worked out by Codex: "Yes, but also quickly get codex to work on the actual math, the dynamics, with ALL
+these sources put together." The equations are therefore Codex's. The lead's readings of Codex's seven open choices
+were each approved with "Good. Agreed," and the revised specification with "Yes please, looks good."
 
 For each node and class of work, the work balance moves as
 $$W' = W + A - S_{\mathrm{done}} - X + \Delta E,$$
@@ -443,27 +445,27 @@ $$D' = \max\bigl(0,\; D + \Delta t\,(h_* - h_C)\bigr),$$
 over a segment of constant rates. This is a reflected integral. A shortfall adds to $D$, a surplus takes from it, and
 the reflection discards surplus when the deficit is already zero, so a machine cannot bank idleness against a later
 overload. The specification carries the state from round to round and never resets it, "because resetting it would
-erase the effect the controller is meant to see." That is the designer's "integral," of which he said: "I'm being
-literal with the 'integral' thing." One brief burst and a long shortfall may show the same instantaneous strain and
-leave very different deficits, and the controller acts on the deficit.
+erase the effect the controller is meant to see." That is his "integral," of which he said: "I'm being literal with
+the 'integral' thing." One brief burst and a long shortfall may show the same instantaneous strain and leave very
+different deficits, and the controller acts on the deficit.
 
 The price of the deficit has the three parts that his "disjoint function" names. With breakpoints $a < b$ and a small
 constant price $\varepsilon$ below $a$ and a top marginal price $p_{\mathrm{top}}$ above $b$ (the specification writes
 it $\mu$, which we keep for SC's mutation policy),
 $$\phi'(D) = \begin{cases} \varepsilon & D \le a,\\ \varepsilon + (p_{\mathrm{top}} - \varepsilon)\,\dfrac{D - a}{b - a} & a < D < b,\\ p_{\mathrm{top}} & D \ge b,\end{cases} \qquad \phi(0) = 0,$$
-with $0 < \varepsilon \le p_{\mathrm{top}}$ and $0 \le a < b$, the rule the code checks of its parameters, so that
-$\phi$ is continuous, convex, finite for every finite deficit and linear in the overflow, and a necessary overload
-stays feasible at a finite price. The price below $a$ is small and not zero, by a reading of his "free use at low
-cost" that he approved ("Good. Agreed") after the first form had set it to zero. A plan for a job set is then compared
-with a rival by the priority-weighted total flow time, which is the reading of "faster in TOTALITY" he approved, plus
-the exposure of the reserve. Write $\mathcal{J}$ for the job set, $w_j$ for the priority weight of job $j$ (1 for
-normal, a larger provisional weight for high), $r_j$ for its release time, $C_j(\omega)$ for its completion time in a
-scenario $\omega$, and $T$ for the horizon. Then $J(P; \omega) = \sum_{j \in \mathcal{J}} w_j\,(C_j(\omega) - r_j) +
-\int_0^T \phi\bigl(D_C(t; \omega)\bigr)\,dt$. A plan replaces the incumbent $Q$ only if the largest difference $J(P;
-\omega) - J(Q; \omega)$ over a set of scenarios is below zero, the incumbent stays if the smallest is above zero, and
-if the range includes zero the comparison is undecided and the declared fallback dispatches. The controller never
-holds a job. The breakpoints, the prices and the weight on high priority are provisional values to be set from
-measured traces, and they are not constants of the account.
+with $0 < \varepsilon \le p_{\mathrm{top}}$ and $0 \le a < b$, the rule the code checks of its parameters. The
+function $\phi$ is continuous, convex, finite for every finite deficit and linear in the overflow, and a necessary
+overload stays feasible at a finite price. The price below $a$ is small and not zero, by a reading of his "free use at
+low cost" that he approved ("Good. Agreed") after the first form had set it to zero. A plan for a job set is then
+compared with a rival by the priority-weighted total flow time, which is the reading of "faster in TOTALITY" he
+approved, plus the exposure of the reserve. Write $\mathcal{J}$ for the job set, $w_j$ for the priority weight of job
+$j$ (1 for normal, a larger provisional weight for high), $r_j$ for its release time, $C_j(\omega)$ for its completion
+time in a scenario $\omega$, and $T$ for the horizon. Then $J(P; \omega) = \sum_{j \in \mathcal{J}} w_j\,(C_j(\omega)
+- r_j) + \int_0^T \phi\bigl(D_C(t; \omega)\bigr)\,dt$. A plan replaces the incumbent $Q$ only if the largest
+difference $J(P; \omega) - J(Q; \omega)$ over a set of scenarios is below zero. The incumbent stays if the smallest is
+above zero. If the range includes zero, the comparison is undecided and the declared fallback dispatches. The
+controller never holds a job. The breakpoints, the prices and the weight on high priority are provisional values to be
+set from measured traces, and they are not constants of the account.
 
 The one-off stream shows how the integral does its work. A local one-off of duration $\tau$ draws on the reserve at
 rate $\delta$, and a gap $g$ of surplus headroom $\rho$ follows. The deficit becomes $D' = \max(0,\; D + \delta\tau -
@@ -492,14 +494,14 @@ the carried state to price what remains.
 
 The status of this is as the specification's progress record gives it, and we state it exactly. The state laws, the
 three-part price, the plan comparison and the developmental loop of §4 are **built and tested**. The first controller,
-with its load share, its soft-limit gate and its slot reserve, has been removed from the source (commit 9bcbdede); the
-designer said "Do it" to that removal once the new controller passed its acceptance, and it was made. The live runs
-have not been made. Of the live runs, the profiling of the five nodes was run, and the sweep for the swap knee did not
-complete on any of them. The live controller deciding on a measured headroom and the live developmental loop were not
-run. A real installation has no measured headroom recorded yet, so the controller reads it as unknown and dispatches
-the declared fallback. The certified band of §4 is a specification and is not built. The wear that §2.4 describes is
-read as unknown: for every node but the laptop by the specification's own rule, and for the laptop because the record
-holds no matched pair of settled measurements to read it from.
+with its load share, its soft-limit gate and its slot reserve, has been removed from the source (commit 9bcbdede); he
+said "Do it" to that removal once the new controller passed its acceptance, and it was made. The live runs have not
+been made. Of the live runs, the profiling of the five nodes was run, and the sweep for the swap knee did not complete
+on any of them. The live controller deciding on a measured headroom and the live developmental loop were not run. A
+real installation has no measured headroom recorded yet, so the controller reads it as unknown and dispatches the
+declared fallback. The certified band of §4 is a specification and is not built. The wear that §2.4 describes is read
+as unknown: for every node but the laptop by the specification's own rule, and for the laptop because the record holds
+no matched pair of settled measurements to read it from.
 
 ### 2.4 Laws, Not Lookups: Ephemeris and Kami
 
@@ -536,14 +538,14 @@ Codex objected to taking such a residual as a bound on error, since distinct tra
 it keeps Ephemeris's claim for Ephemeris's own system and does not make it the specification's position. The certified
 band that would set the controller's horizon and its cadence in Ephemeris's manner is specified and not built.
 
-Kami extends the pattern to the machine itself. The designer's principle, from 2026-11-13, is that "wear is physics,
-not noise." A computer is to be "modeled as a perfect physical representation of the laws of physics and
-thermodynamics, as Ephemeris models it." Where it degrades, "that shows up not as 'noise', but as a computable
-element." Dust in the fins and drying paste are slow variables with their own dynamics, the operator's work is a
-forcing term, and an instrument has dynamics of its own. Kami's claim map gives each principle its standing, and for
-wear it is the lowest. Wear as a state is designed and not yet measured, in kami's claim map. Separately, kami's
-record states that no law has yet been identified from real data. The reading carries over to the controller as a
-state that is kept and a number that is refused where the record cannot support it.
+Kami extends the pattern to the machine itself. His principle, from 2026-11-13, is that "wear is physics, not noise."
+A computer is to be "modeled as a perfect physical representation of the laws of physics and thermodynamics, as
+Ephemeris models it." Where it degrades, "that shows up not as 'noise', but as a computable element." Dust in the fins
+and drying paste are slow variables with their own dynamics, the operator's work is a forcing term, and an instrument
+has dynamics of its own. Kami's claim map gives each principle its standing, and for wear it is the lowest. Wear as a
+state is designed and not yet measured, in kami's claim map. Separately, kami's record states that no law has yet been
+identified from real data. The reading carries over to the controller as a state that is kept and a number that is
+refused where the record cannot support it.
 
 The brain works only if each regulator in it knows what it holds, and the measure of that is not in the field of §1,
 nor in the equations above. The account takes it from a paper written for another purpose.
@@ -561,8 +563,9 @@ The Specification Complexity paper states the same thing in its own terms. A sur
 map of exactly those dimensions along which the program's behavior is unspecified."
 
 We call the number of tests needed to leave no survivor the **specification complexity** of the program, and SC
-defines it. The thesis of the chapter is that this quantity is the missing element of cybernetics. No paper states
-that, and this section states the quantity in the setting of its own paper before saying why.
+defines it. The thesis is the operator's, from his statement of 2026-12-09: this quantity is the missing element of
+cybernetics. No paper states it, and this section states the quantity in the setting of its own paper before saying
+why.
 
 ### 3.1 The Definition and Its Setting
 
@@ -638,7 +641,7 @@ program take to run?"
 
 Representation independence is the third result. If two programs are equivalent and there is a map from the mutants of
 the first to equivalent mutants of the second, then $\sigma(P_1, \mu) \le \sigma(P_2, \mu)$ (SC, Theorem 2.3, proved
-in Lean; the number is the same in both manuscripts, and it is the one SW cites). The paper reads this as saying that
+in Lean). The number is the same in both manuscripts, and it is the one SW cites. The paper reads this as saying that
 $\sigma$ is a property of the computation and not of its syntax, up to the structure of the mutation operator. It then
 adds in §4.5 that $\sigma$ depends on the codeword and not only on the message: two programs that compute the same
 function can differ in $\sigma$, because the mutation operator acts on syntax. We state the theorem as an inequality
@@ -671,13 +674,13 @@ Two further results govern how a specification settles, and §4 uses both. Under
 survivor count satisfies $\lvert S_i \rvert \le \lvert S_0 \rvert\,(1 - 1/\sigma)^i$ (Theorem 3.2, proved in Lean),
 and the greedy suite has at most $\sigma \cdot H(\lvert S_0 \rvert)$ tests, with $H$ the harmonic number (Theorem 3.3,
 proved). The bulk-to-tail transition says that there is a critical step $i^*$ before which every test kills at least
-two survivors, and that $i^* \le \lvert S_0 \rvert - \sigma(P,\mu)$ provided $\lvert S_0 \rvert \ge 2\sigma(P, \mu)$
-(Theorem 3.4, proved in Lean; the same number in both manuscripts). The paper's reading of it is labelled as a
-reading. In the bulk, tests kill correlated clusters of mutants, which the paper reads as statistical learning. In the
-tail, each survivor needs a test of its own, which is exact identification. The last mutants are expensive "not
-because the tester lacks ingenuity, but because the problem has changed character." The chapter *The Story of Stories*
-gave this reading as an interpretation, and we do the same. In the constructed case above the transition never occurs:
-with one test killing six rivals and one killing five, both steps are bulk.
+two survivors. It also says that $i^* \le \lvert S_0 \rvert - \sigma(P,\mu)$ provided $\lvert S_0 \rvert \ge
+2\sigma(P, \mu)$ (Theorem 3.4, proved in Lean; the same number in both manuscripts). The paper's reading of it is
+labelled as a reading. In the bulk, tests kill correlated clusters of mutants, which the paper reads as statistical
+learning. In the tail, each survivor needs a test of its own, which is exact identification. The last mutants are
+expensive "not because the tester lacks ingenuity, but because the problem has changed character." The chapter *The
+Story of Stories* gave this reading as an interpretation, and we do the same. In the constructed case above the
+transition never occurs: with one test killing six rivals and one killing five, both steps are bulk.
 
 The paper also names the survivor count a Lyapunov function of the specification process: it is nonnegative,
 nonincreasing along a trajectory of tests, and zero if and only if the specification is complete. It states this "as a
@@ -686,8 +689,8 @@ Soviet-science document reads it as more. It names the survivor count a Lyapunov
 nonincreasing along trajectories and zero if and only if specification is complete. It calls the argument for
 convergence "the COEC methodology as a formal theorem": "you do not need to simulate the trajectory to know it
 converges; you need to identify the constraint structure that guarantees convergence." These are two statements, the
-paper's remark and the designer's reading, and we keep them apart. We use the second only in the form the first
-allows: the survivor count falls as tests are added, and reaches zero when nothing is left to separate.
+paper's remark and his reading, and we keep them apart. We use the second only in the form the first allows: the
+survivor count falls as tests are added, and reaches zero when nothing is left to separate.
 
 Wesker, the tool that spends a test budget on behavioral dimensions and not on phrasings of mutants, states a bound
 that the SC paper does not contain: a greedy choice of mutants by marginal coverage retains $1 - 1/e$ of the best
@@ -714,9 +717,9 @@ functions say of the plant is carried by the measured tables and the free residu
 
 ### 3.5 The Thesis
 
-The thesis of the chapter is that specification complexity is a core missing element that makes cybernetics more
-workable. No paper of the designer's states how, and the articulation below is this chapter's, with the conditions of
-§3.1 and §3.4.
+The thesis is his, from his statement of 2026-12-09: his specification complexity work is "a core missing element that
+makes cybernetics a much more effective and useful/workable system." No paper of his states how, and the articulation
+below is this chapter's, with the conditions of §3.1 and §3.4.
 
 A good regulator must be a model of what it regulates (Conant and Ashby, 1970), and requisite variety says how much
 variety the model must be able to meet (Ashby, 1956). Neither says how many distinguishing observations pin the model
@@ -751,11 +754,11 @@ $\sigma$ measures how far a model is pinned. Second-order regulation turns that 
 
 One of the fleet's five machines, the Air, a MacBook Air laptop, stayed awake for about ten hours with its lid closed.
 The fleet's record says it was "very likely held up by the fleet's own probes over ssh." A probe is a reading, and the
-reading may have been an action on the thing it read. The designer was asked whether probing should let an idle node
-fall asleep, and he answered: "Yes, fall asleep, assuming they have the ability to be wken [sic] up as needed." The
+reading may have been an action on the thing it read. He was asked whether probing should let an idle node fall
+asleep, and he answered: "Yes, fall asleep, assuming they have the ability to be wken [sic] up as needed." The
 regulator had been part of its own plant without a place for itself in its model.
 
-We take second-order regulation in the two senses the designer chose, "Both, joined," set out in §1.3. This section
+We take second-order regulation in the two senses the operator chose, "Both, joined," set out in §1.3. This section
 states the measure that applies at this order, the observer that is inside the loop, the second loop, and the guard
 that joins them. §5 and §6 state how the regulation is carried out.
 
@@ -780,8 +783,8 @@ controller that sets priors on sub-readings. The design risk it names is that a 
 confirm its own story. The design law is a falsifiability constraint: $\sigma_{\mathrm{sem}}(T \mid \text{controller})
 > 0$, so that the controller leaves a reading that its own frame does not already settle. A degenerate controller
 reveals nothing and cannot certify identification. The formal core is proved in Lean as
-`self_confirming_cannot_certify`, and strengthened by `falsifiability_pivot`: for a strictly positive joint
-distribution $p$ on a finite product $M \times D$, the mutual information $\sum_{m,d}
+`self_confirming_cannot_certify`. It is strengthened by `falsifiability_pivot`, which says that for a strictly
+positive joint distribution $p$ on a finite product $M \times D$, the mutual information $\sum_{m,d}
 p(m,d)\log\frac{p(m,d)}{p_M(m)\,p_D(d)}$ is greater than zero if and only if some $m, d$ have $p(m,d) \ne
 p_M(m)\,p_D(d)$. SSL reads this as the answer channel being non-degenerate. SSL reports three reductions of the guard
 to this pivot, among them that $\sigma_{\mathrm{sem}} > 0$ coincides with positive expected information gain, and it
@@ -792,15 +795,15 @@ zero, and the paper marks the sample as small.
 The account here reads the constraint, carried to the regulator, in this way. A controller whose every observation
 confirms the model it already holds has $\sigma$ of the model against its rivals unchanged by those observations, and
 cannot certify its model. For the fleet it means that an estimate formed from what the controller itself did cannot
-separate its model from a rival. The designer's statement asks that the measure also balance, and the account here
-reads the balance as two quantities kept apart. The survivors of $\sigma$ are rival models of the plant, and the
-regulator drives them toward zero. The retained-plurality floor is over other sets, the lawful readings of a text in
-SSL and the shares of nodes in the fleet, and the controller keeps it above one: SSL asks that more than one rival
-reading survive. Pinning the model and retaining plurality are different pressures on different sets, and §5 and §6
-show the two at work. Significance decides which observations may teach, and coherence decides what may be concluded
-from them. The fleet builds the floor as a law named A-PLURAL. The loop that revises caps for a node's slots works on
-the cap of one size class and is never allowed to remove a node's share. A node that a finding would ban is
-specialized, and its share survives.
+separate its model from a rival. His statement asks that the measure also balance, and the account here reads the
+balance as two quantities kept apart. The survivors of $\sigma$ are rival models of the plant, and the regulator
+drives them toward zero. The retained-plurality floor is over other sets, the lawful readings of a text in SSL and the
+shares of nodes in the fleet, and the controller keeps it above one: SSL asks that more than one rival reading
+survive. Pinning the model and retaining plurality are different pressures on different sets, and §5 and §6 show the
+two at work. Significance decides which observations may teach, and coherence decides what may be concluded from them.
+The fleet builds the floor as a law named A-PLURAL. The loop that revises caps for a node's slots works on the cap of
+one size class and is never allowed to remove a node's share. A node that a finding would ban is specialized, and its
+share survives.
 
 The measure therefore does two jobs at second order. It counts what the regulator has not pinned, and it names what
 the regulator must not prune to pin it faster.
@@ -816,23 +819,23 @@ object with its own dynamics, states that "every sensor is a node": an instrumen
 dynamics of its own. Its self-checks are conservation-style identities, each of which reads *holds*, *violated* or
 *unknown*, and "a violated identity is an instrument that is lying." It carries an observer instrument that records
 the kernel log's refusal rate and kami's own cost. The reading is made inside the loop, and what it costs is read with
-it. The designer's statement of the principle for the machine is the one quoted in §2.4, that wear is a state and the
-operator's work a forcing term, and it extends to the instruments that watch.
+it. His statement of the principle for the machine is the one quoted in §2.4, that wear is a state and the operator's
+work a forcing term, and it extends to the instruments that watch.
 
-The second is to refuse the contaminated estimate. The designer asked for an audit of the fleet's control loops,
-relaying two faults that the lead of another build had found in its own read pool. One was a learned estimate that
-included the controller's own poll lag, which inflated the next poll, so that remote reads done in 23 to 120 seconds
-were noticed at 442 to 768. The other was a load guard on swap in use, a stock, where paging, a flow, was meant, which
-cut an idle node and made its slots oscillate. The audit read the code of the fleet without running anything. It found
-the second fault absent from the fleet's built code, and says that the magnitude of the lag in the fleet is unknown.
-It derived the first algebraically. With $W$ the expected work of a batch, $O$ the controller's estimate of its
-overhead, $L$ the true launch time and $F$ the fetch cost, the estimate updates as $O' = 0.7\,O + F - 0.3\,W$, which
-amplifies the fetch cost about three times where batches are short and results large. The audit calls this "a
-derivation, not a measurement." Among its other findings were a trap in the specification as written, in which a loop
-would regulate the fleet against itself, and a confirmation by per-slot seconds per unit, which fall by construction
-when a cap is cut. Its finding on the designer's own priority was superseded by his ruling: "I'm not special, my work
-should be treated like any other computing task." The fixes to the faults it found are items of the clearinghouse's
-change on feedback-loop faults, built and tested, and none has been run on the live fleet.
+The second is to refuse the contaminated estimate. He asked for an audit of the fleet's control loops, relaying two
+faults that the lead of another build had found in its own read pool. One was a learned estimate that included the
+controller's own poll lag, which inflated the next poll, so that remote reads done in 23 to 120 seconds were noticed
+at 442 to 768. The other was a load guard on swap in use, a stock, where paging, a flow, was meant, which cut an idle
+node and made its slots oscillate. The audit read the code of the fleet without running anything. It found the second
+fault absent from the fleet's built code, and says that the magnitude of the lag in the fleet is unknown. It derived
+the first algebraically. With $W$ the expected work of a batch, $O$ the controller's estimate of its overhead, $L$ the
+true launch time and $F$ the fetch cost, the estimate updates as $O' = 0.7\,O + F - 0.3\,W$. This amplifies the fetch
+cost about three times where batches are short and results large. The audit calls this "a derivation, not a
+measurement." Among its other findings were a trap in the specification as written, in which a loop would regulate the
+fleet against itself, and a confirmation by per-slot seconds per unit, which fall by construction when a cap is cut.
+Its finding on his own priority was superseded by his ruling: "I'm not special, my work should be treated like any
+other computing task." The fixes to the faults it found are items of the clearinghouse's change on feedback-loop
+faults, built and tested, and none has been run on the live fleet.
 
 A controller that includes itself in its estimates, without a place for itself in the model, reads its own effect as a
 fact about the plant. A controller that models the cost of its observing, and that confirms only from signals its
@@ -841,12 +844,12 @@ actions did not make, can use what it observes, which is the guard of §4.4.
 ### 4.3 The Second Loop
 
 Ashby's second loop searches. When an essential variable leaves its bounds, the Homeostat steps to a new setting, in
-effect at random, and acts until the variable returns (§1.1). The designer's reading of the second wave is that the
-second loop is developmental, and the clearinghouse was first specified without it. The specified dynamics of §2.3
-were a homeostatic loop: they admitted work against observed queues and headroom, and nothing in them changed the way
-they admitted. The lead's reading, put to the designer, was that the controller as specified was homeostatic where his
-work is developmental. The source, it said, is the third axiom of §2.2 and the idea of ultrastability. A second loop
-must therefore change the controller's own parameters on the acceleration of the deficit. He answered: "Yes."
+effect at random, and acts until the variable returns (§1.1). His reading of the second wave is that the second loop
+is developmental, and the clearinghouse was first specified without it. The specified dynamics of §2.3 were a
+homeostatic loop: they admitted work against observed queues and headroom, and nothing in them changed the way they
+admitted. The lead's reading, put to him, was that the controller as specified was homeostatic where his work is
+developmental. The source, it said, is the third axiom of §2.2 and the idea of ultrastability. A second loop must
+therefore change the controller's own parameters on the acceleration of the deficit. He answered: "Yes."
 
 The loop that results is Codex's realization of the axiom for a deficit that is measured. The acceleration of a
 quantity $x$ over three anchors at times $t_0 < t_1 < t_2$ is the three-point second difference
@@ -871,13 +874,13 @@ controller-induced oscillation, and it "does not prove that delayed placements s
 
 The loop's write power is classified. It may write prices, breakpoints, the tolerance, shares, forecast relations and
 routes. It may not promote a role to an active default, declare a role or a resident, or change the seats or the trust
-edges, and those need the designer. It may not write the reserve $h_*$, the interlocks, the exclusions or the no-wake
+edges, and those need the operator. It may not write the reserve $h_*$, the interlocks, the exclusions or the no-wake
 rule. The reason for the first of these is the one the specification states: "the loop cannot resolve a contradiction
-by lowering the reference against which it detected it." The reason for the role and seat classes is the designer's
-own, given when he was asked whether a future seat's key should be authorized without asking: "Ask first. The shape of
-the setup is mine to dictate, once I establish what the universe is, the cybernetic brain can take over." The lead
-read this as covering who sits in which seat and what trust edges exist. That the loop may not write the interlocks,
-the exclusions or the no-wake rule is the lead's derivation from it.
+by lowering the reference against which it detected it." The reason for the role and seat classes is his own, given
+when he was asked whether a future seat's key should be authorized without asking: "Ask first. The shape of the setup
+is mine to dictate, once I establish what the universe is, the cybernetic brain can take over." The lead read this as
+covering who sits in which seat and what trust edges exist. That the loop may not write the interlocks, the exclusions
+or the no-wake rule is the lead's derivation from it.
 
 Two second loops exist in the clearinghouse, and we name them apart. One revises the caps on a node's slots from
 measured findings, and writes only those caps. The other revises the policy of §2.3 on the acceleration of the
@@ -929,7 +932,7 @@ significance answers that.
 
 ## 5. Significance Weighting
 
-Regenesis is the designer's port of Winston's Genesis, an engine that reads a story and derives what it implies. It is
+Regenesis is the operator's port of Winston's Genesis, an engine that reads a story and derives what it implies. It is
 deterministic, and every fact it derives names the rule that produced it. Read a long story and it derives a great
 many facts, each by a chain of hops through its rules, and the engine's first scoring counted them flat. A clean doom
 reached in three hops and a deep, composed reading of a villain's character counted the same. Yet a chain in which
@@ -939,10 +942,10 @@ worth: "how improbable its N-hop reconstruction chain is by idle coincidence —
 interesting story*."
 
 We call this quantity **significance**. It is surprise, the information $-\log_2 p$ of an outcome under a model,
-turned inward on the engine's own derivations. The designer named the method for the clearinghouse in the same words
-in which he named the model: "Did you read 'significance weighting'? That's a very important paper for you to read to
-understand how we can do this right, in addition to Kami." This section states the quantity in its own paper's
-setting, then the three things that govern it, then what the clearinghouse builds under the name.
+turned inward on the engine's own derivations. He named the method for the clearinghouse in the same words in which he
+named the model: "Did you read 'significance weighting'? That's a very important paper for you to read to understand
+how we can do this right, in addition to Kami." This section states the quantity in its own paper's setting, then the
+three things that govern it, then what the clearinghouse builds under the name.
 
 ### 5.1 Depth Weighted by Branching Freedom
 
@@ -1079,16 +1082,16 @@ Significance says what to learn from. It does not say what may be concluded, and
 ## 6. Coherence
 
 Five machines, and a job to place. The job needs a capability that two of the machines lack, so they are out. One of
-the remaining three is for small batches only by a role that the designer has declared, and the job is large, so it is
+the remaining three is for small batches only by a role that the operator has declared, and the job is large, so it is
 out. Another is asleep and cannot be woken, so it is out. What remains is what every one of these facts allows
 together, and it is the same set whichever fact is applied first. If a further fact removed the last machine, the
 placement would have no admissible node, and the controller would say so and name the facts that removed each one. It
 would not pick the least bad.
 
-This is the coherence of the clearinghouse, and the designer pointed to it in his own words. "Coherence is something
-you should read up on from the 'trialledger' project's use of it," he said, and, of the controller's integral, that it
-is "a dynamical equation, coherence, etc." The word does not name one operator. It names several, each defined in its
-own project, and no source of the designer's defines a single coherence that they share.
+This is the coherence of the clearinghouse, and he pointed to it in his own words. "Coherence is something you should
+read up on from the 'trialledger' project's use of it," he said, and, of the controller's integral, that it is "a
+dynamical equation, coherence, etc." The word does not name one operator. It names several, each defined in its own
+project, and no source of his defines a single coherence that they share.
 
 The account here reads them as sharing a shape, which is not a theorem of any paper. Each operator licenses a
 conclusion only where independent constraints agree, and each names the case where they do not. Agreement is not
@@ -1099,7 +1102,7 @@ take each operator in its own project's terms and do not merge them.
 
 ### 6.1 Typed Closure
 
-TrialLedger is the designer's project for reasoning over a clinical case with typed premises, and its second layer is
+TrialLedger is the operator's project for reasoning over a clinical case with typed premises, and its second layer is
 a module named for coherence. The module states its own definition: "coordinate domains narrowed by explicitly
 supplied typed premises and declared relations." A coordinate's domain begins as every value it can take. "A premise
 narrows it only where its typed content states the coordinate's value; silence never narrows." A relation has one of
@@ -1125,13 +1128,13 @@ which for a job is a node, the values it removes, a relation kind, the facts it 
 and a time. It applies when and only when every fact it needs is in the frozen snapshot of the round, and closure
 removes values monotonically, so the result is the same for every ordering. Its codes are `coh_resolved`,
 `coh_unresolved`, `coh_unnarrowed` and `coh_conflict`, and a placement with a conflict is `certified_none` with its
-causes named. The designer's words for what this does are "flat-out removing universes of valid nodes." The
-specification states the rule between closure and dynamics in two sentences, Codex's and its own. Closure supplies the
-feasible action set, and the dynamical loop forecasts those actions and chooses among them, and "a forecast, however
-good, never reinstates a node the closure removed." The specification does not take TrialLedger's guard, on that
-finding, and defines conflict propagation so that order cannot matter. `close_nodes` and `weakest_status` are built
-and tested, with all 720 orderings of six premises giving one answer, and the specification's progress record notes
-that nothing yet calls `close_nodes` on the live path.
+causes named. His words for what this does are "flat-out removing universes of valid nodes." The specification states
+the rule between closure and dynamics in two sentences, Codex's and its own. Closure supplies the feasible action set,
+and the dynamical loop forecasts those actions and chooses among them, and "a forecast, however good, never reinstates
+a node the closure removed." The specification does not take TrialLedger's guard, on that finding, and defines
+conflict propagation so that order cannot matter. `close_nodes` and `weakest_status` are built and tested, with all
+720 orderings of six premises giving one answer, and the specification's progress record notes that nothing yet calls
+`close_nodes` on the live path.
 
 The five machines above give a case to count, constructed here and stated at the interpolated level, where strict and
 default premises are closed together. Each premise names one node, so the capability removes two nodes by two
@@ -1145,12 +1148,11 @@ conflict. The counts are the counts of the premises, checked by listing.
 
 Two things the operator does not claim are in the specification as in the module. Agreement alone assigns nothing, and
 an unresolved binding or disagreement stays unresolved and is never filled by a majority. And a premise that a
-declared relation names as a default is not made strict by the designer's approval: approval is not logical
-strictness.
+declared relation names as a default is not made strict by his approval: approval is not logical strictness.
 
 ### 6.2 Two-Sign Elimination to a Certified Nothing
 
-Homeostat is the designer's project for diagnosing a mechanism from the shadow it casts on a prior web of couplings,
+Homeostat is the operator's project for diagnosing a mechanism from the shadow it casts on a prior web of couplings,
 and it is named for Ashby's machine, "because the thing under study is regulation." Its theory text defines coherence
 in its own terms: a mechanism is coherent "when a small, structured set of constraints pins it uniquely, and that is a
 property of the mechanism, not of any cohort's frequency table." That is $\sigma$ of §3, applied to a candidate set,
@@ -1178,7 +1180,7 @@ document on negative specification, which accompanies Detective, makes, and that
 Homeostat's convergent-edges operator tallies the distinct networks that witness a coupling, never the event rows, and
 gives one of four verdicts: killed, where support and a censor both stand, censor, coupling, or abstain. Its meter is
 the coherence the account has met in *The Story of Stories*: $(c - x)/(n + m/2)$, with $c$ the confirmed outcomes, $x$
-the contradicted, $n = c + x + s$ the total with the outcomes still standing $s$, and $m = 3$ outcomes, the net
+the contradicted, $n = c + x + s$ the total with the outcomes still standing $s$, and $m = 3$ outcomes. It is the net
 confirmation of the Krichevsky and Trofimov predictor. Standing outcomes, the informational zero, dilute the meter
 toward zero and never subtract from it. The meter is built, and the optimality core of its regret bound is proved in
 Lean, as SSL records it. The meter counts outcomes equally and does not weigh a confirmation by the significance of
@@ -1194,12 +1196,15 @@ the banks' estimates, from a boost of 0.25 when the spread was small to a penalt
 project's architecture document draws the analogy to coupled oscillators that synchronize. The record of what happened
 is plainer. The project's own documentation states that per-bank phase-deviation features, built on a Kuramoto-style
 phase, were benchmarked and removed from the ensemble, and that on the regime-split cross-validation they were inert
-or negative. The variance-based confidence adjustment stayed. Homeostat's documentation says this of the layer: it
-computes a confidence-weighted variance and not a true order parameter, "assuming coherence carries signal is the same
-error as assuming a statistic does." Homeostat's own quest operator therefore builds the order parameter on phasors,
-with opposing phases subtracting and informational zeros diluting, and its ranker's trust in it "must be MEASURED (not
-assumed)." These are built. They show how the account keeps the operator: as a thing to be measured against the metric
-it serves, and removed where it does not carry signal.
+or negative. The variance-based confidence adjustment stayed. The project names two objects, and we name both as it
+does. One is the variance-banded boost in `coherence.py`, which is the adjustment above. The other is a
+confidence-weighted order parameter in `feature_engine.py`, stored as `bank_r_total`, and the project's write-up says
+that the cases routed to the language model concentrate at low values of it. Homeostat's documentation says this of
+the layer: it computes a confidence-weighted variance and not a true order parameter, "assuming coherence carries
+signal is the same error as assuming a statistic does." Homeostat's own quest operator therefore builds the order
+parameter on phasors, with opposing phases subtracting and informational zeros diluting, and its ranker's trust in it
+"must be MEASURED (not assumed)." These are built. They show how the account keeps the operator: as a thing to be
+measured against the metric it serves, and removed where it does not carry signal.
 
 A third family reads coherence over a trajectory. The data-geometry architecture states a pattern of trajectory
 disambiguation: compute the similarity of a candidate at increasing depths of decomposition. "Correct matches
@@ -1237,7 +1242,7 @@ readings and none against, and a family counts once, since the readings of one s
 down, never how many signals add up to one."
 
 Closure runs at second order too. The account here reads the developmental loop's write classes as a closure of the
-same kind over its own menu: a change that the loop may make, a change that needs the designer and a change that is
+same kind over its own menu: a change that the loop may make, a change that needs the operator and a change that is
 refused are typed premises. An attempted change that a refusal forbids is a named result and not a compromise.
 `close_nodes` is the first-order instance. These operators together make a regulator whose every decision is a
 derivation: removal by named premises, a certified nothing where the removals meet, a verdict that carries its weakest
@@ -1248,19 +1253,19 @@ next section.
 
 A project ported an engine and checked the port with a suite of its own devising. The suite passed fifty-one of
 fifty-one. A mutation tool, which did not choose its cases, read fifty-eight percent and pointed at a function that
-the suite tested at zero. The designer's account of it, in the documentation of Regenesis, is that the hand-rolled
-check "had picked its own cases. It was grading its own homework." The check had the guard's fault of §4.4 on a small
-scale, and the repair was the guard's: put the check outside the thing that generates.
+the suite tested at zero. The documentation of Regenesis records that the hand-rolled check "had picked its own cases.
+It was grading its own homework." The check had the guard's fault of §4.4 on a small scale, and the repair was the
+guard's: put the check outside the thing that generates.
 
 The current field is dominated by learned models, language models and neural networks that generate fluent output at a
 scale no hand-built system matches. The chapter does not argue about that. What the account offers is a way of
 building a regulator that is distributed, structural, observable and deterministic, and this section states what each
-of those words comes to, in the designer's terms and from the built system. The state of the field enters only as the
-place where the guard of §4.4 does its work.
+of those words comes to, in his terms and from the built system. The state of the field enters only as the place where
+the guard of §4.4 does its work.
 
 ### 7.1 The Position
 
-The designer states what kind of thing the account is in a banner that his architecture documents carry: "THIS IS
+The operator states what kind of thing the account is in a banner that his architecture documents carry: "THIS IS
 CLASSICAL AI, NOT ML." The documents separate four things and never collapse them: "AI (the genus), ML (one narrow,
 avoidable species), classical AI (the architecture here), story-understanding intelligence (Regenesis)." Where a model
 appears in them, it is "a rare, bounded tail utility the founder places explicitly," a last resort for an irreducible
@@ -1268,18 +1273,17 @@ open-vocabulary tail, "never the architecture, never the default, never the win 
 model in the clearinghouse is the design. The specification states it as such: "No model, no learned parameter and no
 new dependency is used anywhere in this change," and "Nothing is trained and nothing is fitted."
 
-The designer's view of classical AI is that it was complete and starved. The learning theory of SSL puts it so:
-classical symbolic AI, the work of Winston, Mitchell, Minsky and Schank, "was never falsified. It was *starved*," and
-the account gives it a substrate to read and a measure of when it has read enough: "I'm using what my betters built;
-I'm giving it the fuel line and telling it what to look at." The thesis-scale documents state the corollary as a
-structure thesis: handling work deterministically through domain-appropriate decomposition beats monolithic
-generation, and the compressed form of the thesis, in the designer's profile, is that structure "does the work that
-scale gets credit for." They add that structure is a harness on scale and not a war against it. OBJ states the same
-line at the level of problems. Where the structure that drives a problem is unknown or unknowable, a method must find
-its patterns in examples and is opaque by necessity. Where the structure is known, "however complex the problem and
-however noisy its data, the work is to propagate the structure," and "far more problems than it seems have structure
-that can be stated." OBJ's reading of Sutton's bitter lesson follows from that line: "Where scale beat structure, the
-structure was not yet right."
+His view of classical AI is that it was complete and starved. The learning theory of SSL puts it so: classical
+symbolic AI, the work of Winston, Mitchell, Minsky and Schank, "was never falsified. It was *starved*," and the
+account gives it a substrate to read and a measure of when it has read enough: "I'm using what my betters built; I'm
+giving it the fuel line and telling it what to look at." The thesis-scale documents state the corollary as a structure
+thesis: handling work deterministically through domain-appropriate decomposition beats monolithic generation, and the
+compressed form of the thesis, in his profile, is that structure "does the work that scale gets credit for." They add
+that structure is a harness on scale and not a war against it. OBJ states the same line at the level of problems.
+Where the structure that drives a problem is unknown or unknowable, a method must find its patterns in examples and is
+opaque by necessity. Where the structure is known, "however complex the problem and however noisy its data, the work
+is to propagate the structure," and "far more problems than it seems have structure that can be stated." OBJ's reading
+of Sutton's bitter lesson follows from that line: "Where scale beat structure, the structure was not yet right."
 
 ### 7.2 The Guard Is Engine-Neutral
 
@@ -1291,39 +1295,38 @@ that confirms its own derivations. The guard prices self-confirmation at zero fo
 where its check sits.
 
 The point therefore concerns where the check is and whether the model a regulator holds can be inspected and pinned.
-It does not concern which substrate generates. The designer's account states this in the table that Regenesis gives
-for what to trust and what to check, in three places: "Do not trust the thing that generates. Put the check outside
-it. Keep it where the generator cannot talk its way around it. Make it something you can measure." For reasoning the
-check is the derivation, and the engine abstains where nothing follows. For building, it is the golden oracle, the
-original engine's outputs against which each unit of the port was checked, mutant by mutant. Fluency adds no
-authority. "It answers the same confident way whether it read the paragraph or guessed. That confidence is not
-evidence. A grounded answer and an invented one read exactly alike."
+It does not concern which substrate generates. Regenesis states this in its table for what to trust and what to check,
+in three places: "Do not trust the thing that generates. Put the check outside it. Keep it where the generator cannot
+talk its way around it. Make it something you can measure." For reasoning the check is the derivation, and the engine
+abstains where nothing follows. For building, it is the golden oracle, the original engine's outputs against which
+each unit of the port was checked, mutant by mutant. Fluency adds no authority. "It answers the same confident way
+whether it read the paragraph or guessed. That confidence is not evidence. A grounded answer and an invented one read
+exactly alike."
 
 A bounded generator checked from outside is therefore a seat that the designs allow. In the architecture's account of
-the Dyad, the designer's name for a coupled operator and model, the seats are two, by the kind of content. For a
-generative task, "engagement and free-association (hallucination) is a virtue," and the model sits as a collaborator.
-For a task that is correctness-shaped, "facts, world-grounding, typed, deterministic reasoning," the output is
-strictly constrained. The model sits in a typed hole: a pure function that selects into a closed schema, in a loop it
-does not drive, answerable to a warrant it does not supply. In the second seat the model picks among validated
-candidates and never decides on confidence alone, and a generative output is a proposal that gates nothing until it
-has provenance. The designer's own words on the separation are that it is "clean epistempics of seperation of
-authority": the contract writer writes the contract, and the code writer writes code under Detective as a strict
-bound. A measurement supports the economy of this: a model of 1.9 gigabytes drove a bake-off as well as one of 21.8,
-which the architecture reads as the generator ceasing to matter once the intelligence lives in the deterministic
-engine. A second measurement marks the other side. A small model handed a shell and the mandate to run the check read
-the source and reported that the tool's output "did not contain a DO THIS line," which it had never generated. That is
-the line a tool of the designer's prints to name the next command to run. The first is a single measurement, and the
-project's text says so.
+the Dyad, his name for a coupled operator and model, the seats are two, by the kind of content. For a generative task,
+"engagement and free-association (hallucination) is a virtue," and the model sits as a collaborator. For a task that
+is correctness-shaped, "facts, world-grounding, typed, deterministic reasoning," the output is strictly constrained.
+The model sits in a typed hole: a pure function that selects into a closed schema, in a loop it does not drive,
+answerable to a warrant it does not supply. In the second seat the model picks among validated candidates and never
+decides on confidence alone, and a generative output is a proposal that gates nothing until it has provenance. His own
+words on the separation are that it is "clean epistempics of seperation of authority": the contract writer writes the
+contract, and the code writer writes code under Detective as a strict bound. A measurement supports the economy of
+this: a model of 1.9 gigabytes drove a bake-off as well as one of 21.8, which the architecture reads as the generator
+ceasing to matter once the intelligence lives in the deterministic engine. A second measurement marks the other side.
+A small model handed a shell and the mandate to run the check read the source and reported that the tool's output "did
+not contain a DO THIS line," which it had never generated. That is the line a tool of his prints to name the next
+command to run. The first is a single measurement, and the project's text says so.
 
-The designer's earlier paper on constrained hallucination takes the generative seat seriously. Its framework, labelled
+His earlier paper on constrained hallucination takes the generative seat seriously. Its framework, labelled
 theoretical, treats a language model as a plausibility engine, whose hallucination is "the core capability,
 misapplied" when it is asked for external correspondence, and as an engine of structured exploration when the humans
 provide the selection pressure. It is a different register from the correctness-shaped one, and both are his.
 
 In the clearinghouse the point holds in a practical form. Codex, a language model, was consulted for readings of the
 dynamics, and its words stay in the specification as proposals, tagged as additions whose reason is recorded, and the
-specification's rule is that the designer's quoted words outrank every addition. The model proposed. The checks, the
-closure, the pinned decisions and the acceptance checks that the proposal must pass are not the model's.
+specification's rule is that his quoted words outrank every addition. The model proposed. The checks, the closure, the
+pinned decisions and the acceptance checks that the proposal must pass are not the model's.
 
 ### 7.3 One Decision, Read
 
@@ -1350,8 +1353,8 @@ alike, in the words of the Regenesis documentation, and so the proposal can be c
 decision line already records. The guard of §4.4 holds either way: whichever engine produced the placement, a
 confirmation computed from the placement itself adds nothing to it, and only an observation independent of it, the
 nodes' report of remaining work at the next round, can teach. What differs is the record the reader has to work from.
-The account's position, stated in the designer's terms, is that a model that regulates should be inspectable in this
-way and pinned in the sense of §3, and that a generator may take a seat in it only where the check sits outside.
+The account's position, stated in his terms, is that a model that regulates should be inspectable in this way and
+pinned in the sense of §3, and that a generator may take a seat in it only where the check sits outside.
 
 ### 7.4 Observable and Deterministic
 
@@ -1378,29 +1381,29 @@ and says nothing, and the binary erasure channel withholds the bit with probabil
 unknown is one gap among answers that can all be trusted." A regulator that abstains where its model is not pinned is
 the second channel.
 
-Determinism does not buy correctness, and the account says so in the designer's words. "Deterministic errors are
-invisible to the coherence layer. Test the infrastructure like you'd test a compiler, not like you'd test a model."
-The audit of one of his systems found three signal bugs in 8,100 lines that still produced no losses in 628 games. A
-tool may measure correctly and still cause a false belief in the reader of its output. For that reason the designer's
-draft on communicating determinism requires that the map from an epistemic state to the sign a tool emits be
-injective: two states whose remedies differ must not share a sign. That draft claims no formal result. Its example, in
-the exit codes of §3.6, is a distinction between a measured gap and a measurement that cannot be trusted. The account
-holds the same standard for its own claims, which is the reason this chapter carries a status on each.
+Determinism does not buy correctness, and the account says so in his words. "Deterministic errors are invisible to the
+coherence layer. Test the infrastructure like you'd test a compiler, not like you'd test a model." The audit of one of
+his systems found three signal bugs in 8,100 lines that still produced no losses in 628 games. A tool may measure
+correctly and still cause a false belief in the reader of its output. For that reason his draft on communicating
+determinism requires that the map from an epistemic state to the sign a tool emits be injective: two states whose
+remedies differ must not share a sign. That draft claims no formal result. Its example, in the exit codes of §3.6, is
+a distinction between a measured gap and a measurement that cannot be trusted. The account holds the same standard for
+its own claims, which is the reason this chapter carries a status on each.
 
 ### 7.5 Distributed
 
 The Soviet-science document states the design rule that it ties to Glushkov, the macroconveyor: computation "pipelined
 across heterogeneous nodes with no single control bottleneck — coordination emerges from local information exchange."
-The clearinghouse's version, in the designer's words, is that the controller loop is the central system and not a
-central controller. The decision logic is held by the Captain, with the lieutenant ready to take the seat, so the
-place of deciding is not distributed. What is distributed is the plant, the information that reaches the decision, the
-parts that fill each seat, and the decision seats themselves: a Captain decides, a lieutenant holds the same decision
-logic and takes the seat while the Captain is not active, and a witness seat has been discussed. Each decision line
-records its decider and its epoch. The developmental loop is distributed in another way, since one policy that it
-revises governs placements across all the nodes. What is central is the loop, in the designer's words "not a central
-controller." The architecture of SquishOS puts it as the statement that the whole exists only as the description of
-its parts, the means of reaching them and the procedure that assembles them. It adds that a seat is filled at call
-time by whichever part fills it best at the moment.
+The clearinghouse's version, in his words, is that the controller loop is the central system and not a central
+controller. The decision logic is held by the Captain, with the lieutenant ready to take the seat, so the place of
+deciding is not distributed. What is distributed is the plant, the information that reaches the decision, the parts
+that fill each seat, and the decision seats themselves. A Captain decides. A lieutenant holds the same decision logic
+and takes the seat while the Captain is not active. A witness seat has been discussed. Each decision line records its
+decider and its epoch. The developmental loop is distributed in another way, since one policy that it revises governs
+placements across all the nodes. What is central is the loop, in his words "not a central controller." The
+architecture of SquishOS puts it as the statement that the whole exists only as the description of its parts, the
+means of reaching them and the procedure that assembles them. It adds that a seat is filled at call time by whichever
+part fills it best at the moment.
 
 COEC states the same thing at a smaller scale. A distributed-modular system has a residual that is not factorizable by
 a central variable: information flows across the boundaries of subsystems. The immune response is the Thesis's
@@ -1412,9 +1415,9 @@ describe the Society of Mind of Minsky (1986) as the pattern: no central self.
 
 ### 7.6 The Soviet-Science Approach as Method
 
-The designer's own summary of the approach, in the Soviet-science document, is a set of working principles, and the
-account uses each as a method. The document is a position paper. It states that it has no political sympathy for
-Soviet governance and that the epistemological and engineering alignment it sees is "real and specific."
+His own summary of the approach, in the Soviet-science document, is a set of working principles, and the account uses
+each as a method. The document is a position paper. It states that it has no political sympathy for Soviet governance
+and that the epistemological and engineering alignment it sees is "real and specific."
 
 Constraints are generative, and the object is designed to be opened. The document begins with a lens that was designed
 to be taken apart, "a continuous feedback loop between the object and its user." The user is part of the system, and
@@ -1452,10 +1455,10 @@ that it is realized not by new machinery but by pointing classical AI, long star
 same account of intelligence has been given for a regulator. A regulator understands its plant to the degree that its
 model has been resolved under the plant's constraints, and it learns where its model was surprised.
 
-Machine intelligence on this frame is regulation that can be read. The designer's early statement of the target is
-modest on purpose: "The project is to build a genuine 2, not to simulate a 3," on a spectrum from a rock to a human.
-He adds that "most applications need situated, modest, interpretable intelligence—not a general-purpose oracle." That
-is a statement of aim from documents of January 2026, and it is the aim of the account. The system that results is the
+Machine intelligence on this frame is regulation that can be read. His early statement of the target is modest on
+purpose: "The project is to build a genuine 2, not to simulate a 3," on a spectrum from a rock to a human. He adds
+that "most applications need situated, modest, interpretable intelligence—not a general-purpose oracle." That is a
+statement of aim from documents of January 2026, and it is the aim of the account. The system that results is the
 clearinghouse and its relatives. Each part of the account answers a question about a model that regulates, and the
 answers are checks that sit outside what they check.
 
@@ -1481,7 +1484,7 @@ what a teacher must supply, $I_{\mathrm{solve}} = I_{\mathrm{ind}} + I_{\mathrm{
 conjectured. It also states the condition that makes the split defined, which is the guard of §4.4. The regulator's
 version of the map is the one the load-300 case calls for. What the controller needed to know of the workstation was
 in part structure, as the fact that strain is a slowdown of the machine's own work, in part a corpus of measured
-responses, and in part a teacher's call, which came as the designer's correction. What remained was the part that no
+responses, and in part a teacher's call, which came as the operator's correction. What remained was the part that no
 source of the fleet's own would remove.
 
 ### 8.3 The Answer
@@ -1515,12 +1518,12 @@ beyond what the nuisance band explains, and it cannot lower the reference agains
 weights what it learns by surprise against the branching it had, through significance, and abstains when the chain is
 a coincidence of free hops. It concludes only by coherent closure, in which each premise narrows what it states,
 nothing is chosen by agreement, and the result carries its weakest standing. The teacher outside the loop revises what
-the loop cannot: the observables it reads, and the universe itself, the roles, seats and trust edges. In the
-designer's words, "Ask first. The shape of the setup is mine to dictate, once I establish what the universe is, the
-cybernetic brain can take over." The plant is distributed, a fleet of machines of different ages, and the central
-thing is the loop, with a Captain and a lieutenant for the decision seat.
+the loop cannot: the observables it reads, and the universe itself, the roles, seats and trust edges. In his words,
+"Ask first. The shape of the setup is mine to dictate, once I establish what the universe is, the cybernetic brain can
+take over." The plant is distributed, a fleet of machines of different ages, and the central thing is the loop, with a
+Captain and a lieutenant for the decision seat.
 
-The load-300 workstation can now be read again. The wrong observable was caught from outside, by the designer's call.
+The load-300 workstation can now be read again. The wrong observable was caught from outside, by the operator's call.
 The account here reads this as the division of labor just stated: a second loop inside the old universe could have
 re-priced a core-count rule without changing what it read, and changing the observable was a teacher's call. It is now
 a measured and normalized response, a node's strain as the slowdown of its own work against its own baseline, with a
@@ -1548,10 +1551,10 @@ coherence answers, since a regulator that learns must also say what may be concl
 | A deviation fed back reduces itself; the thermostat is the limiting case | What a regulator knows | §1 | §2.3 | Standard (Wiener, 1948) |
 | Requisite variety: $V_E \ge V_D - V_R$ when, for each fixed response, distinct disturbances give distinct outcomes; a second loop changes the first when an essential variable leaves its bounds | What a regulator knows | §1.1 | §2.1, §3.5, §4.3 | Standard (Ashby, 1952; 1956) |
 | A good regulator must be a model of its system; it says nothing of how the model is pinned | What a regulator knows | §1.2 | §3.5, §8.3 | Standard (Conant and Ashby, 1970) |
-| Second order: the observer is inside what it describes; here, the system observing and regulating its own regulation, joined by the guard | Learning without self-deception | §1.3, §4 | §4.2 to §4.4 | Field (von Foerster, 2003); the designer chose "Both, joined" |
+| Second order: the observer is inside what it describes; here, the system observing and regulating its own regulation, joined by the guard | Learning without self-deception | §1.3, §4 | §4.2 to §4.4 | Field (von Foerster, 2003); the operator chose "Both, joined" |
 | Constraint is generative; computation is a trajectory of a constrained substrate; elimination is the universal move | What a regulator knows | §2.1 | §2.3, §6.1 | COEC definitions and axioms **stated**; the Soviet-science document **asserted** |
-| Regulation is developmental: acceleration of deviation, not only deviation, changes the structure | Learning without self-deception | §2.2 | §4.3 | Axiom 3 **stated**; developmental reading the designer's; loop **built and tested**, live run not made |
-| The clearinghouse: a reflected integral of the reserve deficit, a three-part finite price, plans compared over a range of scenarios, a declared fallback | What a regulator knows | §2.3 | §4.3, §8.3 | Shape from the designer's words; formulas Codex's and the lead's; **built and tested**; live rows not made |
+| Regulation is developmental: acceleration of deviation, not only deviation, changes the structure | Learning without self-deception | §2.2 | §4.3 | Axiom 3 **stated**; developmental reading the operator's; loop **built and tested**, live run not made |
+| The clearinghouse: a reflected integral of the reserve deficit, a three-part finite price, plans compared over a range of scenarios, a declared fallback | What a regulator knows | §2.3 | §4.3, §8.3 | Shape from the operator's words; formulas Codex's and the lead's; **built and tested**; live rows not made |
 | Laws wired in, a thin learned part, a free residual, re-anchoring; wear as a slow state | Knowing enough | §2.4 | §4.4, §8.3 | Ephemeris **measured**, three-body problem only; clearinghouse residual **built and tested**; certified band **specified**; wear **designed** |
 | $\sigma(P, \mu)$, the fewest tests that kill every non-equivalent mutant, and its survivors | Knowing enough | §3.1 | §3.4, §8.3 | Definition; properties **proved** for finite domains with faithful oracles; robustness across policies **open** |
 | Five-field identification, bulk and tail, and greedy decay | Knowing enough | §3.3 | §3.5, §4.1 | **Proved**, with the set-cover factor; reading as statistical then exact an **interpretation**; reduction to exact learning **conjectured** |
@@ -1565,7 +1568,7 @@ coherence answers, since a regulator that learns must also say what may be concl
 | Two-sign elimination to a certified nothing; the meter | Concluding | §6.2 | §2.3 | Homeostat **built**; the regret core **proved**; the meter not weighted by significance |
 | Convergence of readings and of trajectories, and the ablation that tests them | Concluding | §6.3 | §4.3 | TriageGeist **built** and **measured**, its phase features removed; trajectory patterns **stated** |
 | Global consistency of local constraints, $H^1 = 0$ | Concluding | §6.4 | §6.1 | **Stated** as a theorem with a one-sentence proof (COEC foundations); the thesis says "could signal"; the Lean result is the gluing lemma, not the biconditional |
-| The check sits outside the generator; the guard is engine-neutral; a bounded model is a seat | All three | §7.2 | §4.4, §8.3 | The designer's position, **stated**; two bake-off measurements, each single |
+| The check sits outside the generator; the guard is engine-neutral; a bounded model is a seat | All three | §7.2 | §4.4, §8.3 | The operator's position, **stated**; two bake-off measurements, each single |
 | A decision is a pinned pure function returning a named code; every decision leaves a record; an abstention is a marked unknown | All three | §7.3 | §2.3, §8.3 | **Built and tested**; the erasure-channel capacities are standard |
 | Information is a constraint on possible states; the completeness map counts what a question still needs | All three | §8.2 | §8.3 | Identity under OBJ's conditions; the corpus split of SW **conjectured** |
 
