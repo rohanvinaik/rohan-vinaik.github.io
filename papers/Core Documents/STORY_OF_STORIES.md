@@ -194,8 +194,10 @@ meanings must be able to hold a set of targets and not only one. Because the set
 of degrees of freedom, each resolvable to zero entropy within its own frame, and it is not a matter of taste.
 
 Readings made independently are orthogonal partials. Neither is the whole, and what they say together is more than
-either. Winston's phrase for it is that truth is the integration of orthogonal wrongs, and not the selection of one
-right (Winston, 2011). The epic reading and the tragic reading of *Beowulf* are partials of this kind.
+either. Truth here is the integration of orthogonal wrongs, and not the selection of one right. This sharpens
+Winston's observation that which reading of a story is right depends on the reader (Winston, 2011) into a form that
+can be computed: partial readings, each wrong alone, sum. The epic reading and the tragic reading of *Beowulf* are
+partials of this kind.
 
 A text, then, is a set of readings, each correct in its frame. A frame has to be chosen, and the choice must not
 remove the others. What can be said about someone who loves two such texts is the question of the next section.
