@@ -113,3 +113,12 @@ the rest of the fleet out; the opening on a thermostat in the sun, returning abo
 its own plant, the load-300 case once in §2 as the design's own case; the build ledger, manuscripts, code identifiers,
 audits, benchmarks and remarks on his papers out; the closing table's statuses proved, stated, conjectured), Rohan:
 "Approve ground".
+
+**2026-12-09, The Story of Stories: moves with no specified mechanism.** Shown the ground for rewriting *The Story of
+Stories* (its opening half kept as the exemplar; source-as-subject citations, Lean and file names, the manuscript and
+status paragraphs, the port's bug stories and the list of stories run out; §10 as the machinery stated as design; Table
+5's status column out), and asked, for moves his statement describes that no source gives a mechanism for (the
+cross-story inducer of "both not Y, so he dislikes Y"; connections between dimensions becoming explanatory rules),
+whether (a) §10 presents every move as something the machinery does, or (b) §10 describes only what the sources give a
+mechanism for, and the other moves stay in §3 and §11 as the account's moves, the page never saying the machinery lacks
+them, Rohan: "(b), as recommended".
