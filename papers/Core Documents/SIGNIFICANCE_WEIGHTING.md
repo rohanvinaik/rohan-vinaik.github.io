@@ -715,11 +715,11 @@ transformation that preserves the mutation structure (**representation independe
 machine-checked): the whole space of structures with the same kill-profile is one you may move within freely, so
 reducing to the *simplest member* of that space loses nothing. And a constraint is REDUNDANT iff it contributes
 zero information gain — it distinguishes no alternative the rest already distinguish (**redundancy
-characterization**, SC Thm 3.11, machine-checked). Transport the nouns exactly as SSL does (program → a text's
+characterization**, SC Thm 3.12, machine-checked). Transport the nouns exactly as SSL does (program → a text's
 meaning; mutant → a candidate reading; killing test → the derivation that fixes a reading): **a spine edit is
 SAFE to forget iff it preserves the significance-weighted closure** — iff re-deriving after the prune leaves the
 σ_sem-witness (the high-κ, spine-clean survivors) unchanged. What banks zero significance-weighted coverage is,
-by Thm 3.11 transported, exactly what can be forgotten *with proof*.
+by Thm 3.12 transported, exactly what can be forgotten *with proof*.
 
 This is not a new capability — it is one the substrate already performs on CODE. Detective's `decompose --apply`
 throws away a tangled implementation and keeps whatever preserves the mutant-kill witness, applying the refactor
@@ -738,7 +738,7 @@ SC §3 is the FORWARD trajectory: greedy accumulation of constraints, with the b
 
 - **Waking** (active reading) is the forward greedy trajectory — add derivations, accumulate the BULK:
   correlated, redundant, drift-laden coverage.
-- **Sleep** is redundancy-elimination back to the σ-minimal witness — strip the bulk that Thm 3.11 certifies as
+- **Sleep** is redundancy-elimination back to the σ-minimal witness — strip the bulk that Thm 3.12 certifies as
   zero-information, keep the independent TAIL, where the meaning-bearing degrees of freedom live.
 
 The neuroscience prior this makes rigorous is Crick & Mitchison's **reverse-learning** theory of dreams (1983):
@@ -751,14 +751,14 @@ is where an approximate, drift-heavy read is compressed to its exactly-identifyi
 ## 17.2 Status: proved / transported / conjectured, and the Lean targets
 
 - **PROVED (inherited, machine-checked — cite, do not re-derive):** representation independence (SC Thm 2.3);
-  redundancy = zero information gain (SC Thm 3.11); greedy redundancy ratio zero.
+  redundancy = zero information gain (SC Thm 3.12); greedy redundancy ratio zero.
 - **ASSERTED (this part's transport — the Lean targets, provable on the Wayfinder/Aristotle pipeline):**
   1. `safe_forget_preserves_sigma_sem` — a spine edit that changes no significance-weighted survivor preserves
-     the read's σ_sem-witness (the transport of 2.3/3.11 to the meaning closure; the honest core of Part III).
+     the read's σ_sem-witness (the transport of 2.3/3.12 to the meaning closure; the honest core of Part III).
   2. `consolidation_terminates` — repeated safe-forgetting descends a finite, monotone structure (the closure
      only shrinks, only zero-κ elements are removed), so it reaches a fixpoint: the σ-minimal legible read.
 - **CONJECTURE (needs the SSL H-series wired here — the same gap as §16.5's `L_ind`):** that consolidation
-  MINIMIZES a specification FREE ENERGY (SC Thm 3.10 — greedy specification is variational inference), i.e.
+  MINIMIZES a specification FREE ENERGY (SC Thm 3.11 — greedy specification is variational inference), i.e.
   "sleep as inference." Promising, at the tier of §11–§13, not built.
 
 **In one line.** Parts I–II make meaning; Part III makes it LEGIBLE — the same σ, run in reverse, forgetting

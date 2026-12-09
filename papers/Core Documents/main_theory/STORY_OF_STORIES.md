@@ -40,7 +40,7 @@ two readers who prefer different ones disagree without either being wrong. What 
 more than a second reading. It adds a comparison, and a comparison can say what a single reading cannot: that two
 things agree, that two things are both absent, and that two things contradict.
 
-We make the question exact in four steps, in the order that Vinaik's own account of it raises them. First comes what a
+We make the question exact in four steps, in the order that the account raises them. First comes what a
 single telling says, and at what grain (§1, §2). Second comes what two tellings say together about the one who loves
 them (§3). Third comes how much must be told for the answer to be exact, and how a specification settles as it is told
 (§4 to §6). Fourth comes what survives an exception, what becomes fact, and what may be forgotten (§7 to §9). Two
@@ -50,7 +50,7 @@ Complexity: Reframing Mutation Testing as a Program Complexity Measure* (SC), *U
 Resolution: Specification Complexity in Conceptual Space* (SSL), its companions *The Semantic Completeness Equation*
 (SSL-CE), *The σ_sem Benchmark* (SSL-B), *Conceptual Framing* (SSL-CF) and *Exact Specification Learning* (ESL), *From
 Semantic Teaching to Reusable Lexical Rules* (SSL-L), and *Significance-Weighting* (SW), together with the Regenesis
-code and documentation (§10). *What an \<Object> Is* (OBJ) supplies the account of information, structure and meaning
+code and documentation (§10), the documentation of Detective, and the code and architecture document of Homeostat (§7). *What an \<Object> Is* (OBJ) supplies the account of information, structure and meaning
 that this chapter assumes. We state it again where it is used.
 
 We state each principle with the conditions that make it exact, and give it the label its source gives it. **Proved**
@@ -318,21 +318,30 @@ Take *Beowulf* and the *Odyssey* and four dimensions, with the rulings given for
 *Figure 3.* Figure 2 applied to two stories. The fourth row is the one the opening question turns on: *Beowulf* is a
 tragedy, and the *Odyssey* has not been ruled on the dimension, so the pair is silent on it.
 
-This is the move of the detective. In Doyle's story the curious incident is that the dog did nothing in the
-night-time. A stranger would have set it barking, so its silence excluded a stranger and pointed to someone it knew
-(Doyle, 1892). Carnap and Bar-Hillel made exclusion the measure of what a statement says: the content of a statement
-is the set of possible states of affairs it excludes, within a space that a language lays out in advance (Carnap and
-Bar-Hillel, 1952). The contradiction between two liked stories excludes every taste that hard-requires either value of
-the dimension, and supports the strong hypothesis that the taste is not a function of it. What it says is the size of
-what it excludes. A reader who treats a contradiction as the absence of an answer has thrown away the statement.
+This is the move Detective makes. Detective takes a function and drives its specification to completeness, relative to a stated universe of mutants. Wesker
+generates the mutants of the function, each a function that is almost the one written and wrong in one way, and
+Detective writes the tests that kill the mutants that survive the tests already there (Detective, README; ESL, §4.1).
+Each killing test is an input on which the target and one lawful rival disagree, so it distinguishes the one from the
+other. A survivor that no input distinguishes is not claimed as equivalent. It is left alone and labelled, since whether
+it is equivalent is undecidable (Detective, README).
 
-It is also the move of specification complexity. A test that kills a mutant is a labeled example that distinguishes a
-target from one lawful alternative (SC, §2.4). A pair of liked stories that differ on a dimension is a labeled example
-of the same kind. It distinguishes the true taste from the rival that says the dimension matters, and a set of such
-pairs, chosen so that every rival is distinguished from the true one, is a specification of the taste. The question
-the whole chapter asks then takes its exact form: what does it take to learn the parameters that define a space, or a
-statement of truth, correctly, and in a way that can be told apart from every other lawful interpretation? A rival
-that no example kills remains a degree of freedom, and a taste is exactly specified when none remains.
+*What an \<Object> Is* uses Doyle's story for the same purpose. The curious incident is that the dog did nothing in the
+night-time. A stranger would have set it barking, so its silence excluded a stranger and pointed to someone it knew
+(Doyle, 1892; OBJ, §1.5). Carnap and Bar-Hillel made exclusion the measure of what a statement says: the content of a
+statement is the set of possible states of affairs it excludes, within a space that a language lays out in advance
+(Carnap and Bar-Hillel, 1952). The contradiction between two liked stories excludes every taste that hard-requires
+either value of the dimension, and supports the strong hypothesis that the taste is not a function of it. What it says
+is the size of what it excludes. A reader who treats a contradiction as the absence of an answer has thrown away the
+statement.
+
+The dog and Detective make one move, and specification complexity is the measure of it. A test that kills a mutant is a
+labeled example that distinguishes a target from one lawful alternative (SC, §2.4). A pair of liked stories that differ
+on a dimension is a labeled example of the same kind. It distinguishes the true taste from the rival that says the
+dimension matters, and a set of such pairs, chosen so that every rival is distinguished from the true one, is a
+specification of the taste. The question the whole chapter asks then takes its exact form: what does it take to learn
+the parameters that define a space, or a statement of truth, correctly, and in a way that can be told apart from every
+other lawful interpretation? A rival that no example kills remains a degree of freedom, and a taste is exactly
+specified when none remains.
 
 Two conditions keep the statement exact. The first is that a dimension must be ruled for each story, and a ruling can
 be a yes, a no or nothing said. Three claims on one question are different: evidence for, evidence against and nothing
@@ -359,7 +368,7 @@ that does not is a coincidence. Warranted exceptions to such a rule are tolerate
 these steps, the promotion of a rule to fact, the discovery of an interaction and the tolerance of an exception,
 depends on a quantity the following sections define.
 
-The account in this section is Vinaik's own. Specifying what a set of tellings licenses, as the ternary, as the union
+The account in this section is the one this chapter sets out. Specifying what a set of tellings licenses, as the ternary, as the union
 and the common elements, and as the informative contradiction, is not a theorem of any of the papers cited here, and
 no program among those described in §10 states it in these terms. The chapter treats it as the account to be
 supported, and the parts that follow supply the quantities it needs. §11 counts it in a small case. Three neighbors
@@ -851,14 +860,57 @@ the process terminates. Where no type separates the cases, the oscillation is lo
 finding. This is **built** and tested, on rules over stories.
 
 The shape of the result is the shape of a taste that tolerates romance in epics or classics and not in science
-fiction. We state the correspondence as a reading of the design. It has not been demonstrated on tastes. The narrowing
-of a rule by the type that separates its confirmations from its exceptions is the built form of "tolerated in these,
-not in those." The other half of his statement, that stories are sometimes so good that some bad parts are tolerated,
-concerns weighing. In the design a story is read by its significant chains. A part that ranks low is sunk and kept,
-and the love attaches to what ranks high. What the design does not contain, as built, is a single rule-strength that
-sets one violation against many confirmations by their significance. The gate in the code is Boolean. A promoted rule
-is demoted when its consequent is contradicted or censored in the corpus, and the oscillation response above is
-specialization. The weighting we have set out is the measure for such an update, and is not yet the update itself.
+fiction. The narrowing of a rule by the type that separates its confirmations from its exceptions is the built form of
+"tolerated in these, not in those." We state the correspondence as a reading. It has not been demonstrated on tastes.
+
+The other half of the statement, that a story can be so good that some bad parts are tolerated, concerns weighing. In
+the account a story is read by its significant chains. A part that ranks low is sunk and kept, and the love attaches
+to what ranks high. What remains is to set one violation against many confirmations, and that is built too, in
+Homeostat's coherence meter. Homeostat is a separate system, in a different domain: it reads one person's observed
+deviations against a web of couplings and ranks candidate mechanisms that could explain them, and it can read its
+surviving structure through Regenesis (Homeostat, `ARCHITECTURE.md`, §5). Its meter takes the ternary of §3 as a
+track record. Over the predictions a candidate makes, each is **confirmed**, **contradicted**, or **standing**, which
+is to say that the candidate has no sign-definite opinion there, the informational zero. The track record is read as a
+count of eliminations, and never as a vote (Homeostat, `meter.py`).
+
+With $c$, $x$ and $s$ the three counts, $n = c + x + s$, and $m = 3$ outcomes, the meter is
+$$\mathrm{meter}(c, x, s) \;=\; \frac{c - x}{\,n + m/2\,}.$$
+It is the net confirmation of the Krichevsky–Trofimov predictor, the add-one-half estimator of a rate process over $m$
+outcomes. The half added to each category cancels in the numerator, which leaves $c - x$, and the denominator $n + m/2$
+carries the correction for a small sample. Four properties follow, and the code states each. A single confirmation
+reads $1/2.5 = 0.4$, and two of two confirmed read $2/3.5 \approx 0.57$, below twenty of twenty, $20/21.5 \approx 0.93$,
+so that a small sample is not trusted as a large one is. A standing outcome dilutes the score toward zero and never
+subtracts from it, so a candidate that only abstains reads zero. One contradiction among many confirmations moves the
+score a little and does not end it: nineteen confirmations and one contradiction read $18/21.5 \approx 0.84$, against
+$0.93$ for twenty confirmations. And the calibration has a cost that the meter reports, the minimax regret of the
+Normalized Maximum Likelihood distribution, $\tfrac{m-1}{2}\log_2 n$, which is $\log_2 n$ bits for $m = 3$
+(Homeostat, `meter.py`). The ground of this is SSL, §9.3, which models the coherence track record as a rate process
+over exactly these three outcomes, after Rissanen and Shtarkov, and states the optimality core of the regret bound,
+`shtarkov_regret_lb`, as machine-checked: **proved**. The meter itself is **built** and tested in Homeostat.
+
+Two limits of this belong to the same statement. The meter counts outcomes equally. It does not weigh a confirmation by
+the significance of the chain that made it, and the significance of §7 enters Homeostat's ranking elsewhere, as
+coverage, the hard factor of a blend in which coherence and the meter are soft refinements (Homeostat,
+`ARCHITECTURE.md`, §5). And Homeostat keeps a hard veto beside the soft score: a candidate is censored if it has even
+one contradiction, because its requirements then demand both directions, and the meter is the soft-rank sibling of that
+veto. The meter ranks, and the veto eliminates.
+
+Regenesis carries the rest of the machinery for the exception, in its own terms. A held fact and its derived negation
+that coexist in a closure are a retraction, the belief-revision event that SSL calls a surprise, and the engine logs
+the pair (Regenesis, `matcher.py`, `retractions`). A presumption, the leap of the *must* mood of §10, is a defeasible
+leaf: it carries a mark, it is retractable if later contradicted, and it is never fed back as a premise, so a
+deduction does not rest on it. A censor can veto a presumption as it vetoes a deduction. A candidate rule that was
+confirmed in one read and contradicted in another is oscillating and is specialized to a guard, as above. Oscillation
+there is a Boolean property of a candidate, a confirmation and a contradiction each seen at least once, and a
+candidate is not scored by how many of each.
+
+One veto remains. When the corpus fixpoint of §10 meets a promoted rule whose consequent is contradicted in any read,
+or forbidden by a censor, it demotes the rule, and a demoted rule is never promoted again (Regenesis,
+`promotion_ledger.py`, `_demotion_keys` and `corpus_fixpoint`). That gate is a single veto, and it does not weigh one
+contradiction against the confirmations that promoted the rule. The meter is not used there. Regenesis does not import
+Homeostat, and Homeostat uses Regenesis. So the calibrated tolerance of a warranted exception is built in Homeostat,
+over candidate mechanisms, and the tolerance of an exception by specialization is built in Regenesis, over promoted and
+candidate rules. Joining the meter to the demotion of a promoted rule is not built.
 
 How a rule that has survived its exceptions becomes a fact, and what that requires, is the next section.
 
@@ -985,8 +1037,7 @@ Given the structure accumulated, it prunes it to raise the signal-to-noise of wh
 Forgetting is safe when it preserves what was specified. SW transports two results of SC for the purpose.
 Representation independence says that if two programs are equivalent and a map between their mutants preserves
 equivalence, then $\sigma(P_1, \mu) \le \sigma(P_2, \mu)$ (SC, Theorem 2.3). Redundancy says that a constraint is
-redundant exactly when it has zero information gain (SC, Theorem 3.12). SW cites the latter by another number, and we
-use SC's own. With the nouns carried over exactly as SSL does, a program to a text's meaning, a mutant to a candidate
+redundant exactly when it has zero information gain (SC, Theorem 3.12). With the nouns carried over exactly as SSL does, a program to a text's meaning, a mutant to a candidate
 reading, a killing test to the derivation that fixes one, the criterion is that a spine edit is safe to forget exactly
 if it preserves the significance-weighted closure: if re-deriving after the prune leaves the high-$\kappa$,
 spine-clean survivors that witness $\sigma_{\mathrm{sem}}$ unchanged (SW, §17). In the code, the derived facts are
@@ -1020,7 +1071,7 @@ those words. The engine derived it from a killing that the text does state, by a
 becomes dead, and it can name the rule and the sentence the derivation rests on. That is story understanding in
 Winston's sense: drawing out what a story implies and never states (Winston, 2011). Genesis, Winston's engine, reads
 short stories in simple English and derives such consequences with commonsense rules. **Regenesis**, a deterministic
-port of it into Python by one of us (Vinaik), is the machinery this chapter's account runs on. Its original is checked
+port of it into Python, is the machinery this chapter's account runs on. Its original is checked
 as an oracle, unit by unit, and the port is a conservative extension of it: where the two overlap the floor is
 byte-identical to the original (Regenesis, `REGENESIS.md`). It differs in what it carries. The front end, GSE,
 supplies for each role in a reading a confidence and a provenance, and the engine resolves a role or abstains, and
@@ -1122,7 +1173,7 @@ Table 5 sets the moves of his account of the classics lover against what the mac
 | Both ruled X, so he likes X | Recurrence across reads, version-space merge, ledger ranked by $\kappa$, promotion by spine-confirmed, plural, $\kappa > 0$ candidates | **Built** and tested; on clean real data it promotes nothing; the engine's unit is a rule over derivations, and a person's likes are not modeled |
 | Both not Y, so hypothesize he dislikes Y | Authored censors; negative learning at the residual; denials carried as facts | **Absent** as a cross-story inducer of a negative rule |
 | Contradiction, so not a function of that dimension | An oscillating rule is specialized to a separating type, or logged as the finding | A related operation is **built**, with other semantics; the operation by that name is **absent** |
-| A warranted exception does not kill a rule | Defeasible revision, accrual, oscillation response, significance ranking | **Components built**; no single update weighs one violation against many confirmations by significance |
+| A warranted exception does not kill a rule | Defeasible presumptions, the retraction log, oscillation specialized to a guard, significance ranking; the weighted tolerance is Homeostat's coherence meter | **Built**, in two systems; corpus demotion of a promoted rule is still a **single veto**, and the meter is not wired to it |
 | Connections between dimensions become explanatory rules, parsimoniously | Conjunction-bridge proposals, chunked macro rules, type guards, $\kappa$-ranked selection | **Designed** and in part built; no demonstration of the form *tolerated in epics or classics, not in science fiction* |
 | Exact learning | Results of SC and SSL cited and inherited; coverage analogue of $L_{\mathrm{ind}}$ | Nothing is proved in the repository; its own Lean targets are listed and **asserted** |
 
@@ -1293,8 +1344,8 @@ status in its source.
 |---|---|---|---|
 | A reading is right for a question; a finer reading is not thereby more useful | What does a telling say, and at what grain | §1 | Standard information theory (Shannon; Cover and Thomas) |
 | A text has a countable set of lawful readings, each zero-entropy in its frame | How many readings, and are they errors | §2 | Homology with SC **asserted**; enumeration cores **proved**, fidelity **measured** |
-| The union of two tellings is bigger and separate; the common elements are a prior | What have two tellings told | §3 | The author's account; no source states it |
-| Agreement, joint absence and contradiction license three different statements | What can be said about the one who loves them | §3 | The author's account; nearest relatives named; not built as such |
+| The union of two tellings is bigger and separate; the common elements are a prior | What have two tellings told | §3 | This account; no source states it |
+| Agreement, joint absence and contradiction license three different statements | What can be said about the one who loves them | §3 | This account; nearest relatives named; not built as such |
 | $\sigma(P,\mu)$ is the least number of tests that kill every non-equivalent mutant | How many constraints identify a target | §4 | A definition (SC, 2.1); its properties **proved** (Lean), finite domains, faithful oracles |
 | $\sigma$ equals teaching dimension and is identified with four other parameters, the exact-learning one up to a set-cover factor | The Five-Field Identification | §4 | **Proved**; the reduction to György et al. is a **conjecture** |
 | The policy $\mu$ fixes what is lawful; robustness across policies is open | Relative to what is $\sigma$ counted | §4 | **Open** (SC) |
@@ -1304,7 +1355,7 @@ status in its source.
 | The completeness equation: $dH/dt = -\sum(1 + \kappa)$, bulk exponential and tail linear | How fast a domain is learned | §6 | Coverage facts **proved**; regimes **predicted**, then **measured** on one domain |
 | A frame must leave $\sigma_{\mathrm{sem}} > 0$ | When may a frame be trusted | §6 | Pivot **proved**; the three reductions stated; small test **measured** |
 | Significance is $-\log P$ of a chain; $\kappa$ resolves the depth paradox; the spine floor sinks noise | Which derivations are worth keeping | §7 | **Built** and **measured** (per read) |
-| An oscillating rule is specialized to a separating type, or logged | What an exception does to a rule | §7 | **Built**; the weighted rule-strength update is **designed** |
+| An oscillating rule is specialized to a separating type, or logged | What an exception does to a rule | §7 | **Built**: specialization in Regenesis, the calibrated net confirmation in Homeostat (meter's optimality core **proved**, SSL §9.3); corpus demotion is still a single veto |
 | A promotion needs spine-sourced confirmation, plurality and $\kappa > 0$ | When does a rule become fact | §8 | **Built**; the guard's well-definedness role is **asserted** |
 | Submodularity fails at bridges; the bounded-bridge guarantee degrades in $d$ | Do the guarantees hold for a corpus | §8 | Counterexample **constructive**, **measured** on real graphs; guarantee a **conjecture** |
 | Safe forgetting is $\sigma$-preserving reduction | What may be dropped | §9 | Theorems **proved**; criterion **built**; equivalence **asserted** |
