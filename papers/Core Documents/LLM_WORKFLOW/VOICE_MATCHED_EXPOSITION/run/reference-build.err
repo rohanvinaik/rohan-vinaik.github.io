@@ -1,0 +1,1 @@
+NEXT  uv run tools/voice/voice.py compare '<original>' '<draft>' --reference object-ch1 --raw --dictionary-path /Users/rohanvinaik/Projects/SquishOS/.voice-revision/buckets/seed-20261023T020426Z/lexicon-v2/runtime-v2.json --timeout 3600.0

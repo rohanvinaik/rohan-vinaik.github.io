@@ -1,0 +1,117 @@
+{
+ "schema": "voice.source-case/1",
+ "case_id": "rohan-statement-story-of-stories-20261208",
+ "source": {
+  "path": "/tmp/main_theory_notes/00_rohan_statement_verbatim.txt",
+  "sha256": "babcbbc13fa7ef687303fc1698355bac023a16ebb9c94ad84cbb1c8185a2453a",
+  "source_group": "rohan_conversational_notes",
+  "date": "2026-12-08",
+  "format": "text"
+ },
+ "units": [
+  {
+   "unit_id": "u1",
+   "span": [
+    0,
+    1301
+   ],
+   "sha256": "ff24115f8debd0822ee8b5d3ae567a38d8f9e0b3e63f00537712f4a02aa6c7e6",
+   "text": "The answer is mostly in line with what you're saying, but you're counting the trees to define the foest when I'm talking about *only* the forest.  I don't just mean the \"forest/trees\" metaphor, I'm being very specific here; If you count all the tress esactly, then you have technically perfectly correctly articulated what the \"forest\" is, more accurately than calling it a forest. But in so doing, a \"correct\" reading is still not useful because that *more* correct reading is actually *less* correct from an information-theoretic standpoint. \"3,543,863 trees have burned, with a rate of 45 additional trees per minute and increasing at an increasing rate\" is way more informational, but \"there's a fire in the forest west of Seattle\" is more *useful*, because the salient point is the fire's capacity to expand and damage the environment and harm people. If you want to track the fire, you need the numbers. If you want to inform people about the fire, you need the narrative. If you want to *stop* the fire, then you need *both*. BOTH are perfectly correct, each is *more* correct than the other in the specific semantic domain that it fits, where unecessary/irrelevant bits of information do now drown out the salient narrative story understanding and problem-solving resolution of a useful state."
+  },
+  {
+   "unit_id": "u2",
+   "span": [
+    1303,
+    1432
+   ],
+   "sha256": "760adbdb764c1de4aaaa7f2b6e9678add9b18484764a6fcd8b7dcce8cd22d1ce",
+   "text": "This is both an articulation of what the project is supposed to do *and* an explanation in your understanding of how to build it."
+  },
+  {
+   "unit_id": "u3",
+   "span": [
+    1434,
+    1963
+   ],
+   "sha256": "b28ee5fed4711f57cdd031d349475f15cbf3481f869acc553e7b061ab8664852",
+   "text": "If two projects tell the same thing, then the story is *both* \"bigger\" and \"separate\" at the same time. That *is* story understanding as a thesis. Beowulf is an epic. Understanding it as an epic is correct and complete. If someone tells you \"I love Beowulf and the Odyssey\", you would say that they are a lover of epics as the correct and parisomonious view. The totality of the information you have received, in set-theory language--is only the union of the two coherent narratives, the \"independent\" and \"stronger story\" part. "
+  },
+  {
+   "unit_id": "u4",
+   "span": [
+    1965,
+    2769
+   ],
+   "sha256": "665b0cb285e489b7a3bdd918d3983180f56fceeb37be106f74e5b039c656958f",
+   "text": "But that's not the *only* thing that Beowulf is, is it? This is why Beowulf is one of my favorite examples to use, because it's one of the most perfect examples of the value of a story understanding approach. Beowulf is an epic, but it's also a *tragedy*, isn't it? The tragedy of Grendel. This is a coherent story model, a valuable story to read from the saga, a correct and complete story. If you understand the story that way, you can correctly interpret and problem-solve and derive interpretations about the story to accurately respond to questions about it and relate the story to others. People can agree or disagree about that interpretation or prefer a different one, but the elegance of story understanding is that you can disagree about its correctness without it ever actually being *wrong*. "
+  },
+  {
+   "unit_id": "u5",
+   "span": [
+    2771,
+    3686
+   ],
+   "sha256": "469e6936b1843e2d86fe0d54759dead274b8ff967b020f950914c2ab2cc315a0",
+   "text": "So, regarding our hypothetical classics lover, that raises an interesting question--can you say he love tragedies? The answer is both yes and no. \"yes\" because it's an objective fact that is correct. He does, that's indisputable. But the interesting and uncertain and--at this point not a knowable interpretation--is if the *thing* he loves about Beowulf includes its tragic reading. Maybe it is, maybe it isn't. You can't say that for certain, because people can love a lot of different things about stories. Hell, maybe the thing he actually loves isn't \"epic stories\", but \"Stories with two very different legal story understanding models that can explain core elements of them\", and those two classics/epics are just two good examples of that. You can't say for certain with just a few examples, you need more information about *why* he likes those stories, and you might not ever actually get that information."
+  },
+  {
+   "unit_id": "u6",
+   "span": [
+    3688,
+    7671
+   ],
+   "sha256": "54f8bd1da166b25a7d10b14499aca3add2b266a4a2df27fa71c31b654f9508af",
+   "text": "So then the question that finally brings this all together is \"what *can* you know about what this person likes?\". THIS is why this is MY work, and not just Genesis. Winston's work was entirely about building the core capacity of recognizing and performing logical inference about problems through construction of valid and coherent stories. What my additions do is look at things from the other angle. Okay, so at the floor you can say \"X\", like \"Beowulf is an Epic\" and \"Beowulf is a Tragedy\". You can also say that it is *not* correct to say \"everyone who loves Beowulf loves tragedies\" or \"everyone who loves Beowulf loves epics\". Once you CAN construct the story model, the part that my work adds to this is to then properly specify exactly what you CAN say. In this example, you CAN say that what this person likes is not *orthogonal* to tragedies. You can look at the two epics that he likes, see what are common to both of them, and immediately take the union of story understanding elements they have in common to devise a strong causative prior for the mechanics of what *precisely* he likes in stories. This is what I mean by the \"story of stories\" thing, and it's deeply related to the whole specificatino complexity and semantic specification learning theses I've written. From one story, you have a minimal set to merely rule out what he doesn't like and what is not incompatible with what he likes (though both of those can be revised or violated--demonstrate \"surprise\" to handle one-off exceptions to resolve imperfect story matches, so one story he likes that happens to also be a romance doesn't rule out \"he doesn't like romances\" as a valid rule--hell, sometimes stories are so good that some bad parts are tolerated. This is exactly what \"significance weighting does with math). When you have two stories, then you have a set that establishes a ternary truth statement--If the set of what he likes both are ruled as being X then he likes X, if both are \"not Y\" (e.g. both are not science fiction) then you can hypothesize a causative rule of \"he doesn't like Y\", and where the two are in contradiction you can form a strong hypothesized rule that what he likes is NOT INFORMED by that quality. That last one is key--if he can ascribe a state to two items that have constradictory story models to them in a dimension, then the logical prior is that that element isn't just \"can't form a conclusion about this\", it's *actively informative* that what he likes is *not* a function of that domain. I think that might be the key element you're missing, it's the detective move, the specification complexity move--what does it actually take to achieve exact learning of the parameters that define a problem space or a statement of truth correctly and in a way that is distinguisable from every other legal/valid interpretation of the truth?. Finally, as the amount of information increases, as you're told more about his preferences, some rules are strengthened and supported and promoted to \"fact\", and the connections between dimensions (e.g. \"he doesn't hate romance, but only tolerates it in epics or classics, not science fiction\") themselves become rules and *explanatory* ones that search for the most parismonius legal coherent connection between all available data, with \"significance weighting\" driven handling of \"surprise\" and tolerance for warranted exceptions to single violations without killing rules. This is the way you get to exact learning, a definably-correct statement of fact about what a thing means. I'm not even just vibing that, my \"Semantic Specification learning\" thesis is *literally* a proven learning theory (with lean proofs and everything) of this exact statement, an articulation of the learning dynamics and information-theoretic basis for going from PAC to exact learning, with the \"specification complexity\" thesis as the (again, literally proven with compiled proofs) complexity metric that defines how this learning is achieved."
+  },
+  {
+   "unit_id": "u7",
+   "span": [
+    7673,
+    8148
+   ],
+   "sha256": "562422d6dccb78fbf697433c954f1a29e140fd2a14fb550b28be54e6df86be13",
+   "text": "Okay, this was a lot, I know. I want you to read everything I talked about and reconsider, in that light, what Regenesis is and what this project is supposed to be. I then want you to think it over with Codex as a consultant, THEN come back to me with your understanding of what my thesis is and how this is meant to be built. Also save this out somewhere, it's one of the few times I've fully laid out this entire concept and the learning theory behind it in a single place."
+  }
+ ],
+ "attribution": {
+  "author": "rohan_vinaik",
+  "speaker": "rohan_vinaik",
+  "quoted_speaker": null,
+  "evidence": "Exported from Apple Notes (ICNote/p4051) matching founder selection date 2026-07-07; located founder turns exclude copied assistant replies",
+  "state": "verified"
+ },
+ "facets": [
+  "conversational",
+  "explanatory",
+  "conceptual"
+ ],
+ "roles": [
+  {
+   "unit_ids": [
+    "u1",
+    "u2",
+    "u3",
+    "u4"
+   ],
+   "role": "content",
+   "selection_reason": "Founder content/expression: basic explanation of difficult information structure",
+   "selected_by": "rohan_vinaik"
+  },
+  {
+   "unit_ids": [
+    "u1",
+    "u2",
+    "u3",
+    "u4"
+   ],
+   "role": "expression",
+   "selection_reason": "Founder expression: distilling a complex structural issue to basic communicable terms",
+   "selected_by": "rohan_vinaik"
+  }
+ ],
+ "review": {
+  "reviewer": "founder_ledger",
+  "timestamp": "2026-10-23T23:35:00Z",
+  "state": "pending"
+ }
+}

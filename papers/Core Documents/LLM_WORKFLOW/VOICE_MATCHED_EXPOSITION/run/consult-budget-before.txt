@@ -1,0 +1,11 @@
+Codex (plan prolite)
+  snapshot 2026-12-09T00:36:54.290Z: a past measurement; the windows move after it
+  primary (7 d window): 98.0% used · resets Thu 10 Dec 03:10 (in 1869 min)
+  secondary: not reported
+  credits: balance 0
+  its last turn: 234798 tokens in · 4255 out
+Antigravity (agy /usage, now: models in a group share a weekly limit, charged by token cost)
+  Gemini Models (Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator (Neon), Orchestrator (Carbon), Orchestrator (Argon)), weekly: 100.0% left · resets Tue 15 Dec 20:01 (in 10080 min)
+  Gemini Models (Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator (Neon), Orchestrator (Carbon), Orchestrator (Argon)), 5h: 100.0% left · resets Wed 09 Dec 01:01 (in 300 min)
+  Claude and GPT models (Claude Opus 5.5, Claude Sonnet 5.5), weekly: 100.0% left · reset time not reported
+  Claude and GPT models (Claude Opus 5.5, Claude Sonnet 5.5), 5h: 100.0% left · reset time not reported

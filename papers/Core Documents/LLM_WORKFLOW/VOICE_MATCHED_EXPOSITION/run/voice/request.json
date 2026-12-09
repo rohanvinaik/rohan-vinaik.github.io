@@ -1,0 +1,457 @@
+{
+ "schema": "voice.composition-request/1",
+ "request_id": "story-of-stories-chapter",
+ "purpose": {
+  "scope": "document",
+  "document_kind": "formal_thesis",
+  "audience": "an intelligent reader new to the project",
+  "document_point": "Explain what can be known from a set of readings of stories, and how Specification Complexity, Semantic Specification Learning, significance weighting and Regenesis make that knowledge exact in a defined domain.",
+  "section_job": "Carry one account from the fire through plural readings and the story of stories to exact learning.",
+  "reader_before": "The reader knows Shannon's measure and has not seen the story of stories.",
+  "reader_after": "The reader can say what is specified by two tellings, how much must be told, and how a rule is promoted to fact."
+ },
+ "catalog_path": "/tmp/main_theory_work/voice/source-cases-copy.json",
+ "review": {
+  "state": "pending",
+  "reviewer": "agent_proposed"
+ },
+ "selected_cases": [
+  {
+   "case_id": "rohan-statement-story-of-stories-20261208",
+   "role": "content",
+   "required": true
+  },
+  {
+   "case_id": "rohan-statement-story-of-stories-20261208",
+   "role": "expression",
+   "required": true,
+   "unit_ids": [
+    "u1",
+    "u3",
+    "u4",
+    "u5"
+   ]
+  },
+  {
+   "case_id": "rohan-note-information-theory-intuition",
+   "role": "expression",
+   "required": true,
+   "unit_ids": [
+    "u1"
+   ]
+  },
+  {
+   "case_id": "rohan-note-don-quixote",
+   "role": "expression",
+   "required": true
+  },
+  {
+   "case_id": "rohan-note-kind-of",
+   "role": "teaching",
+   "required": true
+  },
+  {
+   "case_id": "rohan-note-negative-specification",
+   "role": "expression",
+   "required": true,
+   "unit_ids": [
+    "u1",
+    "u2",
+    "u3",
+    "u4",
+    "u5",
+    "u7"
+   ]
+  },
+  {
+   "case_id": "rohan-note-did-a-thing",
+   "role": "expression",
+   "required": true
+  },
+  {
+   "case_id": "rohan-note-how-to-speak",
+   "role": "teaching",
+   "required": true,
+   "unit_ids": [
+    "u1",
+    "u2"
+   ]
+  },
+  {
+   "case_id": "winston-holmes-manifesto-vision",
+   "role": "register_example",
+   "required": true
+  }
+ ],
+ "content_items": [
+  {
+   "item_id": "grain",
+   "kind": "claim",
+   "state": "required",
+   "reframing_allowed": true,
+   "text": "A count of every tree burned and the statement that a fire burns in the forest are both correct; each is more correct in the semantic domain it fits, and irrelevant bits of information drown the salient story. To track the fire you need the numbers, to inform people the narrative, to stop it both.",
+   "source_refs": [
+    {
+     "case_id": "rohan-statement-story-of-stories-20261208",
+     "unit_id": "u1"
+    }
+   ],
+   "approved_by": "rohan_vinaik:statement_2026-12-08"
+  },
+  {
+   "item_id": "project",
+   "kind": "claim",
+   "state": "required",
+   "reframing_allowed": true,
+   "text": "The fire passage is both an articulation of what the project is to do and an explanation of how to build it.",
+   "source_refs": [
+    {
+     "case_id": "rohan-statement-story-of-stories-20261208",
+     "unit_id": "u2"
+    }
+   ],
+   "approved_by": "rohan_vinaik:statement_2026-12-08"
+  },
+  {
+   "item_id": "bigger-separate",
+   "kind": "claim",
+   "state": "required",
+   "reframing_allowed": true,
+   "text": "If two tellings say the same thing, the story is both bigger and separate; the information received is the union of the two coherent narratives, and a lover of Beowulf and the Odyssey is correctly and parsimoniously a lover of epics.",
+   "source_refs": [
+    {
+     "case_id": "rohan-statement-story-of-stories-20261208",
+     "unit_id": "u3"
+    }
+   ],
+   "approved_by": "rohan_vinaik:statement_2026-12-08"
+  },
+  {
+   "item_id": "plural",
+   "kind": "claim",
+   "state": "required",
+   "reframing_allowed": true,
+   "text": "Beowulf is an epic and also the tragedy of Grendel; each is a coherent, correct and complete story model, and one can disagree about an interpretation without it ever being wrong.",
+   "source_refs": [
+    {
+     "case_id": "rohan-statement-story-of-stories-20261208",
+     "unit_id": "u4"
+    }
+   ],
+   "approved_by": "rohan_vinaik:statement_2026-12-08"
+  },
+  {
+   "item_id": "knowable",
+   "kind": "claim",
+   "state": "required",
+   "reframing_allowed": true,
+   "text": "Can he be said to love tragedies? Yes, as an objective fact about the liked story; but whether what he loves includes its tragic reading is not knowable from a few examples; what he loves might be stories with two different lawful models.",
+   "source_refs": [
+    {
+     "case_id": "rohan-statement-story-of-stories-20261208",
+     "unit_id": "u5"
+    }
+   ],
+   "approved_by": "rohan_vinaik:statement_2026-12-08"
+  },
+  {
+   "item_id": "what-can-you-know",
+   "kind": "claim",
+   "state": "required",
+   "reframing_allowed": true,
+   "text": "The question is what can be known about what this person likes. Winston built the capacity to construct valid, coherent stories; the addition is to specify exactly what can be said once the story model exists: that taste is not orthogonal to tragedy, and that it is not correct to say everyone who loves Beowulf loves tragedies or epics.",
+   "source_refs": [
+    {
+     "case_id": "rohan-statement-story-of-stories-20261208",
+     "unit_id": "u6"
+    }
+   ],
+   "approved_by": "rohan_vinaik:statement_2026-12-08"
+  },
+  {
+   "item_id": "one-story",
+   "kind": "claim",
+   "state": "required",
+   "reframing_allowed": true,
+   "text": "From one story there is a minimal set that rules out what he does not like and what is not incompatible with what he likes; both can be revised, and surprise handles one-off exceptions; a liked story that is also a romance does not rule out a rule against romances, and sometimes a story is good enough that bad parts are tolerated; significance weighting does this with math.",
+   "source_refs": [
+    {
+     "case_id": "rohan-statement-story-of-stories-20261208",
+     "unit_id": "u6"
+    }
+   ],
+   "approved_by": "rohan_vinaik:statement_2026-12-08"
+  },
+  {
+   "item_id": "ternary",
+   "kind": "claim",
+   "state": "required",
+   "reframing_allowed": true,
+   "text": "Two stories give a ternary truth statement: both X means he likes X; both not Y means hypothesize he does not like Y; contradiction in a dimension means a strong hypothesis that what he likes is not informed by that quality, and is actively informative as the detective move, the specification complexity move.",
+   "source_refs": [
+    {
+     "case_id": "rohan-statement-story-of-stories-20261208",
+     "unit_id": "u6"
+    }
+   ],
+   "approved_by": "rohan_vinaik:statement_2026-12-08"
+  },
+  {
+   "item_id": "exact",
+   "kind": "claim",
+   "state": "required",
+   "reframing_allowed": true,
+   "text": "The question is what it takes to achieve exact learning of the parameters that define a problem space, in a way distinguishable from every other lawful interpretation.",
+   "source_refs": [
+    {
+     "case_id": "rohan-statement-story-of-stories-20261208",
+     "unit_id": "u6"
+    }
+   ],
+   "approved_by": "rohan_vinaik:statement_2026-12-08"
+  },
+  {
+   "item_id": "promotion",
+   "kind": "claim",
+   "state": "required",
+   "reframing_allowed": true,
+   "text": "As information increases, rules are strengthened and promoted to fact; connections between dimensions become explanatory rules that seek the most parsimonious lawful coherent connection, with significance weighting handling surprise and tolerating warranted exceptions without killing rules.",
+   "source_refs": [
+    {
+     "case_id": "rohan-statement-story-of-stories-20261208",
+     "unit_id": "u6"
+    }
+   ],
+   "approved_by": "rohan_vinaik:statement_2026-12-08"
+  },
+  {
+   "item_id": "theories",
+   "kind": "claim",
+   "state": "required",
+   "reframing_allowed": true,
+   "text": "Semantic Specification Learning is a proven learning theory of this statement, the learning dynamics and information-theoretic basis for going from PAC to exact learning; Specification Complexity is the proven complexity metric that defines how the learning is achieved.",
+   "source_refs": [
+    {
+     "case_id": "rohan-statement-story-of-stories-20261208",
+     "unit_id": "u6"
+    }
+   ],
+   "approved_by": "rohan_vinaik:statement_2026-12-08"
+  }
+ ],
+ "narrative": {
+  "dependencies_in": [
+   "statement"
+  ],
+  "dependencies_out": [
+   "chapter"
+  ],
+  "parts": [
+   {
+    "part_id": "fire",
+    "job": "Show that two correct readings of one event answer different questions, and that the salient one is lost to an exact count.",
+    "reader_before": "The reader holds Shannon's measure and the thought that more information is more correct.",
+    "reader_after": "The reader holds that correctness is relative to a question and that the grain of a reading is chosen by what it is for.",
+    "dependencies_in": [
+     "statement"
+    ],
+    "dependencies_out": [
+     "fire-readings"
+    ]
+   },
+   {
+    "part_id": "plurality",
+    "job": "Establish plural lawful readings of one telling, each complete in its frame, counted.",
+    "reader_before": "The reader holds that readings have grains.",
+    "reader_after": "The reader holds that a story has a countable set of lawful readings and that disagreement is not error.",
+    "dependencies_in": [
+     "fire-readings"
+    ],
+    "dependencies_out": [
+     "plural-readings"
+    ]
+   },
+   {
+    "part_id": "story-of-stories",
+    "job": "Teach the move from one liked story to two: minimal set, ternary statement and the informative contradiction.",
+    "reader_before": "The reader holds plural lawful readings.",
+    "reader_after": "The reader can say exactly what two tellings license about the one who loves them.",
+    "dependencies_in": [
+     "plural-readings"
+    ],
+    "dependencies_out": [
+     "story-of-stories-move"
+    ]
+   },
+   {
+    "part_id": "specification",
+    "job": "Give the complexity measure and dynamics by which exact identification is counted and approached.",
+    "reader_before": "The reader holds the move but not its measure.",
+    "reader_after": "The reader holds sigma, the five fields, the trajectory and the bulk-to-tail transition.",
+    "dependencies_in": [
+     "story-of-stories-move"
+    ],
+    "dependencies_out": [
+     "exactness-measure"
+    ]
+   },
+   {
+    "part_id": "semantic-specification",
+    "job": "Carry the measure to meaning: readings as degrees of freedom, surprise, the completeness equation.",
+    "reader_before": "The reader holds sigma for programs.",
+    "reader_after": "The reader holds sigma_sem, surprise, learning as persisted surprise and the completeness equation.",
+    "dependencies_in": [
+     "exactness-measure"
+    ],
+    "dependencies_out": [
+     "semantic-measure"
+    ]
+   },
+   {
+    "part_id": "significance",
+    "job": "Teach how exceptions are tolerated and how a promoted rule is admitted.",
+    "reader_before": "The reader holds the dynamics.",
+    "reader_after": "The reader holds significance, kappa, the spine floor, bridges and the guard.",
+    "dependencies_in": [
+     "semantic-measure"
+    ],
+    "dependencies_out": [
+     "exception-and-promotion"
+    ]
+   },
+   {
+    "part_id": "regenesis",
+    "job": "Show the machinery that reads a story, recognizes plural readings and learns across stories, and say what is built and what is design.",
+    "reader_before": "The reader holds the theory.",
+    "reader_after": "The reader can say what Regenesis does for each move and what is not yet built.",
+    "dependencies_in": [
+     "exception-and-promotion"
+    ],
+    "dependencies_out": [
+     "machinery"
+    ]
+   },
+   {
+    "part_id": "path",
+    "job": "Assemble the field and the path from approximate to exact learning in a defined domain.",
+    "reader_before": "The reader holds each part.",
+    "reader_after": "The reader holds one account in which the parts answer successive questions.",
+    "dependencies_in": [
+     "machinery"
+    ],
+    "dependencies_out": [
+     "chapter"
+    ]
+   }
+  ],
+  "moves": [
+   {
+    "move_id": "fire-case",
+    "kind": "familiar_case",
+    "content_ids": [
+     "grain",
+     "project"
+    ],
+    "reader_transition": "Open on two reports of one fire and let each be right for its question.",
+    "reason": "The point is visible before it is named.",
+    "guidance_refs": [
+     {
+      "case_id": "rohan-note-information-theory-intuition",
+      "unit_id": "u1"
+     }
+    ]
+   },
+   {
+    "move_id": "beowulf-case",
+    "kind": "familiar_case",
+    "content_ids": [
+     "bigger-separate",
+     "plural",
+     "knowable"
+    ],
+    "reader_transition": "Let Beowulf carry plural lawful readings and the limit of what a liked story tells.",
+    "reason": "A familiar story makes plurality unmistakable.",
+    "guidance_refs": [
+     {
+      "case_id": "rohan-note-don-quixote",
+      "unit_id": "u1"
+     }
+    ]
+   },
+   {
+    "move_id": "what-can-be-said",
+    "kind": "question",
+    "content_ids": [
+     "what-can-you-know",
+     "one-story",
+     "ternary"
+    ],
+    "reader_transition": "Ask what can be known and answer with the minimal set and the ternary statement.",
+    "reason": "The question is the chapter's.",
+    "guidance_refs": [
+     {
+      "case_id": "rohan-note-kind-of",
+      "unit_id": "u1"
+     }
+    ]
+   },
+   {
+    "move_id": "exactness",
+    "kind": "mapping",
+    "content_ids": [
+     "exact",
+     "theories"
+    ],
+    "reader_transition": "Map each move onto the quantity that counts it.",
+    "reason": "Each quantity answers one question.",
+    "guidance_refs": [
+     {
+      "case_id": "rohan-note-negative-specification",
+      "unit_id": "u1"
+     }
+    ]
+   },
+   {
+    "move_id": "promotion-and-exceptions",
+    "kind": "contrast",
+    "content_ids": [
+     "promotion",
+     "one-story"
+    ],
+    "reader_transition": "Contrast a rule held with exceptions against a rule killed by one.",
+    "reason": "Warranted exceptions need a measure.",
+    "guidance_refs": [
+     {
+      "case_id": "rohan-note-did-a-thing",
+      "unit_id": "u1"
+     }
+    ]
+   }
+  ]
+ },
+ "axis_intents": [
+  {
+   "axis_id": "register.formality",
+   "change_from_content_source": "increase",
+   "target_description": "Professional thesis prose that keeps his concepts intelligible.",
+   "reason": "Formal chapter in the register of the Genesis Manifesto.",
+   "required": false
+  },
+  {
+   "axis_id": "rhetoric.adversarial_force",
+   "change_from_content_source": "decrease",
+   "target_description": "Teaching, not arguing.",
+   "reason": "The chapter explains.",
+   "required": false
+  }
+ ],
+ "lexicon_identity": "59088e8dc7bca2a75ef82ab0239a0659601f56945f860793fb8ac987a3a982a5",
+ "evidence_ids": [
+  "rohan-conversational-explanatory",
+  "rohan-formal-argumentative-neutral",
+  "winston-holmes-manifesto-vision"
+ ],
+ "heldout_case_ids": [
+  "accepted-v7-s35"
+ ]
+}

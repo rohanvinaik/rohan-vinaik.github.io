@@ -1,0 +1,6 @@
+Codex (plan prolite)
+  snapshot 2026-12-09T01:14:09.810Z: a past measurement; the windows move after it
+  primary (7 d window): 98.0% used · resets Thu 10 Dec 03:10 (in 1799 min)
+  secondary: not reported
+  credits: balance 0
+  its last turn: 69861 tokens in · 4353 out
