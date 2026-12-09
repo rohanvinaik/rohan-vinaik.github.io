@@ -78,3 +78,38 @@ document); citations, "As proposed": cite the formal works only (Specification C
 Constrained Resolution, Significance-Weighting, What an <Object> Is, the COEC Thesis and Foundations, Ephemeris, The
 Story of Stories) and the field's literature; describe the built systems (Detective, Homeostat, TrialLedger,
 Regenesis, the clearinghouse) as systems, without quoting their READMEs, docstrings or internal design docs.
+
+**2026-12-09, the rewrite and the guide.** After reading the committed chapter, Rohan:
+
+> I tried to get another agent to do the same thing for another element of my work, but it really didn't seem to get the
+> whole "like a textbook or thesis chapter" thing. It's kind of a mess. It facially follows the correct format,  but it
+> WAY over-fits to the random scratch notes and projects I based it off. I'd like you to read the workflow document
+> guiding it ('/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/Core Documents/LLM_WORKFLOW/VOICE_MATCHED_EXPOSITION/VOICE_MATCHED_EXPOSITION.md'),
+> the thing it produced ('/Users/rohanvinaik/Projects/rohan-vinaik.github.io/papers/Core Documents/THE_REGULATORS_MODEL.md'),
+> then both (1) figure out how to rewrite this using the same sort of method as described to do it *properly* while also
+> sounding and reading publication-ready, not like a rambling, half-crazed pile of notes no one could understand without
+> reading every scratch note or paper I've written, and (2) improve the workflow document so it doesn't repeat such an
+> issue?
+
+And, on the voice profiler: "The voice profiler isn't broken, it's just incomplete with graceful degradation."
+
+**2026-12-09, build status, and The Story of Stories.** Asked whether every build label (built, tested, live-observed,
+not yet built) goes, the mechanism stated as design in the present tense, with only the mathematical labels (proved,
+stated, conjectured) kept, shown §2.3's "The deficit's carry across a seat transfer is built, and tested with a runner
+that delivers the files; a live check of the copy is not observed" against "The deficit is carried across a change of
+seat, so that a transfer never resets it", Rohan:
+
+> Oh lord, then yeah, I guess the STORY_OF_STORIES one needs to be rewritten properly as well. Yes, approve your
+> question/suggestion, that's the better version and what I intended
+
+**2026-12-09, measured results.** Asked whether a result found on data is kept only where the argument needs it,
+stated plainly without its run history (the rule library's mean out-degree near one half against a maximum near ten,
+which makes the depth paradox), and otherwise dropped (the small test of four narratives and three impersonal
+processes, in the Regulators chapter's §4.1), Rohan: "Yes, that rule".
+
+**2026-12-09, the ground for the Regulators rewrite.** Shown the ground (the chapter teaches one idea to a reader
+without his repositories; his statement's order; the clearinghouse as a design, "the Captain" kept as a defined term,
+the rest of the fleet out; the opening on a thermostat in the sun, returning above a heating vent as the observer in
+its own plant, the load-300 case once in §2 as the design's own case; the build ledger, manuscripts, code identifiers,
+audits, benchmarks and remarks on his papers out; the closing table's statuses proved, stated, conjectured), Rohan:
+"Approve ground".
