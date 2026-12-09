@@ -26,12 +26,12 @@ can be inspected, pinned and corrected from outside.
 ## The Question
 
 A workstation is asked to take a share of a fleet's work. It is the most powerful machine in a set of five, and it is
-the one he sits at. A controller written for the fleet judges each node's occupancy by its load average against its
-core count, which is the habit of a Linux server, and by that rule the workstation is overloaded whenever the load
-passes the number of its cores. He has watched the machine "work fine with a load over 300." The controller would have
-pushed work off a machine that was not strained, and kept the machine from doing the work it does best. His correction
-was that load "should be *normalized*": "each computer's assessed occupancy/'load' should reflect what actually
-impacts its performance."
+the one the operator sits at. A controller written for the fleet judges each node's occupancy by its load average
+against its core count, which is the habit of a Linux server, and by that rule the workstation is overloaded whenever
+the load passes the number of its cores. He has watched the machine "work fine with a load over 300." The controller
+would have pushed work off a machine that was not strained, and kept the machine from doing the work it does best. His
+correction was that load "should be *normalized*": "each computer's assessed occupancy/'load' should reflect what
+actually impacts its performance."
 
 Nothing in the controller was wrong as a controller. It sensed, compared with a setpoint, and acted, and it did so
 consistently. What was wrong was the model it held of the thing it regulated. It took a count of runnable tasks to be
@@ -362,8 +362,8 @@ by progressive elimination and not searched. Its standard case is Monty Hall, wh
 two others the car is not behind and the pair's two chances in three rest on the one door left (OBJ, §1.5). The
 document asserts the move in each of the program's domains, and the account takes it as his statement of how
 constraint does its work. In Ashby's terms the move is variety attenuation. A constraint that removes a set of
-admissible states before a choice is made lowers the variety that the regulator must match. The specification of the
-fleet's control system, whose words are the lead's and not the operator's, says so in these terms of a declared role.
+admissible states before a choice is made lowers the variety that the regulator must match. The fleet's specification,
+in the lead's words and not the operator's, names a declared role variety attenuation.
 
 ### 2.2 Developmental, Not Only Homeostatic
 
@@ -495,10 +495,10 @@ the carried state to price what remains.
 The status of this is as the specification's progress record gives it, and we state it exactly. The state laws, the
 three-part price, the plan comparison and the developmental loop of §4 are **built and tested**. The first controller,
 with its load share, its soft-limit gate and its slot reserve, has been removed from the source (commit 9bcbdede); he
-said "Do it" to that removal once the new controller passed its acceptance, and it was made. The live runs have not
-been made. Of the live runs, the profiling of the five nodes was run, and the sweep for the swap knee did not complete
-on any of them. The live controller deciding on a measured headroom and the live developmental loop were not run. A
-real installation has no measured headroom recorded yet, so the controller reads it as unknown and dispatches the
+said "Do it" to that removal once the new controller passed its acceptance, and it was made. Apart from the profiling
+of the five nodes, which was run and in which the sweep for the swap knee did not complete on any node, the live runs
+have not been made. The live controller deciding on a measured headroom and the live developmental loop were not run.
+A real installation has no measured headroom recorded yet, so the controller reads it as unknown and dispatches the
 declared fallback. The certified band of §4 is a specification and is not built. The wear that §2.4 describes is read
 as unknown: for every node but the laptop by the specification's own rule, and for the laptop because the record holds
 no matched pair of settled measurements to read it from.
@@ -539,7 +539,7 @@ it keeps Ephemeris's claim for Ephemeris's own system and does not make it the s
 band that would set the controller's horizon and its cadence in Ephemeris's manner is specified and not built.
 
 Kami extends the pattern to the machine itself. His principle, from 2026-11-13, is that "wear is physics, not noise."
-A computer is to be "modeled as a perfect physical representation of the laws of physics and thermodynamics, as
+A computer is to be "modeled as a perfect phsycial [sic] representation of the laws of physics and thermodynamics, as
 Ephemeris models it." Where it degrades, "that shows up not as 'noise', but as a computable element." Dust in the fins
 and drying paste are slow variables with their own dynamics, the operator's work is a forcing term, and an instrument
 has dynamics of its own. Kami's claim map gives each principle its standing, and for wear it is the lowest. Wear as a
@@ -597,16 +597,16 @@ The paper states that all its results are formalized in about ten thousand lines
 translated the author's informal proofs into Lean, and that the checker, and not the translation, is what is trusted.
 Where the chapter writes "proved" for an SC result it means formalized in that sense. A small case, constructed here
 and built to show the counting, carries the definition into the account's own territory. Suppose a regulator sheds
-work from a node when the node's strain, the slowdown of its work against its unloaded baseline in tens of percent,
-reaches 50, so that the function is "shed if and only if the strain is at least 50." Let the strain take the eleven
-values $0, 10, \dots, 100$. Let the mutation policy move the threshold to any of the twelve values $0, 10, \dots,
-110$, the last meaning never to shed. That gives eleven rivals besides the program, every one of them a different
-function on the eleven inputs. A test is an input, and it kills a rival exactly when the rival and the program answer
-differently there. The input 40 is answered "keep" by the program and "shed" by every rival with a threshold of 40 or
-less, so it kills five rivals. The input 50 is answered "shed" by the program and "keep" by every rival with a
-threshold above 50, so it kills six. No single input kills all eleven, since an input below 50 separates the program
-only from thresholds at or below it and an input at or above 50 only from thresholds above it. So $\sigma = 2$, and
-the two tests that settle it are the inputs on either side of the boundary.
+work from a node when the node's strain, the slowdown of its work against its unloaded baseline measured in percent,
+in steps of ten, reaches 50, so that the function is "shed if and only if the strain is at least 50." Let the strain
+take the eleven values $0, 10, \dots, 100$. Let the mutation policy move the threshold to any of the twelve values $0,
+10, \dots, 110$, the last meaning never to shed. That gives eleven rivals besides the program, every one of them a
+different function on the eleven inputs. A test is an input, and it kills a rival exactly when the rival and the
+program answer differently there. The input 40 is answered "keep" by the program and "shed" by every rival with a
+threshold of 40 or less, so it kills five rivals. The input 50 is answered "shed" by the program and "keep" by every
+rival with a threshold above 50, so it kills six. No single input kills all eleven, since an input below 50 separates
+the program only from thresholds at or below it and an input at or above 50 only from thresholds above it. So $\sigma
+= 2$, and the two tests that settle it are the inputs on either side of the boundary.
 
 The same case shows what a survivor is. After the single test at 50, six rivals are dead and five survive: the
 thresholds from 0 to 40. They name what the suite leaves open, which is whether the regulator should shed at a strain
@@ -859,9 +859,12 @@ to each independent progress residual. The axiom named a threshold, and the spec
 measurement: the loop fires only when the lower bound of the acceleration range exceeds the nuisance band, the
 ordinary curvature seen in matched repeat runs at the same spacing. It also requires that the latest deficit rate be
 reliably positive. There is no fixed $\theta$. Where three comparable anchors do not exist, the loop has no input and
-abstains. The anchors are spaced so that their pairings span two lengths, because a steady drift grows with the span
-and a random wander with its square root, which is how drift is told from wander. This is the same arithmetic that OBJ
-uses to space the anchors of its running instance (§1.4).
+abstains. The spacing is the shortest that covers the telemetry refresh and the reporting delay and that follows a
+placement change long enough to have affected measured service, with three anchors in one comparable regime. The same
+requirement states a further rule, that the anchors' pairings span two lengths, because a steady drift grows with the
+span and a random wander with its square root, and that rule is specified and not built (its task, 13.12, is open).
+OBJ separates drift from wander by the same arithmetic in its running instance (§1.4). The account here notes the
+correspondence and claims for the specification only what its text says.
 
 What the loop changes is a finite menu, one causal part at a time: the breakpoints and prices of the reserve cost, a
 default share, the response tolerance, or a relation that the closure uses. A change is a trial, run on new admissions
@@ -942,10 +945,10 @@ worth: "how improbable its N-hop reconstruction chain is by idle coincidence —
 interesting story*."
 
 We call this quantity **significance**. It is surprise, the information $-\log_2 p$ of an outcome under a model,
-turned inward on the engine's own derivations. He named the method for the clearinghouse in the same words in which he
-named the model: "Did you read 'significance weighting'? That's a very important paper for you to read to understand
-how we can do this right, in addition to Kami." This section states the quantity in its own paper's setting, then the
-three things that govern it, then what the clearinghouse builds under the name.
+turned inward on the engine's own derivations. He named the method for the clearinghouse in the same message in which
+he named kami as the other model: "Did you read 'significance weighting'? That's a very important paper for you to
+read to understand how we can do this right, in addition to Kami." This section states the quantity in its own paper's
+setting, then the three things that govern it, then what the clearinghouse builds under the name.
 
 ### 5.1 Depth Weighted by Branching Freedom
 
@@ -987,17 +990,18 @@ opening it turns the layer from a passive ranking into a selection pressure towa
 ### 5.2 $\kappa$, and the Chain That Is a Compression
 
 A deep chain can be significant because it is improbable or because it is a rule in disguise, and SW separates them
-with a second quantity. The depth paradox is that depth alone ranks forced chains and free ones together. The
-resolution takes the measured discount to be $\kappa$, the marginal coverage of the chain, which SSL defines in its
-own setting. For a set $S$ of told facts, SSL writes $\kappa(v \mid S) = \lvert \mathrm{cover}(v) \setminus
-\mathrm{cover}(S) \rvert$, the number of readings a further fact resolves beyond those the told facts already resolve,
-read through the IS-A neighborhood of the encoding that enumerates readings. Since the coverage $f(S) = \lvert
-\bigcup_{v \in S} \mathrm{cover}(v) \rvert$ is monotone and submodular, $\kappa$ is antitone as facts accrue, and a
-greedy choice of the highest $\kappa$ is within $1 - 1/e$ of the best choice (Nemhauser, Wolsey and Fisher, 1978). SSL
-states `coverage_submodular`, `marginal_antitone` and `greedy_coverage_bound` as machine-checked. SW notes that they
-rest on coverage over a fixed ground structure. The account here reads the Lean file of the last as taking the greedy
-contraction as a hypothesis, which SSL does not state. Submodularity is diminishing returns: a fact adds less coverage
-the more has already been told. The IS-A neighborhood is the graph of what is a kind of what.
+with a second quantity. The depth paradox, as SW states it, is that with $b < 1$ a deeper chain scores as less
+significant (§5.1). The resolution takes the measured discount to be $\kappa$, the marginal coverage of the chain,
+which SSL defines in its own setting. For a set $S$ of told facts, SSL writes $\kappa(v \mid S) = \lvert
+\mathrm{cover}(v) \setminus \mathrm{cover}(S) \rvert$, the number of readings a further fact resolves beyond those the
+told facts already resolve, read through the IS-A neighborhood of the encoding that enumerates readings. Since the
+coverage $f(S) = \lvert \bigcup_{v \in S} \mathrm{cover}(v) \rvert$ is monotone and submodular, $\kappa$ is antitone
+as facts accrue, and a greedy choice of the highest $\kappa$ is within $1 - 1/e$ of the best choice (Nemhauser, Wolsey
+and Fisher, 1978). SSL states `coverage_submodular`, `marginal_antitone` and `greedy_coverage_bound` as
+machine-checked. SW notes that they rest on coverage over a fixed ground structure. The account here reads the Lean
+file of the last as taking the greedy contraction as a hypothesis, which SSL does not state. Submodularity is
+diminishing returns: a fact adds less coverage the more has already been told. The IS-A neighborhood is the graph of
+what is a kind of what.
 
 SW's use is the following. A deep chain of high $\kappa$ is a compression of the graph, a bulk of readings resolved by
 one rule, so it has high significance and is proposed as a rule. A deep chain of low $\kappa$, whose hops are
@@ -1152,12 +1156,12 @@ declared relation names as a default is not made strict by his approval: approva
 
 ### 6.2 Two-Sign Elimination to a Certified Nothing
 
-Homeostat is the operator's project for diagnosing a mechanism from the shadow it casts on a prior web of couplings,
-and it is named for Ashby's machine, "because the thing under study is regulation." Its theory text defines coherence
-in its own terms: a mechanism is coherent "when a small, structured set of constraints pins it uniquely, and that is a
-property of the mechanism, not of any cohort's frequency table." That is $\sigma$ of §3, applied to a candidate set,
-and the text identifies it as such. The engine does not compute a number called minimum $\sigma$. It reports the
-number of steps of its elimination.
+Homeostat is the operator's project for reading the coupled mechanism beneath a set of symptoms from the shadow it
+casts on a prior web of couplings, and it is named for Ashby's machine, "because the thing under study is regulation."
+Its theory text defines coherence in its own terms: a mechanism is coherent "when a small, structured set of
+constraints pins it uniquely, and that is a property of the mechanism, not of any cohort's frequency table." That is
+$\sigma$ of §3, applied to a candidate set, and the text identifies it as such. The engine does not compute a number
+called minimum $\sigma$. It reports the number of steps of its elimination.
 
 Its operator is built. `eliminate_two_sign` takes candidates, positive constraints and negative censors, and drives
 the survivor set to one of three ends: a unique survivor, a stuck plurality, or a **certified ⊥**. A positive
@@ -1170,12 +1174,12 @@ ABSTAIN otherwise. The project names four honest endings: a ranked set of candid
 certified nothing, and an abstention.
 
 The certified nothing is the clearinghouse's `certified_none`, which the specification's `close_nodes` returns as the
-placement where no node is left, with its causes. The idea log's shape for it, one that Claude proposed there for the
-designer to take or leave and that is not his words, is an empty set of placements together with the constraint that
-killed the last one. It is distinct from an abstention, which is a case of not enough known. A verdict is certified
-only when it is a value-kill, a resolved answer or a ⊥, and every observed position is of the verified tier. A
-reported datum is a run-kill. It constrains the read and banks nothing toward certification, a distinction that the
-document on negative specification, which accompanies Detective, makes, and that Detective's survivors keep (§3.6).
+placement where no node is left, with its causes. The idea log's shape for it, one that Claude proposed there for him
+to take or leave and that is not his words, is an empty set of placements together with the constraint that killed the
+last one. It is distinct from an abstention, which is a case of not enough known. A verdict is certified only when it
+is a value-kill, a resolved answer or a ⊥, and every observed position is of the verified tier. A reported datum is a
+run-kill. It constrains the read and banks nothing toward certification, a distinction that the document on negative
+specification, which accompanies Detective, makes, and that Detective's survivors keep (§3.6).
 
 Homeostat's convergent-edges operator tallies the distinct networks that witness a coupling, never the event rows, and
 gives one of four verdicts: killed, where support and a censor both stand, censor, coupling, or abstain. Its meter is
@@ -1316,7 +1320,7 @@ this: a model of 1.9 gigabytes drove a bake-off as well as one of 21.8, which th
 ceasing to matter once the intelligence lives in the deterministic engine. A second measurement marks the other side.
 A small model handed a shell and the mandate to run the check read the source and reported that the tool's output "did
 not contain a DO THIS line," which it had never generated. That is the line a tool of his prints to name the next
-command to run. The first is a single measurement, and the project's text says so.
+command to run. The bake-off is a single measurement, and the project's text says so.
 
 His earlier paper on constrained hallucination takes the generative seat seriously. Its framework, labelled
 theoretical, treats a language model as a plausibility engine, whose hallucination is "the core capability,
@@ -1367,11 +1371,12 @@ and "where the story supports nothing, it gives back nothing. A zero here is an 
 fill."
 
 Deterministic means that a decision is a pure function of its recorded inputs, and that each is pinned. Every decision
-in the clearinghouse is a function over plain values that returns a named string code, in a module of such functions
-that Detective pins, with the parameters positional and the shell around them thin. The code is a word and not a
-boolean because two outcomes that mean different things must not collapse into one. The architecture's statement of a
-unit of intelligence has the same restraint: a task instantiates the smallest set of parts that suffices, and a value
-that is not known is `null`, never guessed.
+in the clearinghouse is a function over plain values that returns a named string code, with the parameters positional
+and the shell around them thin. The invariant requires each such decision to be pinned by Detective, and on the record
+one clearinghouse function is certified so far (§3.4). The code is a word and not a boolean because two outcomes that
+mean different things must not collapse into one. The architecture's statement of a unit of intelligence has the same
+restraint: a task instantiates the smallest set of parts that suffices, and a value that is not known is `null`, never
+guessed.
 
 Abstention is what makes the first two usable. OBJ gives the information-theoretic reason in a comparison of two
 channels with the same rate of spoiled symbols. The binary symmetric channel delivers a wrong bit with probability $p$
@@ -1398,12 +1403,13 @@ The clearinghouse's version, in his words, is that the controller loop is the ce
 controller. The decision logic is held by the Captain, with the lieutenant ready to take the seat, so the place of
 deciding is not distributed. What is distributed is the plant, the information that reaches the decision, the parts
 that fill each seat, and the decision seats themselves. A Captain decides. A lieutenant holds the same decision logic
-and takes the seat while the Captain is not active. A witness seat has been discussed. Each decision line records its
-decider and its epoch. The developmental loop is distributed in another way, since one policy that it revises governs
-placements across all the nodes. What is central is the loop, in his words "not a central controller." The
-architecture of SquishOS puts it as the statement that the whole exists only as the description of its parts, the
-means of reaching them and the procedure that assembles them. It adds that a seat is filled at call time by whichever
-part fills it best at the moment.
+and takes the seat while the Captain is not active. Homebridge is the witness, a built vantage that probes the Captain
+from a second place, so that takeover does not rest on one observer. Each decision line records its decider and its
+epoch. The developmental loop is distributed in another way, since one policy that it revises governs placements
+across all the nodes. What is central is the loop, in his words "not a central controller." The architecture of
+SquishOS puts it as the statement that the whole exists only as the description of its parts, the means of reaching
+them and the procedure that assembles them. It adds that a seat is filled at call time by whichever part fills it best
+at the moment.
 
 COEC states the same thing at a smaller scale. A distributed-modular system has a residual that is not factorizable by
 a central variable: information flows across the boundaries of subsystems. The immune response is the Thesis's
@@ -1425,7 +1431,7 @@ the repair culture that follows is the same stance as the guard's: the system is
 outside. Mutually constituting closure, a property of Gánti's chemoton of three cycles each of which produces what
 another needs, is the document's example of a system whose parts constitute one another. Elimination is the universal
 move: holographic reconstruction, the apoha of Indian logic that defines by exclusion, and Monty Hall. The method is
-theoreticism, "the insistence that theoretical frameworks come before experimental programs," The Rubber Duck paper
+theoreticism, "the insistence that theoretical frameworks come before experimental programs." The Rubber Duck paper
 that the document cites gives its validity criterion as "coherence and generative power," which the document calls
 pre-empirical and not anti-empirical. And a dialectical move runs through it as a technical practice: find an apparent
 opposition and dissolve it "by showing that both poles are jointly constitutive of the phenomenon." The document lists
@@ -1569,7 +1575,7 @@ coherence answers, since a regulator that learns must also say what may be concl
 | Convergence of readings and of trajectories, and the ablation that tests them | Concluding | §6.3 | §4.3 | TriageGeist **built** and **measured**, its phase features removed; trajectory patterns **stated** |
 | Global consistency of local constraints, $H^1 = 0$ | Concluding | §6.4 | §6.1 | **Stated, with proof**: Theorem 10.2 of the COEC foundations and its one-sentence proof, not machine-checked; the Thesis's "could signal" and the Lean gluing lemma are context, a different statement |
 | The check sits outside the generator; the guard is engine-neutral; a bounded model is a seat | All three | §7.2 | §4.4, §8.3 | The operator's position, **stated**; two bake-off measurements, each single |
-| A decision is a pinned pure function returning a named code; every decision leaves a record; an abstention is a marked unknown | All three | §7.3 | §2.3, §8.3 | **Built and tested**; the erasure-channel capacities are standard |
+| A decision is a pinned pure function returning a named code; every decision leaves a record; an abstention is a marked unknown | All three | §7.3 | §2.3, §8.3 | **Built and tested**; Detective pinning required by the invariant, one function certified so far; the erasure-channel capacities are standard |
 | Information is a constraint on possible states; the completeness map counts what a question still needs | All three | §8.2 | §8.3 | Identity under OBJ's conditions; the corpus split of SW **conjectured** |
 
 *Table 1.* The chapter's principles, with the operation each serves, where the chapter states and uses it, and the
