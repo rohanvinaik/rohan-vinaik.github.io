@@ -19,6 +19,34 @@ about 20,000 words, but the same shape serves another concept, another reference
 
 ---
 
+## The files beside this guide
+
+All paths are relative to this guide. The folder `VOICE_MATCHED_EXPOSITION/` holds this document and the data of the first
+run, kept so the next run can reuse them and not rebuild them.
+
+| Path | What it is | What it is for |
+|---|---|---|
+| `reference/object-ch1.json` | the voice reference built from chapter 1 of *What an \<object\> is* (`voice.reference/1`, `metrics_version voice.metrics/1`, `reading_schema voice.reading/1`, domain `explanation`, register `formal`, status `partial`, 41 pieces of 500 words, `--raw`, 40 MB) | pass it to `compare --reference object-ch1`; it saves the 35-minute build (§15) |
+| `run/ACTUAL_RUN_RECORD.md` | the writer's record of the first run, from its transcript: commands, order, timings, refusals, waste, what it would do next time | the source of every command and timing in this guide; read it when a step here is unclear |
+| `run/OUTLINE.md` | the outline the writer worked from, with a status on each load-bearing claim | an example of an outline in the form §25 asks for |
+| `run/voice/request.json` | the `voice.composition-request/1` file | a model for the request (§13); copy and change |
+| `run/voice/source-cases-copy.json` | the catalog copy with his statement added as a case | a model for adding a case (§13); it holds private source text |
+| `run/voice/case_template_dump.json` | the case used as the template for the new one | shows the fields of a case |
+| `run/voice/brief.json`, `brief.md`, `brief.stdout` | the partial brief, its review-only rendering, and the `brief` command's output | what a partial brief looks like (`brief.md` opens "REVIEW ONLY - DO NOT DRAFT") |
+| `run/reference-build.json`, `run/reference-build.err` | the build's output, byte-identical to `reference/object-ch1.json`, and its stderr (the printed `NEXT` command) | the `.err` shows the next command; the `.json` is a duplicate and may be deleted to save 40 MB |
+| `run/compare-v1-v3.txt` | the one used comparison (human output, `partial`) | what a comparison prints, and what it does not (§15) |
+| `run/compare-v3-v4.txt` | empty: the killed comparison | evidence of the waste (§15) |
+| `run/read-v2.err` | the stderr of the unused `read` (its 2.1 GB output was deleted) | the printed `NEXT` command |
+| `run/codex-prompt1.md`, `run/codex-out1.txt` | the outline pass: prompt (3,486 words) and reply | a model prompt and the form of the findings (§24, §25) |
+| `run/codex-prompt2.md`, `run/codex-out2.txt` | the full-draft pass: prompt (31,839 words) and reply | the same for pass two |
+| `run/consult-budget-before.txt`, `run/consult-budget-after.txt` | the Codex budget windows before and after | what the budget check prints (§24) |
+
+**Care.** The reference, the catalog copy and the prompts contain source prose. The tool's README says private reference
+records contain source prose and must remain untracked; here they sit in a repository folder by decision, and the chapter
+they carry is already in this repository.
+
+---
+
 ## Part I — What this is for
 
 ### 1. The job
@@ -233,115 +261,225 @@ located words.
    Each case is a located source with roles, facets and attributed units. In the first run the catalog held 25 cases, all
    `review_state: pending`, and none for his statement and none for the reference.
 2. **Add his statement as a case, in a copy.** The private catalog is `.voice-revision/catalog/source-cases.json` in the
-   checkout. To keep to "write nothing inside the SquishOS checkout", copy the catalog to scratch, add a case there (schema
-   `tools/voice/contracts/source-case.schema.json`: author, roles, facets, source hash, attributed units with spans), and
-   point the request's `catalog_path` at the copy. The first run gave the statement the `content` role, and the `expression`
-   role for the units where he explains by example.
-3. **Write the request** (`voice.composition-request/1`, schema `tools/voice/contracts/composition-request.schema.json`;
-   the V7 example is `.voice-revision/v7-brief/founder-outline-review.request.json`). It carries `purpose` (scope,
+   checkout (keys `schema`, `created_at`, `purpose`, `cases`). To keep to "write nothing inside the SquishOS checkout",
+   load it with a short Python script run from scratch, copy a case of the same kind as a template (the run used
+   `rohan-note-information-theory-intuition`), append the new case, and save the whole catalog to scratch
+   (`/tmp/main_theory_work/voice/source-cases-copy.json`). The case the run added,
+   `rohan-statement-story-of-stories-20261208`, had: `source` (path, sha256 of the file, `source_group:
+   rohan_conversational_notes`, date, format `text`); `units`, one per non-empty line (seven), each with `unit_id`, a
+   character `span`, the sha256 of its text and the text; `attribution` (author, speaker, `quoted_speaker: null`, an
+   evidence string, state `verified`); `facets` (conversational, explanatory, conceptual); `roles` (the statement as
+   `content` and as `expression`, each with a selection reason); and `review` (`agent_proposed`, state `pending`).
+   Check the copy with
+   `uv run tools/voice/voice.py inspect-case rohan-statement-story-of-stories-20261208 --role content --catalog <copy> --json`;
+   the run's verdict was `admitted`. Point the request's `catalog_path` at the copy.
+3. **Write the request** (`voice.composition-request/1`, schema `tools/voice/contracts/composition-request.schema.json`),
+   modelled on `.voice-revision/v7-brief/founder-outline-review.request.json`; the first run's request is `run/voice/request.json`. It carries `purpose` (scope,
    document kind, audience, the document's point, the section's job, what the reader holds before and after),
-   `selected_cases` (each with a role; `unit_ids` to take only whole coherent units), `content_items` (each claim and its
-   status, with source references and who approved it), `narrative` (parts and moves such as a familiar case, a question,
-   a contrast, a concise landing, each with its reason), `axis_intents`, `evidence_ids` and `heldout_case_ids`.
-   Anything accepted as a target and held out belongs in `heldout_case_ids` and never enters the writer's input.
-4. **Compile and render.**
+   `selected_cases` (each with a role; `unit_ids` to take only whole coherent units), `content_items` (each claim, with
+   `source_refs` into the statement's units and who approved it), `narrative` (parts and moves), `axis_intents`,
+   `lexicon_identity` (copied from the V7 example), `evidence_ids` and `heldout_case_ids`. The run's request had 11
+   content items, 8 narrative parts, 5 moves, nine selected cases (the statement; his notes on information theory,
+   Don Quixote, kind-of, negative specification, did-a-thing and how-to-speak; the Genesis Manifesto as the register
+   example), three saved reference buckets as evidence, and `accepted-v7-s35` held out.
 
-       uv run tools/voice/voice.py brief <request.json> --collection --output <brief.json> --json
-       uv run tools/voice/voice.py render-brief <brief.json> --format markdown --output <brief.md>
+   **Three things in the request each cost a failed run:**
+   - **Dependencies are shared symbolic tokens, never part ids.** The first `brief` returned `unresolved_symbolic_relation`
+     on `broken_part_seam`, because the request used part ids as `dependencies_in` and `dependencies_out`. Part A's out token
+     must equal part B's in token (the run used `fire-readings`, `plural-readings` and so on; the first part's in was
+     `statement`, the last part's out `chapter`).
+   - **No path-like text in a selected unit.** One unit of `rohan-note-negative-specification` (u6) contained a
+     `/Users/...` path, and `render-brief` refused with `private_path_unredacted`. The run restricted `unit_ids` to
+     exclude it.
+   - **No path in the attribution evidence string either.** The same refusal came from the run's own evidence string,
+     which named a `/tmp` path. Reword it. Find such text by grepping the saved brief and the catalog copy for `/Users`
+     and `/tmp` before rendering.
+4. **Compile and render.** From the SquishOS checkout:
+
+       uv run tools/voice/voice.py brief <request.json> --collection --output <brief.json> --json > brief.stdout 2>&1
+       uv run tools/voice/voice.py render-brief <brief.json> --review --format markdown --output <brief.md>
 
    `brief` exits 0 for a complete reviewed artifact, 1 for a partial one (not writer-ready), 2 for a refusal. A partial
    brief renders only with `--review`, and the packet is then marked **REVIEW ONLY, DO NOT DRAFT**. Output commands refuse
-   to overwrite a different file without `--replace`. `render-brief` runs offline and refuses a packet that carries private
-   file paths in its sources.
+   to overwrite a different file without `--replace`; after fixing a request, re-run both with `--replace`.
 
-**What happened in the first run.** `brief` exited 1 (partial): every selected case, and the request's own review, was
-`attribution_pending`, and some saved evidence was incompatible with the current producer. The packet was therefore
-review-only. The rendered packet was marked review-only. A session that gets a partial brief does not wait for a complete one and does not pass the review packet off as reviewed: it uses the packet, his statement and his selected notes as located voice evidence, and the report says so; it does not mark attribution as reviewed on Rohan's behalf. Attribution review is his decision, and it
-belongs on the question list.
+**What happened in the first run.** `brief` exited 1 (`partial`) on the first run, for `attribution_pending` (every selected
+case and the request's own review), the `broken_part_seam` above, and `evidence_incompatible` (three saved reference
+buckets: `rohan-conversational-explanatory`, `rohan-formal-argumentative-neutral` and `winston-holmes-manifesto-vision`).
+After the token fix and the path fixes it exited 1 again with only `attribution_pending` and `evidence_incompatible`.
+`render-brief --review --replace` then succeeded (about 17,500 words, first line "# REVIEW ONLY - DO NOT DRAFT"). The
+render's exit code was not captured. The packet stays partial until Rohan reviews the attributions and the saved evidence
+is rebuilt; neither is the writer's to do, and attribution review belongs on the question list.
+
+**What the writer actually drafted from.** Not the rendered packet. The writer opened `brief.md` only to grep its headings and
+read a few slices (purpose, content items, the Winston passage, the unknowns) and never read its 17,500 words. The
+request's content items and moves were the writer's own outline restated, so the packet added nothing the outline did not
+say. The writer wrote from, in the order read: his statement; the reference's construction notes; the three source notes;
+chapter 1 whole; the thesis's `VOICE.md`, `RULINGS.md` and the head of `WORKFLOW.md`; the first 45 paragraphs of his
+explaining prose (`tools/voice/refs/his_explaining.json`); and then its own outline. It did not read `CONTRACT.md`,
+`VOICE_TABLE.md`, SquishOS's `WRITING.md` or `REWRITE_LOOP.md` in full (it relied on the construction notes), and it saw
+about the first third of the Manifesto inside the rendered packet. Two consequences for the next session: the brief step
+is cheap and was done before the outline, but with a partial packet it is a record of the plan, not a source of voice; and
+the reading list of the process the thesis itself followed (§11, §12) should be read in full, not relied on in summary.
+
 
 ### 14. Reading the reference's construction
 
-The writer reads the reference whole, and the lead has a reader write down its construction first. For chapter 1, the
-reader's notes (`40_style_and_protocol.md` in the first run) recorded, with line numbers:
+The lead has a reader write down the reference's construction first, with line numbers (`40_style_and_protocol.md` in the
+first run), and the writer reads the reference whole. For chapter 1 the notes recorded:
 
-- **How it opens and closes.** One physical case (the thermometer), turned into the chapter's question, answered at the end.
-- **How the problem is framed** (Shannon and Weaver, with meaning set aside), then three operations each introduced as a
-  question, then a route figure with a hand-off arrow under each band.
-- **How a subsection is built.** Ten of the fifteen open on a concrete everyday or puzzle case; the other five recall an
-  earlier case or state the new question; none opens on a definition, a theorem or an announcement. Typical order: scene,
-  coined term in bold ("We call this ..."), the math with its conditions, what the term does not claim, the literature it
-  was found in, a second example, where the thesis uses it.
-- **How a principle is stated with the conditions that make it exact:** the claim, the model or assumption it is relative
-  to, the equality or limiting case, the citation, and what it does not say, in the same paragraph.
-- **How an example carries a mechanism:** worked until the mechanism shows, then the number, then the principle named,
-  then its use.
-- **How math enters:** prose first, formula second, prose after; symbols introduced by "Write $S$ for ...".
-- **Measured prose:** about 18 words a sentence on average, paragraphs near 104 words, 11 question marks in the whole
-  chapter, "we" and never "I".
-- **Section lengths** (575 to 3,274 words; median about 1,400), seven figures all in fenced text, and a closing table
+- **Opening and closing.** One physical case (the thermometer), turned into the chapter's question and answered at the end;
+  Shannon and Weaver framing the problem, three operations each introduced as a question, a route figure with a hand-off
+  arrow under each band.
+- **A subsection.** Ten of fifteen open on a concrete everyday or puzzle case, the rest recall an earlier case or state the
+  new question, none opens on a definition or an announcement. Order: scene, coined term in bold ("We call this ..."), the
+  math with its conditions, what the term does not claim, the literature, a second example, where the thesis uses it.
+- **A principle** is stated with the model it is relative to, its limiting case, its citation and what it does not say, in
+  one paragraph. **An example** is worked until the mechanism shows, then the number, then the principle named. **Math**
+  enters as prose, formula, prose, with symbols introduced by "Write $S$ for ...".
+- **Measured prose:** about 18 words a sentence, paragraphs near 104 words, 11 question marks in the whole chapter, "we"
+  and never "I". Sections run 575 to 3,274 words (median about 1,400); seven figures, all in fenced text; a closing table
   mapping each principle to where it is used.
 
-Those are **descriptions of the reference**. They fix how the piece is built. They are not numbers to hit.
+These **describe the reference**. They fix how the piece is built. They are not numbers to hit.
 
 ### 15. Running the profiler on a draft
 
-**Environment.** `export GSE_REPO=<the local GSE checkout>` (`buckets` prints it; it was `/Users/rohanvinaik/Projects/gse`),
-`uv sync` once, and `uv run tools/voice/voice.py identify <file>` must report `gse_found`; exit 1 means fix the engine
-before reading. A reading that comes back `partial` names the producer's failure in `reading.termination`; read that first.
+**Environment.** From the SquishOS checkout (`cd ~/Projects/SquishOS`):
+`export GSE_REPO=/Users/rohanvinaik/Projects/gse` (`buckets` prints it), and
+`export VOICE_DATA_ROOT=<a directory for the reference and its output>` (the run used `/tmp/main_theory_work/voicedata`
+for the reference, `read` and `compare` runs, and only `GSE_REPO` for `identify`, `catalog` and `brief`). `uv sync` once.
+`uv run tools/voice/voice.py identify <file>` must print `"verdict": "gse_found"`; exit 1 means fix the engine before
+reading. The dictionary path used on every GSE-reading run was the personal lexicon that `buckets` and the collection
+settings name: `/Users/rohanvinaik/Projects/SquishOS/.voice-revision/buckets/seed-20261023T020426Z/lexicon-v2/runtime-v2.json`.
+Check that path in `buckets` output before using it. A reading that comes back `partial` names the producer's failure in
+`reading.termination`; read that first.
 
-**Facts about running time.** GSE reads about three sentences a second. The default timeout is 300 seconds, so more than
-about 2,500 words in one read is `killed`: pass `--timeout 3600` for anything paper length. Input must be plain Markdown or
-text (fences, display math, tables and images are excluded by the tool), never `pdftotext` output. The raw or healed policy
-is one choice, kept the same across the reference and every draft.
+**Facts about running time.** GSE reads about three sentences a second, and a `compare` reads both of its inputs. The
+default timeout is 300 seconds, so more than about 2,500 words in one read is `killed`: pass `--timeout 3600` for
+anything paper length. In the run, one 20,000-word draft took about 16 to 17 minutes to read, so a `compare` of two drafts
+took about 33 minutes. Input must be plain Markdown or text (fences, display math, tables and images are excluded by the
+tool), never `pdftotext` output. The raw or healed policy is one choice, kept the same across the reference and every
+draft; the run used `--raw` throughout.
 
-**Build the reference once.** There was no bucket for chapter 1. It is built from an explicitly selected file, with the
-same policy as the drafts:
+**Reuse the saved reference; build only if it is refused.** The reference for chapter 1 is saved beside this guide as
+`reference/object-ch1.json`, so the 35-minute build is skipped. The tool looks for a reference at
+`$VOICE_DATA_ROOT/references/<name>.json`, so make a data root and put the file there:
 
-    uv run tools/voice/voice.py reference object-ch1 ch1.md --domain explanation --register formal \
-        --raw --dictionary-path <the personal lexicon> --timeout 3600 --json > reference-build.json
+    mkdir -p <durable-dir>/voicedata/references
+    cp "<this folder>/reference/object-ch1.json" <durable-dir>/voicedata/references/object-ch1.json
+    chmod 600 <durable-dir>/voicedata/references/object-ch1.json
+    export GSE_REPO=/Users/rohanvinaik/Projects/gse VOICE_DATA_ROOT=<durable-dir>/voicedata
 
-where `ch1.md` is lines 37-1648 of the reference file, taken out as plain Markdown, and the dictionary path is the
-personal lexicon that `buckets` prints. The build took about 35 minutes on the laptop and the result was `partial`. A
-reference built from one source is one group, so it is descriptive (`no_band: missing_independent_partitions`); a
-certificate needs a manifest with disjoint groups. Record where the reference is and under which name, so the next
-session reuses it (Stage 7).
+(The file's mode in the first run was rw-------; it holds source prose.) Then pass `--reference object-ch1` to `compare`
+(below).
 
-**Compare a draft.**
+**Check that it is still compatible.** The reference carries its measurement identity (`schema voice.reference/1`,
+`metrics_version voice.metrics/1`, `reading_schema voice.reading/1`, and a `provenance` block naming the vocabulary and
+resources it was measured with), and the source it was built from by hash (`source_manifests`; the first run's source was
+`ch1.md`, 24,462 words, `--raw`). The tool's own verdict is the test, and `compare` prints it twice: in the header
+(`compatibility: compatible ()`) and on the reference's line (`reference: object-ch1 ... compatibility=compatible`). In the
+first run both read `compatible`. Run the cheapest comparison that exercises it, and read those two lines before spending 30
+minutes on a real one: `compare` two short files (a few hundred words each) with the same `--reference object-ch1 --raw
+--dictionary-path ... ` options (this check is a proposal; the first run did not run it). If either line says anything
+else (`rebuild_required` or a named incompatibility), the code, metric, resource or policy identity has changed since 2026-12-08;
+`docs/voice_revision/WRITING.md` says to rebuild the sources under a **new private data root** and keep the old report with
+its reason, never to relabel it. Also use the same `--raw` and the same dictionary as the reference, since the policy
+must match across a comparison.
+
+**To rebuild** (for a different reference text, or after an incompatibility), take its lines out as plain Markdown (for
+chapter 1: `sed -n 37,1648p "<the reference file>" > ch1.md`, 24,462 words by `wc -w`), and run it in the background,
+started in the first minutes of the job:
+
+    export GSE_REPO=/Users/rohanvinaik/Projects/gse VOICE_DATA_ROOT=<durable-dir>/voicedata
+    nohup uv run tools/voice/voice.py reference object-ch1 <ch1.md> --domain explanation \
+        --register formal --raw --dictionary-path <the personal lexicon> --timeout 3600 --json \
+        > reference-build.json 2> reference-build.err &
+
+**Without `--collection`.** That flag would have written the reference into the collection's reference root inside the
+SquishOS checkout. Leaving it off kept the checkout clean, and the cost was that the collection's `explanatory` and
+`winston` buckets were not available in the same comparison (and the run's saved evidence for them was flagged
+incompatible in any case). The first build took about 35 minutes (parent process idle, the GSE `probe.py` child at 87 to 93
+percent CPU), from 19:57 to about 20:33; its exit code was not captured because it was detached. It produced the saved file:
+status `partial`, 41 pieces of 500 words (`whole-sentence-within-source/1`), bands `no_band: missing_independent_partitions`
+(one source is one group, so it is descriptive; a certificate needs a manifest with disjoint groups). Its stderr printed
+the next command (the `compare` form below). The first run started the build about 35 minutes into the job, after its advisor
+call, which had said to start it early.
+
+**Compare a draft: the command that was run.**
 
     uv run tools/voice/voice.py compare <original.md> <draft.md> --reference object-ch1 --raw \
-        --dictionary-path <the personal lexicon> --timeout 3600 [--by paragraph] --json > comparison.json
-    uv run tools/voice/voice.py inspect comparison.json
-    uv run tools/voice/voice.py inspect comparison.json --side draft --metric len --detail evidence
-    uv run tools/voice/voice.py inspect comparison.json --side draft --unit sentence:s3 --detail structure
+        --dictionary-path <the personal lexicon> --timeout 3600 > compare.txt 2> compare.err
 
-For a new piece with no earlier version, `read` the draft alone and hold the reference's numbers beside it, or compare two
-drafts of the piece. The stored buckets (`explanatory`, `winston`, and the others `buckets` lists) are compared with
-`--bucket`; repeat `--reference` or `--bucket` to keep the roles separate, each with its own trade. A bucket that is
-`selection_pending` or `unseeded` is refused by name. The tool prints a `NEXT` line with a reading command that carries
-the options it needs (the lexicon path, `--raw`, the timeout): copy that line, with the placeholders replaced.
+No `--json` and no `--by`: the default human output is about 15 KB and readable. The run's one useful comparison compared
+the draft as it stood before the second reader's edits with a later snapshot of it (20:37 to 21:10, about 33 minutes).
+The output prints a header `comparison - <hash> - partial`; coverage (original 840 sentences: 734 read, 105 unread;
+draft 882: 771 read, 110 unread; failed utterances 107 and 112); structural gaps by code (`missing_predicate` 1,415 and
+1,502, `ambiguous_predicate_witness`, `empty_operand`); the channel states (`resolution`, `fold`, `graph`, `flags`,
+`mentions` all `unread`; `claims` `read`); then one line per row (`len`, `len_sd`, `burst`, `comma`, `semi`, `paren`,
+`dash`, `q`, `ttr`, `hapax`, `wlen`, `claim`, `assert`, `neg`, `regdyn`, and others). Nine rows were `unread` (`rare`,
+`jargon`, `ungrounded`, `threads`, `derivable_share`, `pointers`, `entity_density`, `edge_density`, `node_pos`).
 
-**Read coverage before values.** In the first run a comparison of two drafts took about 33 minutes and returned `partial`:
-about 13 percent of sentences were `unread` (105 of 840 in the original, 110 of 882 in the draft), the document itself was
-`unread`, and of the channels only `claims` was read, with a large share of claim keys `unsupported`. A successful read can
-still carry wrong semantic readings and structural gaps (the trial found a relative clause read as a type query). So: check
-the degradation codes, the claim-key support and the failed populations before a value, and name which rows were not read.
+**What the human output does not print: the reference's own values.** It printed `reference context: state=unavailable`
+and only a line naming `object-ch1` with `support=59 rows`; the per-row reference trade was not in it. The run took the
+reference's values from the reference file itself, with Python: `json.load(open(".../object-ch1.json"))["summaries"][row]`
+gives, for a scalar row, `n=41`, the mean and the sd over the 500-word pieces. It then compared those to the draft's column
+by eye. **No `inspect` command was ever run.** The `inspect` forms in `docs/voice_revision/WRITING.md` work on a saved
+`--json` comparison; the run did not use them, so this document does not claim what they would have shown.
 
-**Long commands.** A command expected to run longer than about a minute goes through the clearinghouse:
-`squishos-compute run auto --wait -- <cmd>`, and a detached run is waited on with `squishos-fleet clearinghouse wait <run_id>`,
-never a polling loop. In the first run neither command was on `PATH` in the shell. Check with `which squishos-compute` and
-`which squishos-fleet`; if absent, say so in the report and run the command locally with the long timeout. Run the
-reference build and each comparison in the background so the writer is not idle behind them.
+**What not to run.** Three runs produced nothing used:
+- `read <draft> --raw ... --by paragraph --timeout 3600 --json` (20:16, about 21 minutes) wrote a 2.1 GB JSON that was
+  never opened and was deleted. A located unit is the only reason to ask for it.
+- A second `compare` of the final text against its previous snapshot (21:11, killed by hand at about 21:40, no output)
+  could only re-measure edits already known (sentence splits, question trimming).
+- The first `read`, run before the text was final.
+
+Run the profiler **once, on near-final text, after the second reader's edits**, as a human-output `compare <original>
+<draft> --reference <ref>`. For a piece with no earlier version, compare two snapshots of the same piece, or `read` it
+and pull the reference's means from its JSON.
+
+**Long sentences: find them with a script, not the profiler.** The run wrote a short regex splitter over the Markdown
+(strip fences, tables, headings and display math; split on `.?!` before a capital) and printed sentences over 48 words. Its
+first hit (146 words) was a splitting artifact of the script; seven real ones were split by hand.
+
+**Read coverage before values.** The comparison above returned `partial`, with about 13 percent of sentences `unread`, the
+document `unread`, and of the channels only `claims` read. A successful read can still carry wrong semantic readings and
+structural gaps (the trial found a relative clause read as a type query). So: check the degradation codes, the claim-key
+support and the failed populations before a value, and name which rows were not read.
+
+**Waiting.** A foreground `sleep` is blocked by the harness; a foreground `until ...; sleep 5; done` loop is allowed but is
+moved to the background after 180 seconds. What worked: `timeout 178 bash -c 'until [ -s FILE ]; do sleep 5; done'`
+repeated, or a Monitor on a background until-loop with a notification. The run polled about 25 times during the compare
+runs. A job launched with `nohup ... &` inside a backgrounded shell is reported by the harness as complete at once; the
+real completion is the output file.
+
+**Long commands.** Rohan's rule is that a command expected to run longer than about a minute goes through the clearinghouse:
+`squishos-compute run auto --wait -- <cmd>`, and a detached run is waited on with `squishos-fleet clearinghouse wait <run_id>`.
+The run did not use the fleet: the inputs and GSE were local and each job was a single file. About two hours of the
+session's wall-clock went to GSE reads (the reference 35 minutes, the unused `read` 21, the compare 33, the killed compare
+about 30). Check with `which squishos-compute` and `which squishos-fleet` (neither was found on this shell's `PATH` when
+this document was written); if absent, say so in the report.
+
 
 ### 16. What the profiler informed in the first run, and what it did not
 
-It informed: **splitting overlong sentences** (the spread and burstiness of sentence length were high against the
-reference), and **turning rhetorical questions into statements**. It did not move word length or type-token ratio, and
-should not have: both were held by exact terms, which the rule "never flatten precise vocabulary to sound simple" keeps.
-Hold such a cost visibly, with its reason, and do not revise it away. That is the use the tool is for: a measured difference, a located sentence, a
-decision with its reason.
+It informed two things, both from the one comparison that was used (draft before the second reader's edits against a later
+snapshot, read against the `object-ch1` means):
+- **Sentence-length spread and burstiness were high:** `len_sd` 11.2 against the reference's 8.9, `burst` 0.587 against 0.499.
+  Seven long sentences, found by the script (§15), were split by hand.
+- **The question rate was high:** `q` 0.017 against 0.005. The four-question list in the opening section became statements,
+  and one rhetorical question in the section on significance was rewritten.
 
-The profiler's own limit stands in the report: the measures that would say the register is right are the ones that did not
-run.
+It was looked at and left: `len` (19.1 against 18.0), `comma`, word length, `ttr` (the technical terms must stay exact, so
+repeating them is a cost to hold visibly, not to revise away), `paren` (lower than the reference), and `assert`, `neg`,
+`regdyn`. It did not inform any content, ordering, status label, theorem number, example, figure or the abstract; those
+came from the second reader, the writer's own checks against the sources, and the advisor call. The first draft was
+written and saved before any profiling. The `read` and the final `compare` led to no edit. The profiler's own limit stands:
+the measures that would say the register is right (`rare`, `jargon` and the structural channels) were `unread`.
+
+**The tool's measured cost on this piece:** one used comparison (33 minutes, two edits' worth of decisions) from about two
+hours of GSE time. That is the reason to run it once, late, on near-final text.
+
 
 ---
 
@@ -462,22 +600,32 @@ Codex is a second reader on this process, as a model with no tools, not as a wor
 - **Home and room.** A model-only home (`~/.config/codex-model-only/home/`) with shell and other tools disabled, and an
   empty non-git room as the working directory. The model is named by tier: `~/Projects/SquishOS/ops/agents/bin/codex-model high`
   prints the current id. Effort `high`; never raise it unprompted.
-- **The call.** From the room, with `CODEX_HOME` set to that home:
-  `node ~/.claude/plugins/cache/openai-codex/codex/1.0.6/scripts/codex-companion.mjs task --fresh --cwd "$R" --model "$(codex-model high)" --effort high --prompt-file <prompt.md> > <name>.out 2>&1`.
-  The plugin version in the path is that of 2026-12-08; check the directory. A prompt file avoids quoting a long prompt.
-  `task --help` is not a help flag (it starts a turn with that prompt).
+- **The call, as run** (both passes), from the empty room:
+  `R=/tmp/main_theory_work/codex-room; cd $R && CODEX_HOME=~/.config/codex-model-only/home nohup node ~/.claude/plugins/cache/openai-codex/codex/1.0.6/scripts/codex-companion.mjs task --fresh --cwd "$R" --model "$(~/Projects/SquishOS/ops/agents/bin/codex-model high)" --effort high --prompt-file /tmp/main_theory_work/codex-prompt1.md > /tmp/main_theory_work/codex-out1.txt 2>&1 &`
+  (the second pass used `codex-prompt2.md` and `codex-out2.txt`). `codex-model high` printed `gpt-6.2-sol`. The plugin version
+  in the path is that of 2026-12-08; check the directory. A prompt file avoids quoting a long prompt. `task --help` is not a
+  help flag (it starts a turn with that prompt).
+- **Completion is the output file, not the harness.** Because the call was `nohup ... &` inside a backgrounded shell, the
+  harness reported the task complete at once. The real end is the line `[codex] Turn completed.` in the out file; the run
+  waited with an `until grep -q "Turn completed" <out>` loop (§15, Waiting). Pass one answered in about one to two minutes,
+  pass two in about four to five (reconstructed from file timestamps).
 - **Check the budget first.** `~/Projects/SquishOS/ops/agents/bin/consult-budget` prints the account's windows. In the
   first run the weekly window stood at 98 percent used before the first pass, and the passes were still made, short. Where
   the budget is gone, a second Claude reader (a reviewer given his words and the draft) takes the place, and the report
   says that Codex was not used.
 - **Write your own reading to a file first.** The second reader reads cold; the lead's reading is written down before the
   reply is opened.
-- **Close what you start.** Kill the `app-server-broker.mjs serve` process the call started, and its `codex app-server`
-  child.
+- **Close what you start, and only that.** `ps -axo pid,ppid,etime,command | grep -i "app-server-broker\|codex app-server"`
+  showed three brokers in the run. The one started by this job was identified by its elapsed time (about 1 hour 10
+  minutes) and confirmed by `ps -p <pid of the app-server> -wwE | grep CODEX_HOME` showing the model-only home; the broker
+  and its child were killed. The other two (about 8 and 23 hours old) belonged to other sessions and were left.
 
-The model sees only the prompt (it runs read-only and reads no file), so **the prompt carries everything it needs**: his
-statement verbatim, the outline or the draft, and the source facts the claims rest on (the notes, labelled with their
-status). That is why the second reader is no cure for a shared note error (§19): it checks the draft against the facts it
+The model sees only the prompt (it runs read-only and reads no file), so **the prompt carries everything it needs**. Pass one
+(3,486 words): the framing (the author builds classical, symbolic work and "no machine learning" is the design; do not
+suggest gradient-fit models), the instructions, his statement verbatim, the outline, and a digest of source facts with their
+statuses. Pass two (31,839 words): the instructions, his statement, the full draft, and excerpts of the notes (the line
+ranges of the complexity, learning-theory and significance-weighting notes the draft leans on). The excerpts were from the
+writer's own notes. That is why the second reader is no cure for a shared note error (§19): it checks the draft against the facts it
 was given.
 
 ### 25. Two passes, with set questions
@@ -536,23 +684,35 @@ The steps below are the whole process, in order. A step names its parameters fro
 
 ### Stage 3: Voice brief
 
-10. Add his statement to a copy of the catalog; write the request; compile and render the brief (§13). Report the exit code.
-11. Build the reference once if it does not exist, in the background (§15), and note its name and where it is.
+10. **First:** for chapter 1 as the reference, copy `reference/object-ch1.json` into a data root and run the compatibility
+    check (§15). For any other reference text, start its build in the background in the first minutes (about 35 minutes
+    for 24,500 words; nothing else waits on it until Stage 5; the first run started it 35 minutes in).
+11. Add his statement to a copy of the catalog; write the request with symbolic dependency tokens and no paths in units or
+    evidence; compile and render the brief (§13). Report the exit codes. Expect `partial`; it stays partial until Rohan reviews
+    the attributions. Treat the packet as a record of the plan, not as a source of voice.
 
 ### Stage 4: Write (one worker, fresh context)
 
 12. The worker is briefed in the fixed form with his words verbatim, the outline, the notes, the reference and the voice
     brief. It reads, **in this order:** his statement, twice; the reference's construction; the notes; then the reference
     itself whole; then the sources, for every formula, theorem number and status it will state (§19).
-13. It drafts section by section by the six steps (§11): inventory, way through, write, read as a reader. **It keeps the
-    first draft untouched** (a copy named for the version), and notes its deliberate departures.
-14. It writes the piece into the venue file, and the voice work into scratch.
+13. It drafts section by section by the six steps (§11): inventory, way through, write, read as a reader. In the run the
+    writer drafted straight into the venue file, section by section in order, with no separate section writers. **Save a
+    named copy of the draft before any profiling** (the run's `STORY_OF_STORIES.v1.md` was saved after the first reading's
+    edits and before the second reader's, which is the copy the profiler was first pointed at), and note deliberate
+    departures.
+14. It writes the piece into the venue file, and the voice work into scratch. A replacement helper that ignores whitespace
+    differences is useful, but it leaves long single lines; the run needed a re-wrap script (fill to 118 columns, skipping
+    fences, tables, headings and `$$` lines) after every batch of edits. Keep the reference's line-wrapping in mind.
 
 ### Stage 5: Check
 
 15. **Fidelity reader** (§19, §26): every formula and status against its source, independently of the notes.
-16. **Voice:** run the comparison (§15). Read the trade. Revise only for an instruction missed, and write the instruction down.
-17. **Codex pass two on the full draft** (§25). Answer every finding.
+16. **Codex pass two on the full draft** (§25). Answer every finding; edit.
+17. **Voice, once, after those edits, on near-final text:** one human-output `compare` against the reference (§15). Read
+    coverage, then the values; pull the reference's means from its JSON. Revise only for an instruction missed, and write the
+    instruction down. Find long sentences with a script, not the profiler. Do not run a `read --json`, and do not run a
+    second compare of the final text.
 18. **Search the file** for the byline (§22), for "designed" and "absent" against the code (§20), for banned diction (§11), and for
     the reconciliations of §17.
 
@@ -565,7 +725,8 @@ The steps below are the whole process, in order. A step names its parameters fro
 
 ### Stage 7: Leave the next session something
 
-22. Record in the rulings file: the reference's name and path, the catalog case, the brief's status, the moves of his
+22. Save what the run produced beside this guide (a new reference under `reference/`; the record, outline, request, brief,
+    comparisons and Codex prompts and replies under `run/`, or a new run's folder), and record in the rulings file: the reference's name and path (including `VOICE_DATA_ROOT`), the catalog case, the brief's status, the moves of his
     statement, and his answers. The next piece in the same register starts from Stage 3.
 
 ---
@@ -580,12 +741,20 @@ The first run, 2026-12-08, wrote *The Story of Stories: Specification, Surprise 
 | Statement | his statement of about 1,300 words (the fire, Beowulf, the ternary move), saved whole; his request of the same day |
 | Readers | four, middle tier, one body of source each: his learning theory; his complexity paper; Significance Weighting with the Regenesis code; chapter 1 of the object thesis with the voice protocol. Two to seven minutes each |
 | Outline | following his order; the first Codex pass found the opening reordered, a merged pair, a missing hinge and a status too firm; the outline was changed |
-| Voice brief | catalog copy with his statement as a case; `brief` exit 1 (partial), review-only; used as located evidence and reported as such |
-| Reference | built from chapter 1 (24,462 words) as `object-ch1`, about 35 minutes, `partial` |
+| Voice brief | catalog copy with his statement as a case; `brief` exit 1 (partial) on three reasons, a symbolic-token fix and two path refusals; rendered with `--review`; the writer only grepped it and drafted from his statement, the notes, chapter 1 and the thesis's voice documents (§13) |
+| Reference | built from chapter 1 (24,462 words) as `object-ch1`, `--raw`, no `--collection`, about 35 minutes, `partial`, started late; now saved as `reference/object-ch1.json` |
 | Writer | one worker, fresh context, about 1.8 hours; 12 numbered sections and a closing table; about 20,000 words against the reference's 24,500 |
-| Profiling | comparison of drafts against the reference, about 33 minutes, `partial`, about 13 percent of sentences unread; used to split overlong sentences and to turn rhetorical questions into statements |
+| Profiling | one used comparison (about 33 minutes, `partial`, about 13 percent of sentences unread, no `inspect`), one unused `read` (21 minutes, 2.1 GB), one killed compare (about 30 minutes); the used one informed seven sentence splits and the question rate (§16) |
 | Codex pass two | eleven findings; each answered |
 | Him | one batch of questions (§23); a correction to "designed"; no byline; keep the constructed examples; the reconciliation reverted |
+
+**What is still reconstructed in this document.** Taken from the run's own record (`ACTUAL_RUN_RECORD.md`, written by the
+writer from its transcript) and marked there as captured or not: the commands in §13 and §15 and the Codex call in §24, the
+elapsed times of the profiler runs and the reference build, and the profile values in §16. Not captured, in that record:
+the exit codes of `identify`, `render-brief`, the reference build and the compare runs; the exact flags of the first `brief`
+call (given in §13 as typed from memory) and of the `read`; the Codex timings (from file timestamps). The reader times, the
+writer's 1.8 hours and the Codex budget figure are the lead's. The tool changes, so check each command against
+`tools/voice/README.md` before running it.
 
 **The shape that came out.** The piece opens on a question (what can be known about what a person likes), takes his moves in
 his order (grain and salience; plural lawful readings; the story of stories), then the three bodies of theory that make the
@@ -605,9 +774,13 @@ used. The opening question is answered at the end.
 | a citing document was "corrected" to the newer manuscript | find every copy and its date; cite by title and date (§18) |
 | formulas taken from notes; the second reader had only the same notes | open the source for every formula (§19) |
 | the profiler packet was partial and the profile was 13 percent unread | name what was unread; the tool informs only (§13, §15) |
+| the brief failed three times (part ids as dependencies, a path in a unit, a path in an evidence string) | symbolic tokens, no paths (§13) |
+| the reference build started 35 minutes in; a `read` and a final compare were run and not used (about 50 minutes, 2.1 GB) | build first; one human-output compare on near-final text (§15) |
+| the human `compare` output did not print the reference's values | read the reference JSON's `summaries` (§15) |
+| a `nohup` Codex job was reported complete at once | wait for `Turn completed` in the out file (§24) |
 
-**What it cost.** The writer's run is the large item. Reading was cheap. The long waits were local: the reference build and
-each comparison, which belong on the clearinghouse when it is on `PATH`, and in the background when it is not.
+**What it cost.** The writer's run is the large item (about 1.8 hours, the lead's figure). Reading was cheap. About two hours
+of wall-clock went to GSE reads, local and in the background; only one of the four produced anything used (§15).
 
 ---
 
@@ -631,7 +804,9 @@ each comparison, which belong on the clearinghouse when it is on `PATH`, and in 
 | Silent partial brief | a review-only packet used as if reviewed | report the exit code; do not mark attribution reviewed (§13) |
 | Shared note error | the second reader confirms what the notes say | the prompt carries source excerpts; the sources are opened (§19, §24) |
 | Writing outside the project | the piece in scratch; the profiler's output inside the SquishOS checkout | venue from the first line; outputs to scratch (§9) |
-| Heavy work on the laptop | a 35-minute build blocking the session | clearinghouse, or the background (§15) |
+| Heavy work on the laptop | a 35-minute build blocking the session | the background, started first; the clearinghouse if on `PATH` (§15) |
+| Profiler runs that measure nothing new | a 2 GB `read --json`, a second compare of the final text | one human-output compare on near-final text (§15) |
+| A brief that fails on paths and part ids | three refusals before a packet renders | tokens and no paths (§13) |
 | Too many questions, or asked late | drafts built on a guess | batch them; ask once (§23) |
 | Scale drift | 5 pages or 100 | the reference's length is the target; stop if it grows past one and a half times (§2) |
 
@@ -648,7 +823,7 @@ each comparison, which belong on the clearinghouse when it is on `PATH`, and in 
 7. [ ] The reference's construction is described (openings, order of a subsection, how a principle is stated, how math enters, lengths) and the reference is built once for the profiler; its name and place are recorded.
 8. [ ] The outline has a budget summing to the target, a status for each load-bearing claim, and an example for each mechanism.
 9. [ ] Codex pass one (or a Claude reader if the budget is gone) answered every finding on the outline.
-10. [ ] The voice brief was compiled and its exit code reported; a partial brief was not treated as reviewed.
+10. [ ] The saved `reference/object-ch1.json` was copied into a data root and its compatibility lines read as `compatible` (or it was rebuilt under a new root); a new reference text's build was started in the first minutes; the voice brief was compiled with symbolic tokens and no paths, and its exit code reported; a partial brief was not treated as reviewed or as a source of voice.
 11. [ ] One writer, fresh context, briefed in the fixed form with his words verbatim; the first draft kept before profiling.
 12. [ ] The writer opened the source for every formula, theorem number and status; none upgraded.
 13. [ ] No two papers of his are reconciled; each quantity is in its own setting; unclear meanings are quoted and asked.
@@ -656,7 +831,7 @@ each comparison, which belong on the clearinghouse when it is on `PATH`, and in 
 15. [ ] "Designed" and "absent" were checked against the code of his projects.
 16. [ ] No byline, no "one of us", no priority claim, no defence, no banned diction (a search was run).
 17. [ ] A fidelity reader checked the formulas and statuses against the sources, independently of the notes.
-18. [ ] The profiler comparison was run; coverage was read before values; unread rows are named; every revision names the instruction it serves; no revision was made to move a number.
+18. [ ] One profiler comparison was run, after the second reader's edits; coverage was read before values; unread rows are named; every revision names the instruction it serves; no revision was made to move a number.
 19. [ ] Codex pass two (or a Claude reader) answered on the full draft; each finding is fixed or kept with its reason.
 20. [ ] Constructed examples are marked as constructed and were recounted.
 21. [ ] The question list was asked once, each answerable in a line, and his answers recorded dated.
@@ -676,6 +851,7 @@ each comparison, which belong on the clearinghouse when it is on `PATH`, and in 
 
 ## Sources
 
+- `reference/object-ch1.json` and `run/` beside this guide: the data of the first run (the table above).
 - `~/Projects/SquishOS/docs/voice_revision/WRITING.md`, `README.md`, `REWRITE_LOOP.md`, `COLLECTIONS.md`, `TRIAL.md`, and
   `~/Projects/SquishOS/tools/voice/README.md`: the six steps, the commands, the loop's limits.
 - `~/Projects/Kaggle_Killer/competitions/cell_tracking/docs/pipeline_thesis/paper/v7_work/` (`VOICE.md`, `WORKFLOW.md`,
