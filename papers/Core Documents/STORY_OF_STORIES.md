@@ -42,7 +42,8 @@ more than a second reading. It adds a comparison, and a comparison can say what 
 things agree, that two things are both absent, and that two things contradict.
 
 The chapter takes the question from one telling to two, then to the count that makes the answer exact, then to what
-happens to a rule that meets an exception, and last to the machinery and the path that the parts make (Figure 1).
+happens to a rule that meets an exception, then to the machinery, then to a world the account has been run on, and last to the
+path that the parts make (Figure 1).
 
 ```
  GRAIN AND PLURALITY
@@ -70,10 +71,15 @@ happens to a rule that meets an exception, and last to the machinery and the pat
  THE MACHINERY
    10 The Machinery That Reads Stories
     |
+    |   Does the account hold on a world that keeps its own record of who did what?
+    v
+ A WORLD
+   11 A Story in a Physical Space
+    |
     |   How do the parts make one path from approximate to exact learning?
     v
  THE PATH
-   11 One Field, and the Path to Exact Learning              12 The Principles at a Glance
+   12 One Field, and the Path to Exact Learning              13 The Principles at a Glance
 ```
 
 *Figure 1.* The chapter in the order its questions arise. Each arrow is the question that the band above hands to the
@@ -893,7 +899,7 @@ A rule that has been admitted is a fact within the corpus. What does a learner d
 
 ## 9. What May Be Forgotten
 
-Suppose a taste has been fixed exactly by four tellings, as in the small case worked in §11, and a fifth arrives, of
+Suppose a taste has been fixed exactly by four tellings, as in the small case worked in §12, and a fifth arrives, of
 any kind. It kills no rival that was alive. Every test after SC = 1 is of this kind, and a fifth telling is redundant.
 Whether any of the four could be dropped is a different question, and in that case none can, since three tellings do
 not suffice. What may be forgotten is what the rest of the specification already fixes.
@@ -1029,18 +1035,140 @@ Table 5 sets each move of the account of the classics lover against the part of 
 |---|---|
 | Plural lawful readings of one telling | §2, and §10: several archetypes recognized in one story, ranked, none exclusive |
 | Both ruled X, so hypothesize that he likes X | §3 and Figure 2; §8 and §10: recurrence across reads, version-space merge, the ledger ranked by $\kappa$, promotion of spine-confirmed, plural, $\kappa > 0$ candidates |
-| Both not Y, so hypothesize he dislikes Y | §3 (the second row of Figure 2) and §11 (the toy); learning at the residual (§6) |
-| Contradiction, so not a function of that dimension | §3 (the third row of Figure 2) and §11 |
+| Both not Y, so hypothesize he dislikes Y | §3 (the second row of Figure 2) and §12 (the toy); learning at the residual (§6) |
+| Contradiction, so not a function of that dimension | §3 (the third row of Figure 2), §11 (the facing and terrain arms) and §12 |
 | A warranted exception does not kill a rule | §7: defeasible revision by exception, oscillation specialized to a guard, significance ranking and the coherence meter; §10: presumptions, the retraction, censors, demotion |
-| Connections between dimensions become explanatory rules, parsimoniously | §3 and §11 |
-| Exact learning | §4 to §6 and §11 |
+| Connections between dimensions become explanatory rules, parsimoniously | §3 and §12 |
+| Exact learning | §4 to §6 and §12 |
+| The moves run on a world that keeps its own record: arms as tellings, "not ruled" kept apart, a surprise that locates a boundary | §11 |
 
 *Table 5.* Each move of the account, and the part of it that carries it.
 
-How the parts make one field, and where the path from approximate to exact learning runs through them, is the last
-section.
+The account has so far been run on a toy and on texts. Whether it holds on a world, a closed one that keeps its own
+record of who did what, is the next section, and how the parts make one field is the last.
 
-## 11. One Field, and the Path to Exact Learning
+## 11. A Story in a Physical Space
+
+Black & White (Lionhead, 2001) is a game in which the player is a god whose Hand throws rocks at villages. Demis
+Hassabis was an early lead of its AI, and Richard Evans built the Creature AI it shipped with. Read from inside, it is
+symbolic and deterministic, and it keeps two things side by side. One is the engine's record of who did what to whom.
+The other is minds that know part of it. That is the shape this chapter has been about, in a world small enough to run
+the account on. Eden runs the shipped original exactly and reads its rules by experiment, each experiment registered
+before it is run. This section reports what has been measured, with its sizes: one saved game, one throw in an arm, one
+to four villagers in an arm. Nothing in it is proved, and a reading is called a reading.
+
+The theory applies to this world for a reason that is also a condition. The results of §4 and §5 are proved for finite
+domains with faithful oracles (Table 1). The game is a closed, defined artifact, and it answers for itself. Eden's
+runtime is exact: on the pairs compared (a run native until a fixed tick against the same run in the interpreter
+throughout, for the arms below and the arm before them), the instruction totals, the guest digests and the end dumps
+agree byte for byte, so a throw replayed from the save is the same throw. The game is a faithful oracle for its own
+rules. The other condition is not met in the same way. The rivals are the ones a reader of the code registered by hand,
+and not the mutants of a policy $\mu$, so $\sigma$ is not computed here and no list of rivals is claimed complete.
+
+Each scored arm is a telling, and each rival rule registered before it is a candidate, in the sense of §3 and §4. The
+candidate here is a rule about when a thrown rock moves a town's belief, stated with what would kill it: only a villager
+facing the act is told, killed by an available villager in range, facing away, that is told all the same. Figure 6 sets
+three arms in the form of Figure 2.
+
+```
+ Dimension             One villager          Another               What the pair licenses
+ facing the act        faces it (one);       faces away (three);   Delivery is not a function of facing:
+                       delivered             delivered             a strong hypothesis, informative.
+ terrain between its   clear to the impact   hidden from the       Delivery is not a function of terrain
+ eye and the impact    point (two);          impact point (one);   hiding the impact point. The same row.
+ point                 delivered             delivered
+ life, either side     0.424;                0.0546;               Life separates the pair: a rule that
+ of 0.15               delivered             refused               ignores life is killed.
+```
+
+*Figure 6.* Three arms of one experiment, in the form of Figure 2. The first two are the third row of Figure 2, a
+contradiction between two villagers who were both told. The third is a separating test: the two villagers differ on the
+dimension and in the outcome.
+
+Each row is one throw in one save. In the facing arm four villagers walked within range, one facing the throw and three
+facing away, and all four were delivered the reaction and added to the town's belief. In the terrain arm one of three
+villagers had the impact point hidden from its eye by terrain, and it was delivered; the Hand, 2.7 m above the ground,
+stayed in view of all three, so the arm tests the hiding of the impact point and not of the act. In the life arm there
+were two villagers, and the facing of neither is claimed. The arms say that delivery is not a function of facing or of
+terrain between the eye and the impact point, as far as one throw each shows. They do not say that the amount a villager
+takes is independent of either: the sample has one facing villager and one hidden one, and the amounts were not matched
+to facing. The pair of the life arm does not test a villager just either side of 0.15, and it leaves open a high-life
+villager refused for another cause. The staircase light of §3 applies: a rule that depends on two dimensions jointly
+could look uninformative on each.
+
+The reading of the code did the bulk and the runs the tail. Reading the path from the thrown rock's reaction to the
+town's ledger of belief found an availability test, a priority gate and a range, and no test of sight or facing in the
+functions read. That excluded at once every rival that put a sight test on the path, as one shared dimension excludes a
+family of tastes in §3 and as the first tests do in the bulk of §5. The structural leverage $L$ of §6 is that fraction.
+No $L$ has been computed and the rivals were not counted, so this is a reading of the figure and not a measure. Each run
+was chosen for one rival the reading could not exclude, because some functions on the path were read by name and not by
+body, and a hidden test might have been in one of them. That is the tail: each telling separates one surviving rival.
+
+The fourth row of Figure 2 was needed before the first arm could be scored. The facing site was first chosen with
+villagers who were standing still, and their facing field read the same value, 0, for every one of the six that were
+read. Counted as a facing, that reads a field that says nothing as an answer about which way the villager looks. Whether
+a standing villager's field is its facing or an unset field is not known. The convention for the field had been fitted
+on villagers who walked, 110 of 110 agreeing, so a walker's facing is ruled and a standing villager's is not. Counting
+it was the closed-world move that §3 forbids, and the correction and then the review caught it. The site was redone with
+walkers only, and the claim about the life arm's two standing villagers, whose field also read alike, was withdrawn. The
+third value, not ruled, is the game's own null, not probed and never guessed.
+
+Twice the model broke, and each break located something. In the first, a rock set down gently created no reaction at
+all. Four pilot throws released the rock at a squared horizontal speed of 0.03 to 1.41, against a constant of 4.0 in the
+game's table, and none made the type-9 reaction (radius 25.0 m) that the earlier arms had. The break found a boundary. A
+thrown object makes the reaction unless it is set down gently, which is a squared speed at or below 4.0 and no
+intersection to be raised out of: a censor of the form *R unless E* (§7), with R the reaction and E the gentle set-down.
+An earlier confirmation of the plain rule had been an exception passing as the rule. The throws of that arm had a
+villager within 0.4 m of the release, and the rock was raised out of the intersection, the one way a slow release still
+makes the reaction. The scored throws, released at a squared speed of 38.5, made it on the fast branch. That the
+condition is the whole of it is inferred; the code it is inferred from was read in the disassembly.
+
+In the second, a predicted sum came out at 0.62 of itself. The registered clause said that the town's belief amount
+would rise by the sum of the amounts the villagers added. It rose by 0.6202 of that sum in all three arms, so the clause
+is refuted as registered. The residual was a rule: at each update of the town's belief the game multiplies the amount by
+0.997, 159 updates ran between the throw and the reading, and $0.997^{159} = 0.620$. The records show the amount falling
+by that factor at consecutive updates. This is surprise in the sense of §6: the registered reading and the one the
+evidence forced diverged, and the divergence resolved a degree of freedom. That the factor is the value of a field in a
+player's info block, which the dump does not hold, is inferred. Why the town's belief in the control falls and in the
+throw arms hardly does is not read.
+
+So far the game has been read. The rest is a design, proposed and not built. The game has a mind of this kind for the
+Creature, which learns from what it sees. The extension is to give every villager that mind and to read it with
+Regenesis, so that the machinery of §10 runs on a physical space. A villager's mind is a Regenesis read of what it
+perceived. The Hand's act is the outer story, the engine's record, and what the villager saw of it is its telling, the
+inner story. Two villagers read one act lawfully and differently, one having seen the Hand and one only the impact, and
+each reading is complete in its frame (§2). The plurality is grounded in geometry, because who could see what is
+computed from the terrain and not chosen: the line-of-sight reader of the terrain arm already gives sight of the Hand
+and sight of the impact point as separate classes. A role's sub-universe is a Regenesis universe, a bundle of rules
+loaded by the trigger class of §10 over a genre ground that every villager inherits, so that what a villager is in its
+village selects its rules and the ground is shared. The moods of Table 4 carry the inferences a physical story needs.
+Winston's "a person who is killed is then interpreted as dead" is a *then* deduction, and "dead can't feel anger" is a
+*cannot* censor that vetoes the derivation of anger in a dead villager. These are conjectured as a design. Nothing of it
+exists in Eden yet.
+
+The guard of §8 becomes, in a world, a constraint on shape. A villager confirms or promotes a belief only from what it
+perceived, its stated spine, never from its own derivations. The engine's truth ledger is the only spine there is, and
+each witness's spine is the part of it that its perception reached. What the engine knows to be true is then kept apart
+from what a witness believes, in two sets that cannot be confused, as the stated spine and the derived facts are in §8.
+Evans asked the same of his Creature and called it epistemic verisimilitude. Whether the shipped game keeps the law
+beyond the Creature is the open question, and the arms give a partial answer: the delivery to a villager tests
+availability, range and life, not sight, and a villager whose view of the impact point was blocked by terrain was told.
+The game's belief path, as far as it has been read, takes the record as it stands. The guard is where Eden would go
+beyond it, and it is conjectured.
+
+The game and the account part in two places, both measured. The game's belief of a town is a frequency count, a sum of
+the impressions of villagers, each a number added when one takes a reaction in. It says how much, and not why. The
+frame-of-frames of §10 is a derivation over derivations, a reading of the pattern of what was derived, which a count of
+the same events cannot give. And the game forgets by uniform decay, a factor of 0.997 on the whole amount at every
+update, whatever it holds, where §9 forgets only what the specification already fixes, an edit that leaves the
+significance-weighted closure unchanged. The decay preserves nothing in particular.
+
+What stands, then, is this. The three arms and the two breaks are measured, in one game, at the sizes given, and the
+code behind them is read. The reading of the arms as tellings, and of the code reading as the bulk and the runs as the
+tail, is an interpretation. The minds and the guard are a design. The game is a closed artifact inside an open field,
+and the artifact is what can be specified (§6). How the parts make one field is the last question.
+
+## 12. One Field, and the Path to Exact Learning
 
 A small domain carries the whole path. Let a story have three properties, each yes or no: epic, tragic and romantic.
 Let a taste be a rule that, for each property, requires yes, requires no, or ignores it, and say that a person with
@@ -1057,7 +1185,7 @@ Only tastes that ignore tragedy fit both, and four remain, an entropy of 2 bits.
 The contradiction on tragedy has removed every taste that required either value of it, the agreement on epic and on
 romance has removed every taste that required the opposite of what both stories have, and 23 of the 27 are gone. This
 is the bulk. The four that remain are those that require epic or ignore it, and require the absence of romance or
-ignore it (Figure 6).
+ignore it (Figure 7).
 
 Now the stories agree, and agreement leaves a question. On the epic property both are yes, which fits a taste that
 requires it and fits equally a taste that ignores it, so that the first row of Figure 2 gives a hypothesis and no
@@ -1080,7 +1208,7 @@ loved and two rejected, and the taste is the only one left.
  rejected: epic, not tragic, romantic                               1                 0.00
 ```
 
-*Figure 6.* A toy domain of 27 tastes, worked by hand. The first two tellings are the bulk and the last two the tail.
+*Figure 7.* A toy domain of 27 tastes, worked by hand. The first two tellings are the bulk and the last two the tail.
 
 A search over all the suites confirms that three tellings do not suffice. In the language of §4, $\sigma = 4$ for this
 taste in this space. The first two tellings are the bulk, which removed 23 of the 27 tastes and more than half of the
@@ -1165,7 +1293,7 @@ and a rule becomes a fact when something independent of what the reader already 
 tellings would make the taste exact is a question of counting, and the count is $\sigma$ of §4, taken over tastes.
 What remains after it is what must be told, or cannot be.
 
-## 12. The Principles at a Glance
+## 13. The Principles at a Glance
 
 Table 7 maps each principle of the chapter to the question it answers, to the section that states it, and to its
 mathematical standing: proved when it has a proof, stated when it is set out with its conditions or its argument and
@@ -1173,7 +1301,8 @@ is not proved, and conjectured when it is open.
 
 The results of §4 and §5 are proved, for finite domains with faithful oracles. §6 is partly proved and partly argued,
 and its homology with §4 is argued. §7 to §9 state the significance and corpus apparatus, with proved results where
-the table marks them. What the account claims, within the limits the last column marks, is a route. In a domain that
+the table marks them. §11 reports arms measured in one game, at the sizes it gives, and a design for minds that is not
+built; its rows are stated or conjectured, and nothing in Eden is proved. What the account claims, within the limits the last column marks, is a route. In a domain that
 has been defined, whose lawful alternatives can be enumerated, learning can be carried from a bulk that structure
 resolves, through a tail that is told one exclusion at a time, to a statement distinguished from every other lawful
 one.
@@ -1220,8 +1349,16 @@ one.
 | Consolidation minimizes the specification free energy | Is sleep inference | §9 | conjectured |
 | A frame-of-frames recognizes shared architecture and promotes nothing | What do many stories share | §10 | stated |
 | The corpus fixpoint terminates | When does promotion stop | §10 | stated |
-| Exactness is relative to a defined domain and a faithful enumeration | Where does exact learning hold | §11 | stated |
-| The substrate-grounded mode separates from PAC and membership learning, on its witness class | Why PAC alone is not enough | §11 | proved |
+| The game, run exactly, is a faithful oracle for its own rules, so the finite-domain results apply to that artifact; its rivals are registered by hand and $\sigma$ is not computed | Where does the theory apply to a world | §11 | stated |
+| An arm of an experiment is a telling and a registered rival rule a candidate: agreement, joint absence and contradiction license the statements of Figure 2 | What do the arms say | §11 | stated |
+| Reading the code is the bulk and the runs are the tail, and the structural leverage $L$ is the fraction the reading excludes | Which part of an experiment does the work | §11 | conjectured |
+| A field that reads alike for every villager is not ruled, and counting it as a ruling is the closed-world move | What is a third value in a world | §11 | stated |
+| A surprise that breaks the model locates a boundary, *R unless E*, and a residual is a rule, a decay | What a surprise in a world locates | §11 | stated |
+| A villager's mind is a Regenesis read of what it perceived, a role is a sub-universe, and two villagers read one act lawfully and differently | Can the machinery be given to every agent in a world | §11 | conjectured |
+| The guard in a world: the engine's ledger is the only spine, and a witness's spine is the part its perception reached | When may an agent in a world confirm a belief | §11 | conjectured |
+| The game's belief is a count and it forgets by uniform decay, where the account derives over derivations and forgets what the specification fixes | Where does the shipped game part from the account | §11 | stated |
+| Exactness is relative to a defined domain and a faithful enumeration | Where does exact learning hold | §12 | stated |
+| The substrate-grounded mode separates from PAC and membership learning, on its witness class | Why PAC alone is not enough | §12 | proved |
 
 *Table 7.* The chapter's principles, with their mathematical standing.
 
